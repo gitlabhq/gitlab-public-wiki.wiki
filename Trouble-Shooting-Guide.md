@@ -13,8 +13,8 @@ Any help is welcome.
 # Sections
 
 ## General
-Gitlab tries to be helpful in setting it up properly and locating probably sources of problems.
-The easiest way is by running the ~~~gitlab:app:status~~~ rake task:
+Gitlab tries to be helpful in setting it up properly and locating potential sources of problems.
+The easiest way is by running the ~~~gitlab:app:status~~~ Rake task:
 ```
 sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
 ```
@@ -37,7 +37,7 @@ UMASK for .gitolite.rc is 0007? ............YES
 If you have all _YES_ you should have eliminated some of the most obvious error sources.
 If not you should go to the appropriate section below and follow the steps to fix the issue.
 
-For the time being please consult the [Installation Guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md).
+For the time being please consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md).
 
 ## SSH
 ...
