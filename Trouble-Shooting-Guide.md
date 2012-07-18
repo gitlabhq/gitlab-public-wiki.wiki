@@ -13,12 +13,12 @@ Any help is welcome.
 # Sections
 
 ## General
-
-### Using Rake
 Gitlab tries to be helpful in setting it up properly and locating probably sources of problems.
-The easiest way is by running the ```gitlab:app:status``` rake task:
+The easiest way is by running the ~~~gitlab:app:status~~~ rake task:
+```
+sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
+```
 
-```sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production```
 The output should be similar to this:
 ```
 Starting diagnostic
@@ -34,7 +34,7 @@ Resolving deltas: 100% (174/174), done.
 Can clone gitolite-admin?............YES
 UMASK for .gitolite.rc is 0007? ............YES
 ```
-If you have all YES you should have eliminated some of the most obvious error sources.
+If you have all _YES_ you should have eliminated some of the most obvious error sources.
 If not you should go to the appropriate section below and follow the steps to fix the issue.
 
 ## SSH
