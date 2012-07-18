@@ -1,0 +1,56 @@
+# Purpose
+This guide should help locate and resolve issues you might have with Gitlab.
+If you don't know where to start you should begin with the *General* section below.
+
+## Help Refining this Guide
+Any help is welcome.
+
+1. You have encountered a problem that is not mentioned here?
+2. Create a new [issue](https://github.com/gitlabhq/gitlab-public-wiki/issues) and get it resolved.
+3. Add a problem description and the solution to this Wiki.
+
+
+# Sections
+
+## General
+
+### Using Rake
+Gitlab tries to be helpful in setting it up properly and locating probably sources of problems.
+The easiest way is by running the ```gitlab:app:status``` rake task:
+
+```sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production```
+The output should be similar to this:
+```
+Starting diagnostic
+config/database.yml............exists
+config/gitlab.yml............exists
+/home/git/repositories/............exists
+/home/git/repositories/ is writable?............YES
+remote: Counting objects: 603, done.
+remote: Compressing objects: 100% (466/466), done.
+remote: Total 603 (delta 174), reused 0 (delta 0)
+Receiving objects: 100% (603/603), 53.29 KiB, done.
+Resolving deltas: 100% (174/174), done.
+Can clone gitolite-admin?............YES
+UMASK for .gitolite.rc is 0007? ............YES
+```
+If you have all YES you should have eliminated some of the most obvious error sources.
+If not you should go to the appropriate section below and follow the steps to fix the issue.
+
+## SSH
+...
+
+## Gitolite
+...
+
+## MySQL
+...
+
+## Redis
+...
+
+## Rails
+...
+
+## Gitlab
+...
