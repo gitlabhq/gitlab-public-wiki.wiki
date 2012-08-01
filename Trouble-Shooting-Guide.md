@@ -39,16 +39,20 @@ If not you should go to the appropriate section below and follow the steps to fi
 
 For the time being please consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md).
 
-## Problems
-
-**Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
-**Problem:** CharlockHolmes was not installed correctly <br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
-
----
+## Resque
 
 **Error:** `Forbidden` when accessing Resque admin page <br/>
 **Problem:** incorrect proxy settings in Nginx <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1158#issuecomment-7390383
 
+## Gitlab
+
+**Error:** `Missing setting 'web' in /home/gitlabhq/gitlabhq/config/gitlab.yml (Settingslogic::MissingSetting)` <br/>
+**Problem:** configuration file needs update <br/>
+**Solution:** see https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example for an up-to-date config file
+
 ---
+
+**Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
+**Problem:** CharlockHolmes was not installed correctly <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
