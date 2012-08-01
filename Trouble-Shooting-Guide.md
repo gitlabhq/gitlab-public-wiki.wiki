@@ -46,3 +46,9 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
 
 ---
+
+**Error:** `Forbidden` when accessing Resque admin page <br/>
+**Problem:** incorrect proxy settings in Nginx <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1158#issuecomment-7390383
+
+---
