@@ -41,8 +41,8 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ## Problems
 
-* **Error:** ActionView::Template::Error (could not find any magic files!)
-* **Problem:** CharlockHolmes was not installed correctly
-* **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
+**Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
+**Problem:** CharlockHolmes was not installed correctly <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
 
-***
+---
