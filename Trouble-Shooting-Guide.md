@@ -39,6 +39,12 @@ If not you should go to the appropriate section below and follow the steps to fi
 
 For the time being please consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md).
 
+## SSH
+
+**Error:** `git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin` failing <br/>
+**Problem:** running SSH on an non-standard port (i.e. not 22) <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1063#issuecomment-6854410
+
 ## Resque
 
 **Error:** `Forbidden` when accessing Resque admin page <br/>
