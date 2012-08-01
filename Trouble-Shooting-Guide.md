@@ -48,11 +48,17 @@ For the time being please consult the [installation guide](https://github.com/gi
 ## Gitlab
 
 **Error:** `Missing setting 'web' in /home/gitlabhq/gitlabhq/config/gitlab.yml (Settingslogic::MissingSetting)` <br/>
-**Problem:** configuration file needs update <br/>
-**Solution:** see https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example for an up-to-date config file
+**Problem:** your configuration file needs to be updated <br/>
+**Solution:** see [config/gitlab.yml.example](https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example) for how an up-to-date config file looks
 
 ---
 
 **Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
 **Problem:** CharlockHolmes was not installed correctly <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
+
+---
+
+**Error:** `500` when opening Logs admin page <br/>
+**Problem:** `log/githost.log` file is missing <br/>
+**Solution:** create an empty `log/githost.log` file (fixed by [#1122](https://github.com/gitlabhq/gitlabhq/pull/1122) for 2.8)
