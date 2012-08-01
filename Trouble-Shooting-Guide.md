@@ -14,7 +14,7 @@ Any help is welcome.
 
 ## General
 Gitlab tries to be helpful in setting it up properly and locating potential sources of problems.
-The easiest way is by running the ~~~gitlab:app:status~~~ Rake task:
+The easiest way is by running the `gitlab:app:status` Rake task:
 ```
 sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
 ```
