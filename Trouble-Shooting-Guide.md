@@ -47,9 +47,9 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ## Resque
 
-**Error:** `Forbidden` when accessing Resque admin page <br/>
-**Problem:** incorrect proxy settings in Nginx <br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1158#issuecomment-7390383
+**Error:** Notification emails are not sent <br/>
+**Problem:** Reque not running/wrong file permissions on PID file <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
 
 ## Gitlab
 
@@ -62,6 +62,12 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
 **Problem:** CharlockHolmes was not installed correctly <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
+
+---
+
+**Error:** `Forbidden` when accessing Resque admin page <br/>
+**Problem:** incorrect proxy settings in Nginx <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1158#issuecomment-7390383
 
 ---
 
