@@ -39,20 +39,10 @@ If not you should go to the appropriate section below and follow the steps to fi
 
 For the time being please consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md).
 
-## SSH
-...
+## Problems
 
-## Gitolite
-...
+* **Error:** ActionView::Template::Error (could not find any magic files!)
+* **Problem:** CharlockHolmes was not installed correctly
+* **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
 
-## MySQL
-...
-
-## Redis
-...
-
-## Rails
-...
-
-## Gitlab
-...
+***
