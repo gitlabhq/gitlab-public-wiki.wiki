@@ -77,6 +77,12 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ---
 
-**Error:** project activity page is always blank <br/>
+**Error:** project activity page is always blank (as seen in [#918](https://github.com/gitlabhq/gitlabhq/issues/918)) <br/>
 **Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
+
+---
+
+**Error:** commits pushed to gitlab not showing (as seen in [#365](https://github.com/gitlabhq/gitlabhq/issues/365))<br/>
+**Problem:** gitlab user and group not setup properly <br/>
+**Solution:** follow the appropriate steps in the [Installation Guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md#3-install-gitolite).
