@@ -48,7 +48,7 @@ For the time being please consult the [installation guide](https://github.com/gi
 ## Resque
 
 **Error:** Notification emails are not sent <br/>
-**Problem:** Reque not running/wrong file permissions on PID file <br/>
+**Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
 
 ## Gitlab
@@ -74,3 +74,9 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Error:** `500` when opening Logs admin page <br/>
 **Problem:** `log/githost.log` file is missing <br/>
 **Solution:** create an empty `log/githost.log` file (fixed by [#1122](https://github.com/gitlabhq/gitlabhq/pull/1122) for 2.8)
+
+---
+
+**Error:** project activity page is always blank <br/>
+**Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
