@@ -1,4 +1,7 @@
-For more information consult the [Hooks section of the Git online documentation](http://git-scm.com/book/en/Customizing-Git-Git-Hooks).
+Git's hooks are a great way for you to make Git automatically perform scripts for you before or after a specific action.
+Together with Gitlab's ability to be "remote controlled" via its built-in API, this enables you to create powerful workflows.
+
+For more information on Git hooks consult the [Hooks section of the Git online documentation](http://git-scm.com/book/en/Customizing-Git-Git-Hooks).
 
 # An Example
 
