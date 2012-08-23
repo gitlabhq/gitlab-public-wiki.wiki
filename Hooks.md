@@ -2,11 +2,12 @@ Git's hooks are a great way for you to make Git automatically perform scripts fo
 Together with Gitlab's ability to be "remote controlled" via its built-in API, this enables you to create powerful workflows.
 
 For more information on Git hooks consult the [Hooks section of the Git online documentation](http://git-scm.com/book/en/Customizing-Git-Git-Hooks).
+You can visit _/help/api_ on your Gitlab installation for the API documentation.
 
 # An Example
 
-This commit hook will scan commit messages for a line like "closes #123" or "fixes #456" and automatically close that issue.
-It will use Gitlab's built-in API to do that.
+This is an example for an commit message hook.
+It will scan commit messages for lines like "closes #123" or "fixes #456" and automatically the issue mentioned.
 
 Installation:
 * Get the script from http://pastebin.com/meF2mB67 and put it in your _[local_git_dir]/.git/hooks_ directory into a file named _commit-msg_ .
