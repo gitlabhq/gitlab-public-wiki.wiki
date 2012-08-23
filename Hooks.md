@@ -7,7 +7,7 @@ You can visit _/help/api_ on your Gitlab installation for the API documentation.
 # An Example
 
 This is an example for an commit message hook.
-It will scan commit messages for lines like "closes #123" or "fixes #456" and automatically the issue mentioned.
+It will scan commit messages for lines like "closes #123" or "fixes #456" and automatically the issue mentioned. (thx @jaypikay)
 
 Installation:
 * Get the script from http://pastebin.com/meF2mB67 and put it in your _[local_git_dir]/.git/hooks_ directory into a file named _commit-msg_ .
