@@ -1,0 +1,75 @@
+Here is a real-world organisational model where *1p=1r* model fails to deliver. I would be surprised if we are the only ones matching this profile:
+
+#### Actors
+
+* We are a software development group in a non-technical enterprise.
+* We have 1 **GitLab** instance behind corporate firewall. It has 1 **administrator** (superuser)
+* We have 4 **teams**
+* Each team has 5 **developers**.
+* 1 developer in a team is a **leader**.
+* We don't have guests as such (everybody who has LDAP credentials is effectively a **guest**)
+* Each team runs 5-10 **projects**. Structural layout of a typical project is something like:
+
+```
+Main repository of the Product X (project tree with submodule pointers)
+    Submodule repo A (some library code we cloned from github)
+    Submodule repo B (our server backend code)
+    Submodule repo C (our UI code)
+    Child project repo D (client-specific stuff: configuration, templates, binaries, etc.)
+    ...
+Junk repository A
+Something-we-cloned-and-forgot-about-it-next-day repository B
+Repository-we-gave-to-a-intern-to-devour C
+```
+* Each project repository has a **maintainer**. 
+
+* We have 30 clients within and outside enterprise. A client typically has a few focal points (**reporters**) who report bugs and request new features. A reporter is typically no CS major and couldn't care less if a software project consists of backend, UI, dependency libraries and all that kind of crap. All he cares about is to report a bug in Product X.
+
+That's it.
+
+#### Use cases
+
+As an **administrator**, I want:
+
+* create teams
+* destroy teams
+* do anything I want
+
+As a **team leader**, I want:
+
+* Put random people on a team (from an LDAP directory)
+* Kick people from a team
+* Create and destroy projects
+* Assign reporters per project
+* Assign developers per project
+* Say which reporters are allowed to browse project code
+* Review commits to my projects
+* Review and reassign issues across my projects
+* Inherit **maintainer** role in all of my project repositories
+* Pass team leadership to another developer
+
+As a project **developer**, I want:
+
+* add project repositories. For each repo I added, I am the **maintainer**
+* commit code to my projects
+* modify issues assigned to my projects
+* I cannot modify project-wide access control list - we have a **team leader** for that
+* I could be a member of multiple teams
+
+As a repository **maintainer**, I want to be able to:
+
+* destroy a repository
+* mark repository *private* (some cool stuff I'm want to play with)
+* mark repository *read-only* (team can't push)
+* share repository with the rest of the team (team can push)
+
+As a **reporter**, I want:
+
+* Create an issue for the project
+* Review project issues
+* I might be allowed to browse actual code
+
+As a **guest**, I want:
+
+* Browse cover pages of teams, see who team members and leaders are
+* Browse cover pages of team's projects
