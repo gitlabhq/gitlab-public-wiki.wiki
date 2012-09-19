@@ -1,3 +1,5 @@
+GitlabHQ discussion: [[https://github.com/gitlabhq/gitlabhq/issues/1298]]
+
 ## Motivation
 
 In an enterprise setting, a project is hardly ever represented by a single repository. Big shops have many teams, teams have multiple projects, and projects have multiple repositories.
