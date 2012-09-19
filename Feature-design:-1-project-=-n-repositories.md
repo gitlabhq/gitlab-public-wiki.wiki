@@ -30,9 +30,12 @@ The discussion is essentially about implementing something closer to "Organizati
 
 * Added complexity should mostly affect the internal wiring rather than UI. There is surely a way to make it look very clean and simple in the best tradition of Gitlab without sacrificing scalability.
 
+
+## Model
+
 Here is a real-world organisational model where *1p=1r* model fails to deliver. I would be surprised if we are the only ones matching this profile:
 
-## Actors
+#### Actors
 
 * We are a software development group in a non-technical enterprise.
 * We have 1 **GitLab** instance behind corporate firewall. It has 1 **administrator** (superuser)
@@ -59,7 +62,7 @@ Repository-we-gave-to-a-intern-to-devour C
 
 That's it.
 
-## Use cases
+#### Use cases
 
 As an **administrator**, I want:
 
