@@ -2,7 +2,7 @@ GitlabHQ discussion: [[https://github.com/gitlabhq/gitlabhq/issues/1298]]
 
 ## Motivation
 
-GitLab is open source, however, the primary user group is focusing on private/commercial projects, which puts it directly against recently released Atlassian Stash. Free stuff from Atlassian smells like hard vendor lock-in from 10 miles downwind, but enterprise folks go for it anyway because they generally can't be bothered to fully engage in open source - which is close to perfect but misses one or two important features.
+GitLab is open source, however, the primary user group is focusing on private/commercial projects, which puts it directly against recently released Atlassian Stash. Free stuff from Atlassian smells like hard vendor lock-in from 10 miles downwind, but enterprise folks go for it anyway because they generally can't be bothered to fully engage in open source - which is close to perfect but misses one or two important features. Stash was released in May 2012 and being super-aggressively promoted among existing JIRA/Confluence clients, making GitLab lose the ground.
 
 Public projects are well handled by GitHub as we all know, and there is no point in "cloning" GitHub, instead the project should have its own vision.
 
