@@ -1,6 +1,18 @@
+## Motivation
+
+In an enterprise setting, a project is hardly ever represented by a single repository. Big shops have many teams, teams have multiple projects, and projects have multiple repositories.
+
+A flat list of GitLab repositories grows unmanageable very quickly, imposing obscure naming conventions, making issue tracking difficult, granting/revoking permissions becomes a mess, etc etc
+
+Would be great if future version of Gitlab supported one-to-many relationships between Projects and Repos as seen in Atlassian Stash.
+
+It should be possible to attach issues to whole projects, not only specific repos - it is then up to assigned developer to identify a target repo to apply a fix.
+
+The discussion is essentially about implementing something closer to "Organizations" (in GitHub terminology), scaled down to Teams. Each GitLab team has a leader who creates repositories and manages team-wide permissions.
+
 Here is a real-world organisational model where *1p=1r* model fails to deliver. I would be surprised if we are the only ones matching this profile:
 
-#### Actors
+## Actors
 
 * We are a software development group in a non-technical enterprise.
 * We have 1 **GitLab** instance behind corporate firewall. It has 1 **administrator** (superuser)
@@ -27,7 +39,7 @@ Repository-we-gave-to-a-intern-to-devour C
 
 That's it.
 
-#### Use cases
+## Use cases
 
 As an **administrator**, I want:
 
