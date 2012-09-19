@@ -26,6 +26,10 @@ It should be possible to attach issues to whole projects, not only specific repo
 
 The discussion is essentially about implementing something closer to "Organizations" (in GitHub terminology), scaled down to Teams. Each GitLab team has a leader who creates repositories and manages team-wide permissions.
 
+## Key properties
+
+* Added complexity should mostly affect the internal wiring rather than UI. There is surely a way to make it look very clean and simple in the best tradition of Gitlab without sacrificing scalability.
+
 Here is a real-world organisational model where *1p=1r* model fails to deliver. I would be surprised if we are the only ones matching this profile:
 
 ## Actors
