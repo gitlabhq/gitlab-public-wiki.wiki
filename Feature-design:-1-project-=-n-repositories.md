@@ -18,7 +18,7 @@ In an enterprise setting, a project is hardly ever represented by a single repos
 
 A flat list of GitLab repositories grows unmanageable very quickly, imposing obscure naming conventions, making issue tracking difficult, granting/revoking permissions becomes a mess, etc etc
 
-Would be great if future version of Gitlab supported one-to-many relationships between Projects and Repos as seen in Atlassian Stash.
+Would be great if future version of Gitlab supported one-to-many relationships between Teams, Projects and Repos.
 
 It should be possible to attach issues to whole projects, not only specific repos - it is then up to assigned developer to identify a target repo to apply a fix.
 
