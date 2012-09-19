@@ -4,8 +4,6 @@ GitlabHQ discussion: [[https://github.com/gitlabhq/gitlabhq/issues/1298]]
 
 GitLab is open source, however, the primary user group is focusing on private/commercial projects, which puts it directly against recently released Atlassian Stash. Atlassian products smell like hard vendor lock-in from 10 miles downwind, but enterprise folks go for it anyway because they generally can't be bothered to fully engage in open source - which is close to perfect but misses one or two important features. Stash was released in May 2012 and being super-aggressively promoted among existing JIRA/Confluence clients, making GitLab lose the ground. Atlassian is in pre-**IPO** stage, trying to grab as much market as they can before they go public.
 
-Public projects are well handled by GitHub as we all know, and there is no point in "cloning" GitHub, instead the project should have its own vision.
-
 Now, we have two cases. Either GitLab is used for private hobby projects (something really rare, huh?) and for commercial usage inside companies.
 
 For middle sized and large projects, it is very important, to have multiple repositories. Very often in hobbyprojects, but virtually always for companies. What I want to make clear:
@@ -27,6 +25,8 @@ It should be possible to attach issues to whole projects, not only specific repo
 The discussion is essentially about implementing something closer to "Organizations" (in GitHub terminology), scaled down to Teams. Each GitLab team has a leader who creates repositories and manages team-wide permissions.
 
 ## Key properties
+
+* Public projects are well handled by GitHub as we all know, and there is no point in "cloning" GitHub, instead the project should have its own vision.
 
 * Added complexity should mostly affect the internal wiring rather than UI. There is surely a way to make it look very clean and simple in the best tradition of Gitlab without sacrificing scalability.
 
