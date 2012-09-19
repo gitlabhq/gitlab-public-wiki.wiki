@@ -2,6 +2,20 @@ GitlabHQ discussion: [[https://github.com/gitlabhq/gitlabhq/issues/1298]]
 
 ## Motivation
 
+GitLab is open source, however, the primary user group is focusing on private/commercial projects (which puts it directly against recently released Atlassian Stash).
+
+Public projects are well handled by GitHub as we all know, and there is no point in "cloning" GitHub, instead the project should have its own vision.
+
+Now, we have two cases. Either GitLab is used for private hobby projects (something really rare, huh?) and for commercial usage inside companies.
+
+For middle sized and large projects, it is very important, to have multiple repositories. Very often in hobbyprojects, but virtually always for companies. What I want to make clear:
+
+"1 Project = n Repos" is a very important design decision, which is important for a very large spectrum of projects. How this is actually implemented is another question.
+
+As always in software projects, it is much cheaper to make such decisions as early as possible. Therefore I would make this a primary issue.
+
+## Preamble
+
 In an enterprise setting, a project is hardly ever represented by a single repository. Big shops have many teams, teams have multiple projects, and projects have multiple repositories.
 
 A flat list of GitLab repositories grows unmanageable very quickly, imposing obscure naming conventions, making issue tracking difficult, granting/revoking permissions becomes a mess, etc etc
