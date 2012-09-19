@@ -6,7 +6,7 @@ GitLab is open source, however, the primary user group is focusing on private/co
 
 Now, we have two cases. Either GitLab is used for private hobby projects (something really rare, huh?) and for commercial usage inside companies.
 
-For middle sized and large projects, it is very important, to have multiple repositories. Very often in hobbyprojects, but virtually always for companies. What I want to make clear:
+For middle sized and large projects, it is very important to have multiple repositories. This is also true for startups, but virtually always for big-head companies. What we want to make clear:
 
 "1 Project = n Repos" is a very important design decision, which is important for a very large spectrum of projects. How this is actually implemented is another question.
 
