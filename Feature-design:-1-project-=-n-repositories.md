@@ -2,7 +2,7 @@ GitlabHQ discussion: [[https://github.com/gitlabhq/gitlabhq/issues/1298]]
 
 ## Motivation
 
-GitLab is open source, however, the primary user group is focusing on private/commercial projects (which puts it directly against recently released Atlassian Stash).
+GitLab is open source, however, the primary user group is focusing on private/commercial projects, which puts it directly against recently released Atlassian Stash.
 
 Public projects are well handled by GitHub as we all know, and there is no point in "cloning" GitHub, instead the project should have its own vision.
 
