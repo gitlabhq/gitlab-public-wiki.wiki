@@ -10,7 +10,7 @@ For middle sized and large projects, it is very important to have multiple repos
 
 "1 Project = n Repos" is a very important design decision, which is essential for a very large spectrum of projects and workflows.
 
-As always in software projects, it is much cheaper to make such decisions as early as possible. Therefore I would make this a primary issue.
+As always in software projects, it is much cheaper to make such decisions as early as possible. Therefore we would make this a primary roadmap issue.
 
 ## Preamble
 
