@@ -60,7 +60,7 @@ Repository-we-gave-to-a-intern-to-devour C
 ```
 * Each project repository has a **maintainer**. 
 
-* We have 30 clients within and outside enterprise. A client typically has a few focal points (**reporters**) who report bugs and request new features. A reporter is typically no CS major and couldn't care less if a software project consists of backend, UI, dependency libraries and all that kind of crap. All he cares about is to report a bug in Product X.
+* We have 30 clients within and outside enterprise. A client typically has a few focal points (**reporters**) who report bugs and request new features. A reporter is typically no CS major and couldn't care less if a software project consists of backend, UI, dependencies and all that kind of crap. All he cares about is to report a bug in Product X.
 
 That's it.
 
