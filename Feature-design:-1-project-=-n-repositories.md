@@ -4,7 +4,7 @@
 
 ## Motivation
 
-GitLab is open source, however, the primary user group is focusing on private/commercial projects, which puts it directly against recently released Atlassian Stash. Atlassian products smell like hard vendor lock-in from 10 miles downwind, but enterprise folks go for it anyway because they generally can't be bothered to fully engage in open source - which is close to perfect but misses one or two important features. Stash was released in May 2012 and being super-aggressively promoted among existing JIRA/Confluence clients, making GitLab lose the ground. Atlassian is in pre-**IPO** stage, trying to grab as much market as they can before they go public.
+GitLab is open source, however, the primary user group is focusing on private/commercial projects, which puts it directly against recently released Atlassian Stash. Atlassian products smell like hard vendor lock-in from 10 miles downwind, but enterprise folks go for it anyway because they generally can't be bothered to fully engage in open source - which is close to perfect but misses one or two important features. Stash was released in May 2012 and being super-aggressively promoted among existing JIRA/Confluence clients, making GitLab lose the ground. Atlassian is in pre-IPO stage, trying to grab as much market as they can before they go public.
 
 From here, we have two visions of the future: either GitLab continues to be used by startups and hobby projects, or receives wider adoption by big guys.
 
