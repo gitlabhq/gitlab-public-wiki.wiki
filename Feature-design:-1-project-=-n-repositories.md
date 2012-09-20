@@ -1,4 +1,6 @@
-GitlabHQ discussion: [[https://github.com/gitlabhq/gitlabhq/issues/1298]]
+## Discussion
+
+[[https://github.com/gitlabhq/gitlabhq/issues/1298]]
 
 ## Motivation
 
