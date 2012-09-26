@@ -1,0 +1,41 @@
+## Installation
+1. Add repositories with gitlab packages
+ * For **squeeze** create */etc/apt/sources.list.d/gitlab.list* with next content
+   ```
+   deb http://debian.fastlaneventures.ru/gitlab squeeze/
+   deb-src http://debian.fastlaneventures.ru/gitlab squeeze/
+   ```
+ * For **wheezy** create */etc/apt/sources.list.d/gitlab.list* with next content  
+   ```
+   deb http://debian.fastlaneventures.ru/gitlab wheezy/  
+   deb-src http://debian.fastlaneventures.ru/gitlab wheezy/
+   ```
+1. Install packages
+ * repositories **is not signed** and apt-get warn you, that packages will be installed from untrusted source.
+ ```
+ sudo apt-get update
+ sudo apt-get install gitlab
+ ```
+
+## Differences from official installation
+1. Application root is /usr/share/gitlab.
+1. Repositories installed into /var/lib/git/repositories
+1. SQLite3 database placed under /var/lib/gitlab/
+1. Config files in /etc/gitlab
+1. Logs in /var/log/gitlab
+1. Temporary files in /var/cache/gitlab
+1. Use some ruby libraries from system packages, not from gems in bundle.
+ * currently only sqlite3, mysql and charlock_holmes, but there are plans to add other libraries.
+1. no mysql2 support. use mysql library intead.
+1. Use system gitolite
+
+
+## Some usefull information
+1. If your ssh server listen on non-standard port, create /var/lib/gitlab/.ssh/config with content "Port=<port>"
+1. If package installation break, you can continue it with "dpkg --configure -a"
+1. Package purging remove database, but not git repositories
+1. If you install package on systems with previously installed gitlab by instruction, you should delete users git and gitlab.
+1. For migrating from manual installation (not tested)
+ * copy database from /home/gitlab/gitlab/db/production.sqlite3 to /var/lib/gitlab/production.sqlite3
+ * copy repositories from /home/git/repositories to /var/lib/git/repositories 
+ * change config files in /etc/gitlab
