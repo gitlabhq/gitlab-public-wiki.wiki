@@ -4,3 +4,4 @@ Welcome to the gitlab-public-wiki wiki!
 * [[Trouble Shooting Guide]]
 * [[Feature design: 1 project = n repositories]]
 * [[Hooks]]
+* [[GitLab Debian packages (unofficial)]]
