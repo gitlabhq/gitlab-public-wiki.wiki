@@ -67,6 +67,12 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ---
 
+**Error:** `.../gems/charlock_holmes-0.6.8/ext/charlock_holmes/charlock_holmes.so: undefined symbol: ucsdet_open_46` <br/>
+**Problem:** your ICU library is outdated <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1587#issuecomment-8999065. Also see https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141 for reinstalling CharlockHolmes.
+
+---
+
 **Error:** `Forbidden` when accessing Resque admin page <br/>
 **Problem:** incorrect proxy settings in Nginx <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1158#issuecomment-7390383
