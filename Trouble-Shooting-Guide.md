@@ -61,6 +61,12 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ---
 
+**Error:** Merge requests stuck at `Checking for ability to automatically merge` <br/>
+**Problem:** automatic merges are not enabled <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1104#issuecomment-7056318
+
+---
+
 **Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
 **Problem:** CharlockHolmes was not installed correctly <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141
