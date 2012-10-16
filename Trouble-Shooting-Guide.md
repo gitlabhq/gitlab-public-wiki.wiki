@@ -7,7 +7,7 @@ Any help is welcome.
 
 1. You have encountered a problem that is not mentioned here?
 2. Create a new [issue](https://github.com/gitlabhq/gitlab-public-wiki/issues) and get it resolved.
-3. Add a problem description and the solution to this Wiki.
+3. Add the problem description and the solution to this Wiki.
 
 
 # Sections
