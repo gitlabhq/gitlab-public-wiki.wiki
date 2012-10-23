@@ -38,7 +38,6 @@ Validating projects repositories:
 Project 1.....post-receive file ok
 Another Project.....post-receive file ok
 Project 3.....post-receive file ok
-Some Other Stuff.....post-receive file ok
 ```
 If you have all _YES_ you should have eliminated some of the most obvious error sources.
 If not you should go to the appropriate section below and follow the steps to fix the issue.
