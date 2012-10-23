@@ -45,6 +45,14 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Problem:** running SSH on an non-standard port (i.e. not 22) <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1063#issuecomment-6854410
 
+## Gitolite
+
+**Error:** `remote: FATAL: git config 'core.sharedRepository' not allowed` when pushing <br/>
+**Error:** `error: insufficient permission for adding an object to repository database ./objects` after pushing over HTTP <br/>
+**Error:** adding new/removing projects and SSH keys fail <br/>
+**Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
+
 ## Resque
 
 **Error:** Notification emails are not sent <br/>
@@ -53,13 +61,6 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Error:** `no such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752)) <br/>
 **Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
-
-## Gitolite
-
-**Error:** `remote: FATAL: git config 'core.sharedRepository' not allowed` when pushing<br/>
-**Error:** `error: insufficient permission for adding an object to repository database ./objects` after pushing over HTTP<br/>
-**Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
 
 ## GitLab
 
