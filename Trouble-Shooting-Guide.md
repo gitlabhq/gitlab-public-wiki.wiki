@@ -21,18 +21,24 @@ sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
 
 The output should be similar to this:
 ```
-Starting diagnostic
+Starting diagnostics
 config/database.yml............exists
 config/gitlab.yml............exists
 /home/git/repositories/............exists
 /home/git/repositories/ is writable?............YES
-remote: Counting objects: 603, done.
-remote: Compressing objects: 100% (466/466), done.
-remote: Total 603 (delta 174), reused 0 (delta 0)
-Receiving objects: 100% (603/603), 53.29 KiB, done.
-Resolving deltas: 100% (174/174), done.
+remote: Counting objects: 34, done.
+remote: Compressing objects: 100% (25/25), done.
+remote: Total 34 (delta 6), reused 0 (delta 0)
+Receiving objects: 100% (34/34), done.
+Resolving deltas: 100% (6/6), done.
 Can clone gitolite-admin?............YES
 UMASK for .gitolite.rc is 0007? ............YES
+/home/git/.gitolite/hooks/common/post-receive exists? ............YES
+Validating projects repositories:
+Rubinius.....post-receive file ok
+Diaspora.....post-receive file ok
+Ruby on Rails.....post-receive file ok
+GitLab.....post-receive file ok
 ```
 If you have all _YES_ you should have eliminated some of the most obvious error sources.
 If not you should go to the appropriate section below and follow the steps to fix the issue.
@@ -49,7 +55,7 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 **Error:** `remote: FATAL: git config 'core.sharedRepository' not allowed` when pushing <br/>
 **Error:** `error: insufficient permission for adding an object to repository database ./objects` after pushing over HTTP <br/>
-**Error:** adding new/removing projects and SSH keys fail <br/>
+**Error:** adding/removing projects and SSH keys fail <br/>
 **Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
 
