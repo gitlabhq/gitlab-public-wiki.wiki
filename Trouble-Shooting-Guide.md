@@ -50,7 +50,7 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Error:** Notification emails are not sent <br/>
 **Error:** Project Activity page is always blank (as seen in [#918](https://github.com/gitlabhq/gitlabhq/issues/918)) <br/>
 **Error:** System Hooks not firing (as seen in [#1205](https://github.com/gitlabhq/gitlabhq/issues/1205)) <br/>
-**Error:** `such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752)) <br/>
+**Error:** `no such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752)) <br/>
 **Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
 
