@@ -53,7 +53,14 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
 
-## Gitlab
+## Gitolite
+
+**Error:** `remote: FATAL: git config 'core.sharedRepository' not allowed` when pushing<br/>
+**Error:** `error: insufficient permission for adding an object to repository database ./objects` after pushing over HTTP<br/>
+**Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
+
+## GitLab
 
 **Error:** `Missing setting 'web' in /home/gitlabhq/gitlabhq/config/gitlab.yml (Settingslogic::MissingSetting)` <br/>
 **Problem:** your configuration file needs to be updated <br/>
