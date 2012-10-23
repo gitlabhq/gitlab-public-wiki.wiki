@@ -35,10 +35,10 @@ Can clone gitolite-admin?............YES
 UMASK for .gitolite.rc is 0007? ............YES
 /home/git/.gitolite/hooks/common/post-receive exists? ............YES
 Validating projects repositories:
-Rubinius.....post-receive file ok
-Diaspora.....post-receive file ok
-Ruby on Rails.....post-receive file ok
-GitLab.....post-receive file ok
+Project 1.....post-receive file ok
+Project 2.....post-receive file ok
+Project 3.....post-receive file ok
+Project 4.....post-receive file ok
 ```
 If you have all _YES_ you should have eliminated some of the most obvious error sources.
 If not you should go to the appropriate section below and follow the steps to fix the issue.
