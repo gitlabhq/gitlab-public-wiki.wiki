@@ -53,7 +53,7 @@ For the time being please consult the [installation guide](https://github.com/gi
 ## Gitolite
 
 **Error:** `/home/git/.gitolite/hooks/common/post-receive exists? ............NO` <br />
-**Problem:** Wrong permissions for the `.gitolite` directory
+**Problem:** `/home/git/.gitolite` has wrong permissions <br />
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1766#issuecomment-9760429
 
 ---
