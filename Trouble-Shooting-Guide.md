@@ -52,6 +52,12 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ## Gitolite
 
+**Error:** `/home/git/.gitolite/hooks/common/post-receive exists? ............NO` <br />
+**Problem:** Wrong permissions for the `.gitolite` directory
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1766#issuecomment-9760429
+
+---
+
 **Error:** `remote: FATAL: git config 'core.sharedRepository' not allowed` when pushing <br/>
 **Error:** `error: insufficient permission for adding an object to repository database ./objects` after pushing over HTTP <br/>
 **Error:** adding/removing projects and SSH keys fail <br/>
