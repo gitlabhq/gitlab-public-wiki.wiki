@@ -42,7 +42,7 @@ Project 3.....post-receive file ok
 If you have all _YES_ you should have eliminated some of the most obvious error sources.
 If not you should go to the appropriate section below and follow the steps to fix the issue.
 
-For the time being please consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md).
+For the time being please consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md).
 
 ## SSH
 
