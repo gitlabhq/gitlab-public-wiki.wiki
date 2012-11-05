@@ -1,17 +1,17 @@
 ## Installation
 1. Add repositories with gitlab packages
- * For **squeeze** create */etc/apt/sources.list.d/gitlab.list* with next content
+ * For **squeeze** create */etc/apt/sources.list.d/gitlab.list* with the following content:
    ```
    deb http://debian.fastlaneventures.ru/gitlab squeeze/
    deb-src http://debian.fastlaneventures.ru/gitlab squeeze/
    ```
- * For **wheezy** create */etc/apt/sources.list.d/gitlab.list* with next content  
+ * For **wheezy** create */etc/apt/sources.list.d/gitlab.list* with the following content:
    ```
    deb http://debian.fastlaneventures.ru/gitlab wheezy/  
    deb-src http://debian.fastlaneventures.ru/gitlab wheezy/
    ```
 1. Install packages
- * repositories **is not signed** and apt-get warn you, that packages will be installed from untrusted source.
+ * repositories **is not signed** and apt-get wil warn you about installing packages from an untrusted source.
  ```
  sudo apt-get update
  sudo apt-get install gitlab
@@ -30,11 +30,11 @@
 1. Use system gitolite
 
 
-## Some usefull information
-1. If your ssh server listen on non-standard port, create /var/lib/gitlab/.ssh/config with content "Port=<port>"
-1. If package installation break, you can continue it with "dpkg --configure -a"
-1. Package purging remove database, but not git repositories
-1. If you install package on systems with previously installed gitlab by instruction, you should delete users git and gitlab.
+## Some useful information
+1. If your ssh server listens on a non-standard port, create /var/lib/gitlab/.ssh/config with content "Port=<port>"
+1. If the package installation breaks, you can continue with "dpkg --configure -a"
+1. Package purging removes the database, but no Git repositories
+1. If you install package on systems with previously installed Gitlab by instruction, you should delete users git and gitlab.
 1. For migrating from manual installation (not tested)
  * copy database from /home/gitlab/gitlab/db/production.sqlite3 to /var/lib/gitlab/production.sqlite3
  * copy repositories from /home/git/repositories to /var/lib/git/repositories 
