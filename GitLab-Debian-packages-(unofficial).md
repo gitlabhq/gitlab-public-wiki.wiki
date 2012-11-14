@@ -12,7 +12,7 @@
    ```
    ***broken for wheezy***  
    gitlab-bundle : Depends: bundler (= 1.1.4-5) but 1.1.4-6 is to be installed
-   looks like dependency for gitlab-bundle needs to be updated
+   **looks like dependency for gitlab-bundle needs to be updated**
 1. Install packages
  * repositories **is not signed** and apt-get wil warn you about installing packages from an untrusted source.
  ```
