@@ -5,6 +5,9 @@
    deb http://debian.fastlaneventures.ru/gitlab squeeze/
    deb-src http://debian.fastlaneventures.ru/gitlab squeeze/
    ```
+   ***broken for squeeze***
+   gitlab : gitlab-bundle (= 3.0.1-1) but it is not installable
+   **looks like a dependency issue where gitlab-bundle needs to be updated**
  * For **wheezy** create */etc/apt/sources.list.d/gitlab.list* with the following content:
    ```
    deb http://debian.fastlaneventures.ru/gitlab wheezy/  
