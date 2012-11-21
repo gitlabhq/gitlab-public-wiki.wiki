@@ -5,3 +5,4 @@ Welcome to the gitlab-public-wiki wiki!
 * [[Feature design: 1 project = n repositories]]
 * [[Hooks]]
 * [[GitLab Debian packages (unofficial)]]
+* [[Working Custom Omniauth Provider Configurations]]
