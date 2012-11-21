@@ -81,6 +81,12 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ---
 
+**Error:** `RuntimeError: Satellite doesn't exist` <br/>
+**Problem:** sattellite repos haven't been created <br/>
+**Solution:** run `sudo -u gitlab -H bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production`
+
+---
+
 **Error:** Merge requests stuck at `Checking for ability to automatically merge` <br/>
 **Problem:** automatic merges are not enabled <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1104#issuecomment-7056318
