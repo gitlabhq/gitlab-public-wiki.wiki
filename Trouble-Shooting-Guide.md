@@ -96,7 +96,7 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Error:** `--broken encoding: unknown` in views <br />
 **Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
 **Problem:** CharlockHolmes was not installed correctly <br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141 (please note that the required version for CharlockHolmes as of GitLab 3.1 is `0.6.9`)
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141 (please note that the required version for CharlockHolmes as of GitLab 3.1 is **0.6.9**)
 
 ---
 
