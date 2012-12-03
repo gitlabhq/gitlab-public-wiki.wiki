@@ -64,6 +64,13 @@ For the time being please consult the [installation guide](https://github.com/gi
 **Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
 
+## PostgreSQL
+
+**Error:** `ERROR:  operator does not exist: character varying = integer at character 59` <br/>
+**Error:** `ActionView::Template::Error (PG::Error: ERROR:  operator does not exist: character varying = integer ...` <br/>
+**Problem:** <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10213437
+
 ## Resque
 
 **Error:** Notification emails are not sent <br/>
