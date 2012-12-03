@@ -68,8 +68,9 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 **Error:** `ERROR:  operator does not exist: character varying = integer at character 59` <br/>
 **Error:** `ActionView::Template::Error (PG::Error: ERROR:  operator does not exist: character varying = integer ...` <br/>
-**Problem:** <br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10213437
+**Problem:** comparting integer values (in queries) to a text column (`notes.noteable_id`)<br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10213437 <br/>
+**Note:** this is a hack/temporary solution (see https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10372071)
 
 ## Resque
 
