@@ -114,8 +114,8 @@ For the time being please consult the [installation guide](https://github.com/gi
 
 ---
 
-**Error:** `ActionView::Template::Error (Failed to get header.)` when navigating to a directory with a README or a showing a file
-**Problem:** GitLab can't find Python
+**Error:** `ActionView::Template::Error (Failed to get header.)` when navigating to a directory with a README or a showing a file <br/>
+**Problem:** GitLab can't find Python <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/2214#issuecomment-11137058 
 
 ---
