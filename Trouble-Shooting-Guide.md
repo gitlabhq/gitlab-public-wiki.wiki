@@ -15,34 +15,18 @@ Any help is welcome.
 ## General
 Gitlab tries to be helpful in setting it up properly and locating potential sources of problems.
 The easiest way is by running the `gitlab:app:status` Rake task:
-```
+```sh
+# for GitLab 3.1 and earlier
 sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
+
+# for GitLab 4.0 and later
+sudo -u gitlab bundle exec rake gitlab:check RAILS_ENV=production
 ```
 
-The output should be similar to this:
-```
-Starting diagnostics
-config/database.yml............exists
-config/gitlab.yml............exists
-/home/git/repositories/............exists
-/home/git/repositories/ is writable?............YES
-remote: Counting objects: 34, done.
-remote: Compressing objects: 100% (25/25), done.
-remote: Total 34 (delta 6), reused 0 (delta 0)
-Receiving objects: 100% (34/34), done.
-Resolving deltas: 100% (6/6), done.
-Can clone gitolite-admin?............YES
-UMASK for .gitolite.rc is 0007? ............YES
-/home/git/.gitolite/hooks/common/post-receive exists? ............YES
-Validating projects repositories:
-Project 1.....post-receive file ok
-Another Project.....post-receive file ok
-Project 3.....post-receive file ok
-```
-If you have all _YES_ you should have eliminated some of the most obvious error sources.
-If not you should go to the appropriate section below and follow the steps to fix the issue.
+If you hare **all green** you should have eliminated some of the most obvious error sources.
+You should also check the sections below for your issue and follow the steps to fix it.
 
-For the time being please consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md).
+If you still need help visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) or consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/install/installation.md).
 
 ## SSH
 
