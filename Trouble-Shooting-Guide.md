@@ -2,19 +2,19 @@
 This guide should help locate and resolve issues you might have with Gitlab.
 If you don't know where to start you should begin with the *General* section below.
 
-## Help Refining this Guide
+## Help refining this guide
 Any help is welcome.
 
 1. You have encountered a problem that is not mentioned here?
-2. Create a new [issue](https://github.com/gitlabhq/gitlab-public-wiki/issues) and get it resolved.
-3. Add the problem description and the solution to this Wiki.
+1. Visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq)
+1. Add the problem description and the solution to this Wiki.
 
 
 # Sections
 
 ## General
-Gitlab tries to be helpful in setting it up properly and locating potential sources of problems.
-The easiest way is by running the `gitlab:app:status` Rake task:
+GitLab can help you checking if it was set up properly and locating potential sources of problems.
+The easiest way is by running the self diagnosis command:
 ```sh
 # for GitLab 3.1 and earlier
 sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
@@ -23,7 +23,7 @@ sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
 sudo -u gitlab bundle exec rake gitlab:check RAILS_ENV=production
 ```
 
-If you hare **all green** you should have eliminated some of the most obvious error sources.
+If you are **all green** you should have eliminated most of the obvious error sources.
 You should also check the sections below for your issue and follow the steps to fix it.
 
 If you still need help visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) or consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/install/installation.md).
