@@ -73,7 +73,7 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 ---
 
 **Error:** `no such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752)) <br/>
-**Problem:** task run in wrong environment
+**Problem:** task run in wrong environment <br/>
 **Solution:** add `RAILS_ENV=production` to the end of the command
 
 ---
