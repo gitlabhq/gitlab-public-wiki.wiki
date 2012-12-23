@@ -17,10 +17,10 @@ GitLab can help you checking if it was set up properly and locating potential so
 The easiest way is by running the self diagnosis command:
 ```sh
 # for GitLab 3.1 and earlier
-sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
+sudo -u gitlab -H bundle exec rake gitlab:app:status RAILS_ENV=production
 
 # for GitLab 4.0 and later
-sudo -u gitlab bundle exec rake gitlab:check RAILS_ENV=production
+sudo -u gitlab -H bundle exec rake gitlab:check RAILS_ENV=production
 ```
 
 If you are **all green** you should have eliminated most of the obvious error sources.
@@ -61,7 +61,6 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Error:** Notification emails are not sent <br/>
 **Error:** Project Activity page is always blank (as seen in [#918](https://github.com/gitlabhq/gitlabhq/issues/918)) <br/>
 **Error:** System Hooks not firing (as seen in [#1205](https://github.com/gitlabhq/gitlabhq/issues/1205)) <br/>
-**Error:** `no such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752)) <br/>
 **Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
 
@@ -70,6 +69,12 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Error:** `Missing setting 'web' in /home/gitlabhq/gitlabhq/config/gitlab.yml (Settingslogic::MissingSetting)` <br/>
 **Problem:** your configuration file needs to be updated <br/>
 **Solution:** see [config/gitlab.yml.example](https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example) for how an up-to-date config file looks
+
+---
+
+**Error:** `no such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752)) <br/>
+**Problem:** task run in wrong environment
+**Solution:** add `RAILS_ENV=production` to the end of the command
 
 ---
 
