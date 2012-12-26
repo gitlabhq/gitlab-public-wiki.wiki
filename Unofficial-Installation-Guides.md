@@ -1,0 +1,6 @@
+These have been reported to work, but we can't guarantee it stays this way.
+**Use with caution!**
+
+* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
+* [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
+* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
