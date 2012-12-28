@@ -14,7 +14,7 @@ Any help is welcome.
 
 ## General
 GitLab can help you checking if it was set up properly and locating potential sources of problems.
-The easiest way is by running the self diagnosis command:
+The easiest way is by running the self diagnosis command (note that you must be in the gitlab directory when the command is run):
 ```sh
 # for GitLab 3.1 and earlier
 sudo -u gitlab -H bundle exec rake gitlab:app:status RAILS_ENV=production
