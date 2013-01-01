@@ -19,15 +19,14 @@ You can use the following template:
 #Non-Working PAM Configuration
 Authentication via PAM isn't officially supported (https://github.com/gitlabhq/gitlabhq/issues/2126)
 
-Adding PAM to the gitlab.yml with - { name: 'PAM' } won't work
-
 ##Install Process
 
 * Have the libpam0g-dev package installed
-* Create the PAM module for rpam's use (http://rpam.rubyforge.org/): cp /etc/pam.d/login /etc/pam.d/rpam
+* Create the PAM module for rpam's use (http://rpam.rubyforge.org/): > cp /etc/pam.d/login /etc/pam.d/rpam
 * NB:The canonical omniauth-pam gem is horrendously out of date (not including the fix in https://github.com/nickcharlton/omniauth-pam/commit/eb58d8f95a2cc03156f908cf488ce3591e74c1cd)
 * Add gem 'omniauth-pam', :git => 'git://github.com/nickcharlton/omniauth-pam.git' to Gemfile and do a bundle update
 * NB: The rpam gem omniauth-pam includes is actually rpam-ruby19 - not the obsolete rpam gem
+* NB:Adding PAM to the gitlab.yml with - { name: 'PAM' } won't work
 * Add config.omniauth :PAM to the config/initalizers/devise.rb file
 * The link to use PAM will now appear on the login page
 
