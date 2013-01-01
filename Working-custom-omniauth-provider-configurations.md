@@ -15,3 +15,25 @@ You can use the following template:
 
 
 # Examples
+
+#Non-Working PAM Configuration
+Authentication via PAM isn't officially supported (https://github.com/gitlabhq/gitlabhq/issues/2126)
+
+Adding PAM to the gitlab.yml with - { name: 'PAM' } won't work
+
+##Install Process
+
+* Have the libpam0g-dev package installed
+* Create the PAM module for rpam's use (http://rpam.rubyforge.org/): cp /etc/pam.d/login /etc/pam.d/rpam
+* NB:The canonical omniauth-pam gem is horrendously out of date (not including the fix in https://github.com/nickcharlton/omniauth-pam/commit/eb58d8f95a2cc03156f908cf488ce3591e74c1cd)
+* Add gem 'omniauth-pam', :git => 'git://github.com/nickcharlton/omniauth-pam.git' to Gemfile and do a bundle update
+* NB: The rpam gem omniauth-pam includes is actually rpam-ruby19 - not the obsolete rpam gem
+* Add config.omniauth :PAM to the config/initalizers/devise.rb file
+* The link to use PAM will now appear on the login page
+
+But this is as far as I was able to get - https://github.com/canweriotnow/rpam-ruby19/issues/5 is a blocker.
+
+The readme for rpam-ruby19 notes that "Users whould be aware that on systems using shadow passwords, authentication of users other than the current user will fail unless either a) the authenticating Ruby code is executed as root or, b) /sbin/unix_chkpwd is suid root (or sgid shadow)." 
+
+But their soluton (chmod 2755 /sbin/unix_chkpwd) doesn't work on a current Ubuntu system. Thus, the user executing unix_chkpwd via PAM can only check their own password and no other.
+
