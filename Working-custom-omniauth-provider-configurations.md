@@ -16,10 +16,10 @@ You can use the following template:
 
 # Examples
 
-#Non-Working PAM Configuration
+##Non-Working PAM Configuration
 Authentication via PAM isn't officially supported (https://github.com/gitlabhq/gitlabhq/issues/2126)
 
-##Install Process
+###Install Process
 
 * Have the libpam0g-dev package installed
 * Create the PAM module for rpam's use (http://rpam.rubyforge.org/): cp /etc/pam.d/login /etc/pam.d/rpam
