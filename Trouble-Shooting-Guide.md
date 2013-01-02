@@ -119,3 +119,15 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Error:** commits pushed to Gitlab not showing (as seen in [#365](https://github.com/gitlabhq/gitlabhq/issues/365))<br/>
 **Problem:** gitlab user and group not setup properly <br/>
 **Solution:** follow the appropriate steps in the [Installation Guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md#3-install-gitolite).
+
+---
+
+**Error:** The following error is reported by Resque when from a post receive push, if you have symlinked your `/home/git/repositories` directory.
+
+    undefined method `id' for nil:NilClass
+
+    /home/gitlab/gitlab/app/models/project.rb:104:in `find_with_namespace'
+    /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
+
+**Problem:** Symlink to `repositories` directory is not currently supported
+**Solution:** Update config `gitolite.repos_path` to actual directory (as opposed to symlink). See #2456.
