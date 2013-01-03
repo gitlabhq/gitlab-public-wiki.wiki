@@ -129,5 +129,5 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
     /home/gitlab/gitlab/app/models/project.rb:104:in `find_with_namespace'
     /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
 
-**Problem:** Symlink to `repositories` directory is not currently supported
+**Problem:** Symlink to `repositories` directory is not currently supported  
 **Solution:** Update config `gitolite.repos_path` to actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456).
