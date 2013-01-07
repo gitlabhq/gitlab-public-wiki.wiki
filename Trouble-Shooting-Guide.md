@@ -80,7 +80,7 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 
 **Error:** `RuntimeError: Satellite doesn't exist` <br/>
 **Problem:** satellite repos don't exists <br/>
-**Solution:** run `sudo -u gitlab -H bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production`. Maybe you also need to remove the `tmp/repo_satellites` directory and rerun the rake task.
+**Solution:** run `sudo -u gitlab -H bundle exec rake gitlab:enable_automerge RAILS_ENV=production`. Maybe you also need to remove the `tmp/repo_satellites` directory and rerun the rake task.
 
 ---
 
