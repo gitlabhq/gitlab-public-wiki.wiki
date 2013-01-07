@@ -80,7 +80,7 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 
 **Error:** `RuntimeError: Satellite doesn't exist` <br/>
 **Problem:** satellite repos don't exists <br/>
-**Solution:** run `sudo -u gitlab -H bundle exec rake gitlab:enable_automerge RAILS_ENV=production`. Maybe you also need to remove the `tmp/repo_satellites` directory and rerun the rake task.
+**Solution:** run `sudo -u gitlab -H bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production` (for GitLab 3.1 and earlier) or `sudo -u gitlab -H bundle exec rake gitlab:satellites:create RAILS_ENV=production` (for GitLab 4.0 and later). You may also need to remove the `tmp/repo_satellites` directory and rerun the rake task.
 
 ---
 
@@ -129,5 +129,5 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
     /home/gitlab/gitlab/app/models/project.rb:104:in `find_with_namespace'
     /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
 
-**Problem:** Symlink to `repositories` directory is not currently supported  
-**Solution:** Update config `gitolite.repos_path` to actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456).
+**Problem:** A symlink as the `repositories` directory is currently not supported  
+**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456).
