@@ -48,6 +48,11 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
 
+## MySQL
+
+**Error:** `Mysql2::Error: Specified key was too long; max key length is 1000 bytes` <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/2412
+
 ## PostgreSQL
 
 **Error:** `ERROR:  operator does not exist: character varying = integer at character 59` <br/>
