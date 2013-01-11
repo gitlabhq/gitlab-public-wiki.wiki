@@ -53,6 +53,9 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Error:** `Mysql2::Error: Specified key was too long; max key length is 1000 bytes` <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/2412
 
+**Error:** `Mysql2::Error: Got a packet bigger than 'max_allowed_packet' bytes: UPDATE `merge_requests` SET `st_diffs` = ...` <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1728
+
 ## PostgreSQL
 
 **Error:** `ERROR:  operator does not exist: character varying = integer at character 59` <br/>
