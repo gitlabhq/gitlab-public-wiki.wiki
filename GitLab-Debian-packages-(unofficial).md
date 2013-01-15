@@ -18,7 +18,7 @@
  ```
 
 ## Feedback
- * Please, [[write me email|alexandro@ankalagon.ru]] about any errors or troubles.
+ * Please, write me email (alexandro@ankalagon.ru) about any package errors.
 
 ## Differences from official installation
 1. Application root is /usr/share/gitlab.
