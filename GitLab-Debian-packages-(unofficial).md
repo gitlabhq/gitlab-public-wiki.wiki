@@ -5,23 +5,20 @@
    deb http://debian.fastlaneventures.ru/gitlab squeeze/
    deb-src http://debian.fastlaneventures.ru/gitlab squeeze/
    ```
-   ***broken for squeeze***
-   gitlab : gitlab-bundle (= 3.0.1-1) but it is not installable
-   **looks like a dependency issue where gitlab-bundle needs to be updated**
  * For **wheezy** create */etc/apt/sources.list.d/gitlab.list* with the following content:
    ```
    deb http://debian.fastlaneventures.ru/gitlab wheezy/  
    deb-src http://debian.fastlaneventures.ru/gitlab wheezy/
    ```
-   ***broken for wheezy***  
-   gitlab-bundle : Depends: bundler (= 1.1.4-5) but 1.1.4-6 is to be installed
-   **looks like dependency for gitlab-bundle needs to be updated**
 1. Install packages
  * repositories **is not signed** and apt-get wil warn you about installing packages from an untrusted source.
  ```
  sudo apt-get update
  sudo apt-get install gitlab
  ```
+
+## Feedback
+ * Please, [[write me email|alexandro@ankalagon.ru]] about any errors or troubles.
 
 ## Differences from official installation
 1. Application root is /usr/share/gitlab.
