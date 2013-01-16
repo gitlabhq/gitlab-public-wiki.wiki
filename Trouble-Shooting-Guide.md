@@ -138,4 +138,4 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
     /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
 
 **Problem:** A symlink as the `repositories` directory is currently not supported  
-**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456).
+**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both gitlab and resque for the new path to be picked up.
