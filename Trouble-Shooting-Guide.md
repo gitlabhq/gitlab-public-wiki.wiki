@@ -139,3 +139,13 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 
 **Problem:** A symlink as the `repositories` directory is currently not supported  
 **Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both gitlab and Resque for the new path to be picked up.
+
+## Sidekiq
+
+**Error:** ERROR: Error fetching message: ERR unknown command 'brpop'<br/>
+**Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze for example.<br/>
+**Solution:** https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
+    
+    echo "deb http://backports.debian.org/debian-backports squeeze-backports main" >> /etc/apt/sources.list
+    apt-get update
+    apt-get -t squeeze-backports install redis-server
