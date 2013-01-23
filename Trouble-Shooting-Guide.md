@@ -143,9 +143,18 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 ## Sidekiq
 
 **Error:** ERROR: Error fetching message: ERR unknown command 'brpop'<br/>
-**Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze for example.<br/>
+**Error:** Notification emails are not sent <br/>
+**Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze and Ubuntu 10.04 LTS for example.<br/>
 **Solution:** https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
-    
+### On Debian Squeeze:
     echo "deb http://backports.debian.org/debian-backports squeeze-backports main" >> /etc/apt/sources.list
     apt-get update
     apt-get -t squeeze-backports install redis-server
+
+### On Ubuntu 10.04 LTS:
+    sudo add-apt-repository ppa:rwky/redis
+    sudo apt-get update
+    sudo apt-get upgrade
+
+If the "add-apt-repository" command is not found install it using:<br/>
+    sudo apt-get install python-software-properties
