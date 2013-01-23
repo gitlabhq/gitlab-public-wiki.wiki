@@ -64,7 +64,28 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10213437 <br/>
 **Note:** this is a hack/temporary solution (see https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10372071)
 
+## Sidekiq
+
+**Error:** ERROR: Error fetching message: ERR unknown command 'brpop'<br/>
+**Error:** Notification emails are not sent <br/>
+**Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze and Ubuntu 10.04 LTS for example.<br/>
+**Solution:** https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
+### On Debian Squeeze:
+    echo "deb http://backports.debian.org/debian-backports squeeze-backports main" >> /etc/apt/sources.list
+    apt-get update
+    apt-get -t squeeze-backports install redis-server
+
+### On Ubuntu 10.04 LTS:
+    sudo add-apt-repository ppa:rwky/redis
+    sudo apt-get update
+    sudo apt-get upgrade
+
+If the "add-apt-repository" command is not found install it using:<br/>
+    sudo apt-get install python-software-properties
+
 ## Resque
+
+**Note:** *Resque has been replaced by Sidekiq in 4.1 .*
 
 **Error:** Notification emails are not sent <br/>
 **Error:** Project Activity page is always blank (as seen in [#918](https://github.com/gitlabhq/gitlabhq/issues/918)) <br/>
@@ -138,23 +159,4 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
     /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
 
 **Problem:** A symlink as the `repositories` directory is currently not supported  
-**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both gitlab and Resque for the new path to be picked up.
-
-## Sidekiq
-
-**Error:** ERROR: Error fetching message: ERR unknown command 'brpop'<br/>
-**Error:** Notification emails are not sent <br/>
-**Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze and Ubuntu 10.04 LTS for example.<br/>
-**Solution:** https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
-### On Debian Squeeze:
-    echo "deb http://backports.debian.org/debian-backports squeeze-backports main" >> /etc/apt/sources.list
-    apt-get update
-    apt-get -t squeeze-backports install redis-server
-
-### On Ubuntu 10.04 LTS:
-    sudo add-apt-repository ppa:rwky/redis
-    sudo apt-get update
-    sudo apt-get upgrade
-
-If the "add-apt-repository" command is not found install it using:<br/>
-    sudo apt-get install python-software-properties
+**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both GitLab and Resque for the new path to be picked up.
