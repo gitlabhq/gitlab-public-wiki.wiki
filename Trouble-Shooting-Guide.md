@@ -95,6 +95,12 @@ If the "add-apt-repository" command is not found install it using:<br/>
 
 ## GitLab
 
+**Error:** `TypeError (can't dump anonymous class Class)` <br/>
+**Problem:** wrong Ruby version (i.e. < 1.9.3) <br/>
+**Solution:** update your Ruby interpreter
+
+---
+
 **Error:** `Missing setting 'web' in /home/gitlabhq/gitlabhq/config/gitlab.yml (Settingslogic::MissingSetting)` <br/>
 **Problem:** your configuration file needs to be updated <br/>
 **Solution:** see [config/gitlab.yml.example](https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example) for how an up-to-date config file looks
