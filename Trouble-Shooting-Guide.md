@@ -166,3 +166,23 @@ If the "add-apt-repository" command is not found install it using:<br/>
 
 **Problem:** A symlink as the `repositories` directory is currently not supported  
 **Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both GitLab and Resque for the new path to be picked up.
+
+---
+
+**Error:** `rake aborted! cannot load such file -- omniauth/google/oauth2`  
+**Problem:**  Not exactly sure what causes this    
+**Solution:** Edit the Gemfile so that this line:
+
+    gem 'omniauth-google-oauth2'
+
+to
+
+    gem 'omniauth-google-oauth2', :require => "omniauth-google-oauth2"
+
+and try the command again.
+
+---
+
+**Error:** `rake aborted! cannot load such file -- openssl`  (or similar)  
+**Problem:** Openssl support not properly compiled with ruby  
+**Solution:** Solutions explorered [here](http://www.ruby-forum.com/topic/90083).
