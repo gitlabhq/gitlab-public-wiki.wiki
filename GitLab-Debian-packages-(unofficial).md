@@ -1,17 +1,18 @@
 ## Installation
 1. Add repositories with gitlab packages
- * For **squeeze** create */etc/apt/sources.list.d/gitlab.list* with the following content:
+ * For **squeeze amd64** create */etc/apt/sources.list.d/gitlab.list* with the following content:
    ```
    deb http://debian.fastlaneventures.ru/gitlab squeeze/
    deb-src http://debian.fastlaneventures.ru/gitlab squeeze/
    ```
- * For **wheezy** create */etc/apt/sources.list.d/gitlab.list* with the following content:
+ * For **wheezy amd64** create */etc/apt/sources.list.d/gitlab.list* with the following content:
    ```
    deb http://debian.fastlaneventures.ru/gitlab wheezy/  
    deb-src http://debian.fastlaneventures.ru/gitlab wheezy/
    ```
 1. Install packages
  * repositories **is not signed** and apt-get wil warn you about installing packages from an untrusted source.
+ * Currently only for amd64, packages for i386 will be some later.
  ```
  sudo apt-get update
  sudo apt-get install gitlab
