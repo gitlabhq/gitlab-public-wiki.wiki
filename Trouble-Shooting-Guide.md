@@ -83,6 +83,18 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 If the "add-apt-repository" command is not found install it using:<br/>
     sudo apt-get install python-software-properties
 
+---
+
+**Error:** The following error is reported by Resque/Sidekiq when from a post receive push, if you have symlinked your `/home/git/repositories` directory.
+
+    undefined method `id' for nil:NilClass
+
+    /home/gitlab/gitlab/app/models/project.rb:104:in `find_with_namespace'
+    /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
+
+**Problem:** A symlink as the `repositories` directory is currently not supported  
+**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both GitLab and Resque/Sidekiq for the new path to be picked up.
+
 ## Resque
 
 **Note:** *Resque has been replaced by Sidekiq in 4.1 .*
@@ -157,19 +169,7 @@ If the "add-apt-repository" command is not found install it using:<br/>
 
 ---
 
-**Error:** The following error is reported by Resque when from a post receive push, if you have symlinked your `/home/git/repositories` directory.
-
-    undefined method `id' for nil:NilClass
-
-    /home/gitlab/gitlab/app/models/project.rb:104:in `find_with_namespace'
-    /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
-
-**Problem:** A symlink as the `repositories` directory is currently not supported  
-**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both GitLab and Resque for the new path to be picked up.
-
----
-
-**Error:** `rake aborted! cannot load such file -- omniauth/google/oauth2`    
+**Error:** `rake aborted! cannot load such file -- omniauth/google/oauth2` <br/>
 **Solution:** Open the Gemfile and find the line:
 
     gem 'omniauth-google-oauth2'
@@ -182,6 +182,6 @@ Save it  and run `rake` again.
 
 ---
 
-**Error:** `rake aborted! cannot load such file -- openssl`  (or similar)  
-**Problem:** Ruby is not properly compiled with OpenSSL support
+**Error:** `rake aborted! cannot load such file -- openssl`  (or similar) <br/>
+**Problem:** Ruby is not properly compiled with OpenSSL support <br/>
 **Solution:** Solutions explored in http://www.ruby-forum.com/topic/90083
