@@ -62,11 +62,11 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Error:** `ActionView::Template::Error (PG::Error: ERROR:  operator does not exist: character varying = integer ...` <br/>
 **Problem:** comparting integer values (in queries) to a text column (`notes.noteable_id`)<br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10213437 <br/>
-**Note:** this is a hack/temporary solution (see https://github.com/gitlabhq/gitlabhq/issues/1957#issuecomment-10372071)
+**Note:** this has been fixed since GitLab 4.0
 
 ## Sidekiq
 
-**Error:** ERROR: Error fetching message: ERR unknown command 'brpop'<br/>
+**Error:** 'ERROR: Error fetching message: ERR unknown command 'brpop'`<br/>
 **Error:** Notification emails are not sent <br/>
 **Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze and Ubuntu 10.04 LTS for example.<br/>
 **Solution:** https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
@@ -169,20 +169,19 @@ If the "add-apt-repository" command is not found install it using:<br/>
 
 ---
 
-**Error:** `rake aborted! cannot load such file -- omniauth/google/oauth2`  
-**Problem:**  Not exactly sure what causes this    
-**Solution:** Edit the Gemfile so that this line:
+**Error:** `rake aborted! cannot load such file -- omniauth/google/oauth2`    
+**Solution:** Open the Gemfile and find the line:
 
     gem 'omniauth-google-oauth2'
 
-to
+replace it with:
 
     gem 'omniauth-google-oauth2', :require => "omniauth-google-oauth2"
 
-and try the command again.
+Save it  and run `rake` again.
 
 ---
 
 **Error:** `rake aborted! cannot load such file -- openssl`  (or similar)  
-**Problem:** Openssl support not properly compiled with ruby  
-**Solution:** Solutions explorered [here](http://www.ruby-forum.com/topic/90083).
+**Problem:** Ruby is not properly compiled with OpenSSL support
+**Solution:** Solutions explored in http://www.ruby-forum.com/topic/90083
