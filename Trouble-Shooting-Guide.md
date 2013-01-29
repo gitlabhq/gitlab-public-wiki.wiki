@@ -33,6 +33,7 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Error:** `git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin` failing <br/>
 **Problem:** running SSH on an non-standard port (i.e. not 22) <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1063#issuecomment-6854410
+**Solution #2:** If you have run the gitolite setup command several times, or made some manual edits while creating the SSH keys, the "authorized_keys" files under /home/git/.ssh/ may need to be modified. Ensure that only one entry exists for the gitlab key, and that the entry is restricted to running the gitolite-shell command (e.g. command="/home/git/gitolite/src/gitolite-shell gitlab",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty)
 
 ## Gitolite
 
