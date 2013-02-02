@@ -186,3 +186,20 @@ Save it  and run `rake` again.
 **Error:** `rake aborted! cannot load such file -- openssl`  (or similar) <br/>
 **Problem:** Ruby is not properly compiled with OpenSSL support <br/>
 **Solution:** Solutions explored in http://www.ruby-forum.com/topic/90083
+
+---
+
+**Error:** Page not found (404) on project page <br/>
+**Problem:** Namespaces not properly migrated. <br/>
+**Solution:** Open your DB console and execute following statement:
+
+    UPDATE projects SET namespace_id = NULL WHERE namespace_id IS NOT NULL AND namespace_id NOT IN (SELECT namespaces.id FROM namespaces);
+
+That should fix projects with non-existing namespaces.
+
+---
+
+**Error:** `R any gitolite-admin admin_local_host_XXXXXXXX DENIED by fallthru` <br/>
+**Problem:** Admin user and Gitlab user have same SSH public keys. <br/>
+**Solution:** Remove SSH key from admin user or generate new ssh keys for gitlab user and repeat migration to new version (`rm /home/gitlab/.ssh/id_rsa*` and `sudo -u gitlab -H ssh-keygen`).
+
