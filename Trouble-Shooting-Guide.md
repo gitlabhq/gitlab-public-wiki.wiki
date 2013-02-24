@@ -68,7 +68,7 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 ## Sidekiq
 
 **Error:** 'ERROR: Error fetching message: ERR unknown command 'brpop'`<br/>
-**Error:** Notification emails are not sent <br/>
+**Error:** Notification emails are not sent and recently pushed commits aren't showing up in the home feed <br/>
 **Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze and Ubuntu 10.04 LTS for example.<br/>
 **Solution:** https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
 ### On Debian Squeeze:
