@@ -120,9 +120,15 @@ If the "add-apt-repository" command is not found install it using:<br/>
 
 ---
 
-**Error:** `no such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752)) <br/>
-**Problem:** task run in wrong environment <br/>
+**Error:** `no such file to load -- rb-inotify` when running rake (as seen in [#1752](https://github.com/gitlabhq/gitlabhq/issues/1752))<br/>
+**Problem:** task run in wrong environment<br/>
 **Solution:** add `RAILS_ENV=production` to the end of the command
+
+---
+
+**Error:** `no such file to load -- rb-inotify` when running `rake -T RAILS_ENV=production`<br/>
+**Problem:** `RAILS_ENV` is not set during collection of tasks, but apparently needs to be<br/>
+**Solution:** add `RAILS_ENV=production` to the *beginning* of the command: `RAILS_ENV=production bundle exec rake -T` (see this [comment](https://github.com/gitlabhq/gitlabhq/pull/2502#issuecomment-11954700) by [randx](https://github.com/randx))
 
 ---
 
@@ -202,4 +208,3 @@ That should fix projects with non-existing namespaces.
 **Error:** `R any gitolite-admin admin_local_host_XXXXXXXX DENIED by fallthru` <br/>
 **Problem:** Admin user and Gitlab user have same SSH public keys. <br/>
 **Solution:** Remove SSH key from admin user or generate new ssh keys for gitlab user and repeat migration to new version (`rm /home/gitlab/.ssh/id_rsa*` and `sudo -u gitlab -H ssh-keygen`).
-
