@@ -70,7 +70,7 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Error:** 'ERROR: Error fetching message: ERR unknown command 'brpop'`<br/>
 **Error:** Notification emails are not sent and recently pushed commits aren't showing up in the home feed <br/>
 **Problem:** brpop is only available since redis-server version 2.0.0 which is not shipped with Debian Squeeze and Ubuntu 10.04 LTS for example.<br/>
-**Solution:** https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
+**Solution:** Install new redis-server via backports, see → https://github.com/gitlabhq/gitlabhq/issues/2675#issuecomment-12504306
 ### On Debian Squeeze:
     echo "deb http://backports.debian.org/debian-backports squeeze-backports main" >> /etc/apt/sources.list
     apt-get update
@@ -82,7 +82,9 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
     sudo apt-get upgrade
 
 If the "add-apt-repository" command is not found install it using:<br/>
-    sudo apt-get install python-software-properties
+    `sudo apt-get install python-software-properties`
+
+Be sure to `stop` / `kill` all existing redis-server processes after installing the new redis-server (check via `ps -C redis-server`), restart afterwards.<br/>
 
 ---
 
