@@ -181,3 +181,109 @@ su git
 cd /home/git/gitlab
 bundle exec rake gitlab:check RAILS_ENV=production
 ```
+
+(Optional) Gitlab-CI (2.0 stable) installation script:
+```bash
+# Enable backports
+echo "deb http://backports.debian.org/debian-backports squeeze-backports main" >> /etc/apt/sources.list
+
+# System up-to-date
+apt-get update && apt-get dist-upgrade
+apt-get install sudo
+
+# Install all packages we need (nginx will be installed later... see :156)
+apt-get install -y 
+                    wget \
+                    curl \
+                    \
+                    gcc \
+                    make \
+                    build-essential \
+                    automake \
+                    checkinstall \
+                    \
+                    openssh-server \
+                    git-core \
+                    mysql-server \
+                    mysql-client \
+                    \
+                    libmysqlclient-dev \
+                    libxml2-dev \
+                    libxslt-dev \
+                    libcurl4-openssl-dev \
+                    libreadline6-dev \
+                    libc6-dev \
+                    libssl-dev \
+                    libmysql++-dev \
+                    zlib1g-dev \
+                    libyaml-dev \
+                    libpq-dev
+    
+apt-get install postfix
+apt-get install -t squeeze-backports redis-server 
+
+# Create User
+sudo adduser --disabled-login --gecos 'GitLab CI' gitlab_ci
+
+# Create MySQL Database
+mysql -u root -p
+    CREATE DATABASE IF NOT EXISTS `gitlab_ci_production` DEFAULT CHARACTER SET `utf8` COLLATE `utf8_unicode_ci`;
+    CREATE USER 'gitlab_ci'@'localhost' IDENTIFIED BY 'YOUR PASSWORD HERE';
+    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER ON `gitlab_ci_production`.* TO 'gitlab_ci'@'localhost';
+
+# Test SQL (need to enter YOUR PASSWORD)
+sudo -u git -H mysql -u gitlab_ci -p -D gitlab_ci_production
+
+su gitlab_ci
+
+    cd /home/gitlab_ci/
+
+    # Install Ruby RVM with ruby1.9.3
+    \curl -L https://get.rvm.io | bash -s stable
+    source ~/.profile
+    rvm
+    rvm get head
+    rvm reload
+    rvm install 1.9.3
+    rvm --default use 1.9.3
+    echo "source /home/git/.rvm/scripts/rvm" >> .bashrc
+    source /home/git/.rvm/scripts/rvm
+
+    # Install bundler
+    gem install bundler
+  
+    # Clone gitlab-ci
+    git clone https://github.com/gitlabhq/gitlab-ci.git
+    cd gitlab-ci
+    
+    # Checkout preferable version
+    sudo -u gitlab_ci -H  git checkout 2-0-stable
+    
+    # Create Tempdir
+    mkdir -p tmp/pids
+    
+    # Install required packages
+    bundle --without development test
+    
+    # Config database
+    cp config/database.yml.mysql config/database.yml
+    vim config/database.yml
+    
+    # Init application
+    bundle exec rake db:setup RAILS_ENV=production
+    bundle exec rake assets:precompile RAILS_ENV=production
+    bundle exec whenever -w RAILS_ENV=production
+    
+# Install init.d-script and run gitlab-ci's sidekiq and unicorn
+wget https://raw.github.com/gitlabhq/gitlab-ci/master/lib/support/init.d/gitlab_ci -P /etc/init.d/
+chmod +x /etc/init.d/gitlab_ci
+update-rc.d gitlab_ci defaults 21
+service gitlab_ci start
+
+# Install nginx and install gitlab-ci site-config
+apt-get install nginx
+wget https://raw.github.com/gitlabhq/gitlab-ci/master/lib/support/nginx/gitlab_ci -P /etc/nginx/sites-available/
+ln -s /etc/nginx/sites-available/gitlab_ci /etc/nginx/sites-enabled/gitlab_ci
+vim /etc/nginx/sites-enabled/gitlab_ci
+/etc/init.d/nginx restart
+```
