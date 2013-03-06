@@ -1,7 +1,7 @@
 As I reviewed the installation of my gitlab I created this script for users somehow more advanced on the topic.
 
 So I don't have to read the install.md of the public doc's and need to scroll and think all the way :)
-I also did removed the unnecessary sudo callling all the time and su'ed to the user instead.
+I also did removed the unnecessary sudo callling all the time and su'ed to the user instead, as I also had problems getting sudo and rvm working correctly for executing the rake commands, as I would have need to cd in the gitlab, as the -i switch, which I would have needed to execute the RVM environment sourcing, will kick me to the ~ home path of the user. So I there would be the need of an script doing the work. Scripts however should not be executed via sudo as the application the script calls maybe don't get executed in the sudo context and so on and so of, thats why I replaced sudo with su in most cases.
 
 Next addition: I use RVM for all ruby projects to keep the public server space clean of ruby (or if you have redmine installed via debian packages and don't want to mess with it etc.). So I added this to Gitlab's installation proccess, similiar as the Gitlab-CI uses RVM.
 
