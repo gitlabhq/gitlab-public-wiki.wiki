@@ -78,8 +78,24 @@ apt-get install python
 # Ensure python2 exists (needed by gitlab)
 which python2 || ln -s /usr/bin/python /usr/bin/python2
 
+
 # Add Gitlab user
 adduser --disabled-login --gecos 'GitLab' git
+
+
+# Create Database
+mysql -u root -p
+
+    CREATE USER 'gitlab'@'localhost' IDENTIFIED BY 'YOUR GITLAB PASSWORD';
+    CREATE DATABASE IF NOT EXISTS `gitlabhq_production` DEFAULT CHARACTER SET `utf8` COLLATE `utf8_unicode_ci`;
+    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER ON `gitlabhq_production`.* TO 'gitlab'@'localhost';
+    \q
+
+
+# Test SQL (need to enter YOUR GITLAB PASSWORD)
+mysql -u gitlab -p -D gitlabhq_production
+
+
 su git
     # Set git username and email
     git config --global user.name  "GitLab"
@@ -87,8 +103,12 @@ su git
 
     # Install Ruby RVM with ruby1.9.3
     \curl -L https://get.rvm.io | bash -s stable
+
+    echo "source /home/git/.rvm/scripts/rvm" >> .bashrc
+
+    source /home/git/.rvm/scripts/rvm
     source ~/.profile
-    rvm
+
     rvm get head
     rvm reload
     rvm install 1.9.3
@@ -106,51 +126,33 @@ su git
     vim config.yml
     ./bin/install
 
-    exit
+    cd /home/git
 
-# Create Database
-mysql -u root -p
-
-    CREATE USER 'gitlab'@'localhost' IDENTIFIED BY 'YOUR GITLAB PASSWORD HERE';
-    CREATE DATABASE IF NOT EXISTS `gitlabhq_production` DEFAULT CHARACTER SET `utf8` COLLATE `utf8_unicode_ci`;
-    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER ON `gitlabhq_production`.* TO 'gitlab'@'localhost';
-    \q
+    # Clone gitlab
+    git clone https://github.com/gitlabhq/gitlabhq.git gitlab
+    cd /home/git/gitlab
+    cp config/gitlab.yml.example config/gitlab.yml
+    vim config/gitlab.yml
 
 
-# Test SQL (need to enter YOUR GITLAB PASSWORD)
-sudo -u git -H mysql -u gitlab -p -D gitlabhq_production
+    chmod -R u+rwX  log/
+    chmod -R u+rwX  tmp/
 
-cd /home/git
+    # Create directory for satellites
+    mkdir /home/git/gitlab-satellites
 
-# Clone gitlab
-sudo -u git -H git clone https://github.com/gitlabhq/gitlabhq.git gitlab
-cd /home/git/gitlab
-sudo -u git -H cp config/gitlab.yml.example config/gitlab.yml
-vim config/gitlab.yml
+    # Create temp and make sure its wirtable
+    mkdir tmp/pids/
+    chmod -R u+rwX  tmp/pids/
 
+    # Copy config templates
+    cp config/unicorn.rb.example config/unicorn.rb
+    cp config/database.yml.mysql config/database.yml
 
-# Make sure GitLab can write to the log/ and tmp/ directories
-chown -R git log/
-chown -R git tmp/
-chmod -R u+rwX  log/
-chmod -R u+rwX  tmp/
+    # Configure database
+    vim config/database.yml
 
-# Create directory for satellites
-sudo -u git -H mkdir /home/git/gitlab-satellites
-
-# Create temp and make sure its wirtable
-sudo -u git -H mkdir tmp/pids/
-sudo chmod -R u+rwX  tmp/pids/
-
-# Copy config templates
-sudo -u git -H cp config/unicorn.rb.example config/unicorn.rb
-sudo -u git cp config/database.yml.mysql config/database.yml
-
-# Configure database
-vim config/database.yml
-
-# Setup gitlab dependencies and database
-su git
+    # Setup gitlab dependencies and database
     gem install charlock_holmes --version '0.6.9'
     bundle install --deployment --without development test postgres
 
