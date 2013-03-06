@@ -9,7 +9,7 @@ The script implies that you are the 'root' user. If commands are executed as ano
 
 Do not copy this in a .sh and execute it. It is intended to be used as copy-paste script. It would be too complex and easily broken by updates @master if I would add more magic to do the whole configuration stuff automatically
 
-Ohh yea, the script installs the @master branch as it offers the most features (like redmine integration) in a somewhat usable state.
+Ohh yea, the script installs the @master branch as it offers the most features (like redmine integration, gitolite -> gitlab-shell thus working project/user management) in a somewhat usable state.
 If you want to change the version just look at the available branches after cloning the gitlab project with <code>git branch -a</code> and select one with <code>git checkout branch-name-here</code>
 
 The Script:
