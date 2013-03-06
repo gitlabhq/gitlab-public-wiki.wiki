@@ -126,6 +126,12 @@ su git
     vim config.yml
     ./bin/install
 
+    # Adjust the shebang for RVM
+    # After fresh checkout: #!/usr/bin/env ruby
+    # Change it to: #!/usr/bin/env /home/git/.rvm/bin/ruby
+    vim bin/gitlab-shell
+
+
     cd /home/git
 
     # Clone gitlab
