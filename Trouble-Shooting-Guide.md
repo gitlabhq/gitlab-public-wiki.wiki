@@ -111,8 +111,8 @@ Be sure to `stop` / `kill` all existing redis-server processes after installing 
 ## GitLab
 
 **Error:** `TypeError (can't dump anonymous class Class)` <br/>
-**Problem:** wrong Ruby version (i.e. < 1.9.3) <br/>
-**Solution:** update your Ruby interpreter
+**Problem:** wrong Ruby version (i.e. < 1.9.3) or your interpreter was not compiled with YAML support<br/>
+**Solution:** update your Ruby interpreter (or recompile making sure that it links with libyaml correctly)
 
 ---
 
