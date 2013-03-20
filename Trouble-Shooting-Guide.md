@@ -35,6 +35,20 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1063#issuecomment-6854410
 **Solution #2:** If you have run the gitolite setup command several times, or made some manual edits while creating the SSH keys, the "authorized_keys" files under /home/git/.ssh/ may need to be modified. Ensure that only one entry exists for the gitlab key, and that the entry is restricted to running the gitolite-shell command (e.g. command="/home/git/gitolite/src/gitolite-shell gitlab",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty)
 
+## Gitlab Shell
+
+**Error:** 
+
+```
+$ git push origin master
+/usr/local/lib/ruby/1.9.1/net/http.rb:762:in initialize': getaddrinfo: Name or service not known (SocketError)
+```
+
+**Problem:** `/home/git/gitlab-shell/config.yml` has wrong gitlab_url. Make sure it has `/` at the end of url<br />
+**Solution:** Fix gitlab_url
+
+
+
 ## Gitolite
 
 **Error:** `/home/git/.gitolite/hooks/common/post-receive exists? ............NO` <br />
