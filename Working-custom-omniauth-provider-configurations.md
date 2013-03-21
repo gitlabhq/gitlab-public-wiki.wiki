@@ -36,7 +36,7 @@ The readme for rpam-ruby19 notes that "Users whould be aware that on systems usi
 
 But their soluton (chmod 2755 /sbin/unix_chkpwd) doesn't work on a current Ubuntu system. Thus, the user executing unix_chkpwd via PAM can only check their own password and no other.
 
-## Working kerberos Configuration
+## Working [kerberos](https://github.com/jgraichen/omniauth-kerberos/) Configuration
 Authentication via kerberos isn't officially supported.
 
 ### Install Process
