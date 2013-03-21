@@ -50,6 +50,6 @@ Authentication via kerberos isn't officially supported.
         :title => 'Super auth kerberos qui roxe du poney'
       ```
 
-* Add icons for the new provider into the `vendor/assets/images/authbuttons` directory, you can find some more popular ones over [here](https://github.com/intridea/authbuttons
+* Add icons for the new provider into the `vendor/assets/images/authbuttons` directory, you can find some more popular ones over [here](https://github.com/intridea/authbuttons)
 * Restart GitLab
 * The link to use kerberos backend will now appear on the login page :-)
