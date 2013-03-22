@@ -40,7 +40,7 @@ But their soluton (chmod 2755 /sbin/unix_chkpwd) doesn't work on a current Ubunt
 Authentication via kerberos isn't officially supported.
 
 ### Install Process
-* Have the  `libkrb5-devpackage` installed
+* Have the  `libkrb5-dev` package installed
 * Add `gem 'omniauth-kerberos', '0.2.0'` to Gemfile and do a bundle update (`bundle install --without development test mysql --no-deployment`)
 * Adding kerberos to the gitlab.yml with - { name: 'kerberos' } is necessary, but insufficient : the next step is essential
 * Add to the `config/initializers/devise.rb` file
