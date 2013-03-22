@@ -42,8 +42,8 @@ Authentication via kerberos isn't officially supported.
 ### Install Process
 * Have the  `libkrb5-devpackage` installed
 * Add `gem 'omniauth-kerberos', '0.2.0'` to Gemfile and do a bundle update (`bundle install --without development test mysql --no-deployment`)
-* NB:Adding kerberos to the gitlab.yml with - { name: 'kerberos' } won't work
-* Add to the `config/initalizers/devise.rb` file
+* NB:Adding kerberos to the gitlab.yml with - { name: 'kerberos' } is necessary, but insufficient : the next step is essential.
+* Add to the `config/initializers/devise.rb` file
 
       ```ruby
       config.omniauth :kerberos,
