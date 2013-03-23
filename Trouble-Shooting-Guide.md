@@ -225,3 +225,19 @@ That should fix projects with non-existing namespaces.
 **Error:** `R any gitolite-admin admin_local_host_XXXXXXXX DENIED by fallthru` <br/>
 **Problem:** Admin user and Gitlab user have same SSH public keys. <br/>
 **Solution:** Remove SSH key from admin user or generate new ssh keys for gitlab user and repeat migration to new version (`rm /home/gitlab/.ssh/id_rsa*` and `sudo -u gitlab -H ssh-keygen`).
+
+---
+
+**Error:** link_to helper failed with routing error after upgrade to GitLab 5 <br/>
+**Problem:** Some users have no `username` field filled. <br/>
+**Solution:** Fill `username` field.
+
+Typical way:
+
+```bash
+RAILS_ENV=production bundle exec rails console
+```
+
+```ruby
+User.where(:username => nil).each { |u| u.username = u.email.sub(/@.+/, ''); u.save! }
+```
