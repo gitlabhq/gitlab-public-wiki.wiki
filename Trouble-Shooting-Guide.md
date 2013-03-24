@@ -189,7 +189,7 @@ Be sure to `stop` / `kill` all existing redis-server processes after installing 
 **Error:** commits pushed to Gitlab not showing (as seen in [#365](https://github.com/gitlabhq/gitlabhq/issues/365))<br/>
 **Problem:** gitlab user and group not setup properly <br/>
 **Solution:** follow the appropriate steps in the [Installation Guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md#3-install-gitolite).
-It may also be that the git directory containing the repo's does not have proper permissions.  If not, "chmod g+rwx" it.
+It may also be that the git directory containing the repo's does not have proper permissions.  If not, "chmod g+rx" it.
 
 ---
 
