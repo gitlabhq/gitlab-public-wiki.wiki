@@ -6,3 +6,4 @@ These have been reported to work, but we can't guarantee it stays this way. Guid
 * [Unofficial Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
 * [Unofficial Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
 * [Unofficial Installation with Puppet](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
+* [Unofficial CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
