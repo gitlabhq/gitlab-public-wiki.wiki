@@ -47,6 +47,7 @@ $ git push origin master
 **Problem:** `/home/git/gitlab-shell/config.yml` has wrong gitlab_url. Make sure it has `/` at the end of url<br />
 **Solution:** Fix gitlab_url
 
+---
 
 **Error:**
 
