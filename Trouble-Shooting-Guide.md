@@ -48,6 +48,25 @@ $ git push origin master
 **Solution:** Fix gitlab_url
 
 
+**Error:**
+
+```
+$ git push origin master
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+$ ssh git@your_server_here
+Server refused to allocate pty
+/home/git/gitlab-shell/bin/gitlab-shell:8: undefined method 'require_relative' for main:Object (NoMethodError)
+```
+
+**Problem:** You are using system-wide RVM. <br />
+**Solution:** Run the following as a user who has RVM set up correctly.:
+```
+env | grep -E "^(GEM_HOME|PATH|RUBY_VERSION|MY_RUBY_HOME|GEM_PATH)=" > /var/tmp/tempenv
+sudo -u git -H cp /var/tmp/tempenv /home/git/.ssh/environment
+```
 
 ## Gitolite
 
