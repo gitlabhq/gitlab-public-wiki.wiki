@@ -20,7 +20,7 @@ The easiest way is by running the self diagnosis command (note that you must be 
 sudo -u gitlab -H bundle exec rake gitlab:app:status RAILS_ENV=production
 
 # for GitLab 4.0 and later
-sudo -u gitlab -H bundle exec rake gitlab:check RAILS_ENV=production
+sudo -u git -H bundle exec rake gitlab:check RAILS_ENV=production
 ```
 
 If you are **all green** you should have eliminated most of the obvious error sources.
