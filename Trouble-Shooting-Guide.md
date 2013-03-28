@@ -19,7 +19,10 @@ The easiest way is by running the self diagnosis command (note that you must be 
 # for GitLab 3.1 and earlier
 sudo -u gitlab -H bundle exec rake gitlab:app:status RAILS_ENV=production
 
-# for GitLab 4.0 and later
+# for GitLab 4.0 and later (uses gitlab user)
+sudo -u gitlab -H bundle exec rake gitlab:check RAILS_ENV=production
+
+# for GitLab 5.0 and later (uses git user)
 sudo -u git -H bundle exec rake gitlab:check RAILS_ENV=production
 ```
 
