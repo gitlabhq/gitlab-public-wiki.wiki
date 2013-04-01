@@ -74,6 +74,8 @@ sudo -u git -H cp /var/tmp/tempenv /home/git/.ssh/environment
 
 ## Gitolite
 
+**Note:** *Gitolite has been replaced by GitLab Shell in 5.0 .*
+
 **Error:** `/home/git/.gitolite/hooks/common/post-receive exists? ............NO` <br />
 **Problem:** `/home/git/.gitolite` has wrong permissions <br />
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1766#issuecomment-9760429
