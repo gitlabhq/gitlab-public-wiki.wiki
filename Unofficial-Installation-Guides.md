@@ -12,7 +12,7 @@ For the official installation options please see [the readme](https://github.com
 * [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
 * [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
 
-# GitLab guides for older versions, only for reference, **do not use**!
+# GitLab guides for older versions, only for reference, do not use!
 
 * [Unofficial Installation of v4.2 with Puppet](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
 * [Unofficial Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
