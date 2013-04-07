@@ -6,6 +6,7 @@ For the official installation options please see [the readme](https://github.com
 
 * [Unofficial CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
 * [Unofficial Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
+* [Unofficial Installation of v5.0 with Puppet](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
 
 # GitLab guides for packaging
 
@@ -14,6 +15,5 @@ For the official installation options please see [the readme](https://github.com
 
 # GitLab guides for older versions, only for reference, do not use!
 
-* [Unofficial Installation of v4.2 with Puppet](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
 * [Unofficial Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
 * [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
