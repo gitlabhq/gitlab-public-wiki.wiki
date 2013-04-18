@@ -175,9 +175,7 @@ Be sure to `stop` / `kill` all existing redis-server processes after installing 
 
 **Error:** `RuntimeError: Satellite doesn't exist` <br/>
 **Problem:** satellite repos don't exists <br/>
-**Solution:** run 
-
-Run the following command:
+**Solution:** Run the following command:
 
 ```sh
 # for GitLab 3.1 and earlier
