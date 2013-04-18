@@ -175,7 +175,22 @@ Be sure to `stop` / `kill` all existing redis-server processes after installing 
 
 **Error:** `RuntimeError: Satellite doesn't exist` <br/>
 **Problem:** satellite repos don't exists <br/>
-**Solution:** run `sudo -u gitlab -H bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production` (for GitLab 3.1 and earlier) or `sudo -u gitlab -H bundle exec rake gitlab:satellites:create RAILS_ENV=production` (for GitLab 4.0 and later). You may also need to remove the `tmp/repo_satellites` directory and rerun the rake task.
+**Solution:** run 
+
+Run the following command:
+
+```sh
+# for GitLab 3.1 and earlier
+sudo -u gitlab -H bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production
+
+# for GitLab 4.0 and later (uses gitlab user)
+sudo -u gitlab -H bundle exec rake gitlab:satellites:create RAILS_ENV=production
+
+# for GitLab 5.0 and later (uses git user)
+sudo -u git -H bundle exec rake gitlab:satellites:create RAILS_ENV=production
+```
+
+You may also need to remove the `tmp/repo_satellites` directory and rerun the rake task.
 
 ---
 
