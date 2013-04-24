@@ -279,3 +279,10 @@ RAILS_ENV=production bundle exec rails console
 ```ruby
 User.where(:username => nil).each { |u| u.username = u.email.sub(/@.+/, ''); u.save! }
 ```
+
+---
+
+ **Error:** File browsing does not show the last commit of file.
+ **Error:** File browsing is not working at all.
+ **Problem:** Gitlab needs the option `follow` of the `git-lab` command which is not available in older versions of git.
+ **Solution:** Update git for at least 1.7.10.4.
