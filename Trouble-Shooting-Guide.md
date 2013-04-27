@@ -70,6 +70,7 @@ Server refused to allocate pty
 ```
 env | grep -E "^(GEM_HOME|PATH|RUBY_VERSION|MY_RUBY_HOME|GEM_PATH)=" > /var/tmp/tempenv
 sudo -u git -H cp /var/tmp/tempenv /home/git/.ssh/environment
+echo "PermitUserEnvironment yes" >> /etc/ssh/sshd_config
 ```
 
 ## Gitolite
