@@ -8,6 +8,7 @@ For the official installation options please see [the readme](https://github.com
 * [Unofficial Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
 * [Unofficial Installation of v5.1 with Puppet](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
 * [Unofficial OpenSUSE 12.3 guide for v5.0](http://www.linuxpro.com.br/blog/2013/04/install-gitlab-opensuse-12-3/)
+* [Unofficial FreeBSD guide for latest stable](https://github.com/gitlab-freebsd/gitlabhq/blob/freebsd/doc/install/installation.md)
 
 # GitLab guides for packaging
 
