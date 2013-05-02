@@ -253,7 +253,7 @@ Save it  and run `rake` again.
 
 **Error:** Page not found (404) on project page <br/>
 **Problem:** Namespaces not properly migrated. <br/>
-**Solution:** Open your DB console and execute following statement:
+**Solution:** Open your MysqlDB console and execute following statement:
 
     UPDATE projects SET namespace_id = NULL WHERE namespace_id IS NOT NULL AND namespace_id NOT IN (SELECT namespaces.id FROM namespaces);
 
@@ -283,7 +283,9 @@ User.where(:username => nil).each { |u| u.username = u.email.sub(/@.+/, ''); u.s
 
 ---
 
- **Error:** File browsing does not show the last commit of file. <br />
- **Error:** File browsing is not working at all. <br />
- **Problem:** Gitlab needs the option `follow` of the `git-lab` command which is not available in older versions of git. <br />
- **Solution:** Update git for at least 1.7.10.4. <br />
+**Error:** File browsing does not show the last commit of file. <br />
+**Error:** File browsing is not working at all. <br />
+**Error:** "Loading commit data..." never end (looping forever).  <br />
+**Problem:** Gitlab needs the option `follow` of the `git-lab` command which is not available in older versions of git. <br />
+**Solution:** Update git for at least 1.7.10.4. <br />
+
