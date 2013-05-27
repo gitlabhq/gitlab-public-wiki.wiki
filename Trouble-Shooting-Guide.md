@@ -53,7 +53,7 @@ command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-po
 **Error:** clone from http doesn't work <br/>
 **Problem:**
 ```
-git clone git.myserver.com:mygroup/proj1.git doesn't work
+git clone http://git.myserver.com:mygroup/proj1.git doesn't work
 ```
 **Solution:** update gitlab nginx config: https://github.com/gitlabhq/gitlabhq/issues/3384#issuecomment-15457287
 
