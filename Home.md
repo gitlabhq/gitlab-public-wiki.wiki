@@ -7,6 +7,7 @@ Welcome to the gitlab-public-wiki wiki!
 
 * [[Hooks]]
 * [[Working Custom Omniauth Provider Configurations]]
+* [LDAP/Active Directory Authentication ](https://raymii.org/s/tutorials/Gitlab_and_Active_Directory_LDAP_Authentication.html)
 
 ## Sketches for new features
 
