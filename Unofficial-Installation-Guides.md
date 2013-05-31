@@ -2,21 +2,22 @@
 
 For the official installation options please see [the readme](https://github.com/gitlabhq/gitlabhq#installation).
 
-# GitLab 5.x guides
+# Unofficial guides for GitLab 5.x 
 
-* [Unofficial CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
-* [Unofficial Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
-* [Unofficial Installation of v5.2 with Puppet](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
-* [Unofficial OpenSUSE 12.3 guide for v5.0](http://www.linuxpro.com.br/blog/2013/04/install-gitlab-opensuse-12-3/)
-* [Unofficial FreeBSD guide for latest stable](https://github.com/gitlab-freebsd/gitlabhq/blob/freebsd/doc/install/installation.md)
+* [CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
+* [Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
+* [Puppet installation for v5.2](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
+* [OpenSUSE 12.3 guide for v5.0](http://www.linuxpro.com.br/blog/2013/04/install-gitlab-opensuse-12-3/)
+* [FreeBSD guide for v5.1 or v5.2](https://github.com/gitlab-freebsd/gitlabhq/blob/freebsd/doc/install/installation.md)
+* [OSX guide for v5.2](http://thoughtpointers.net/2013/05/23/installing-gitlab-v52-on-os-x/) 
 
-# GitLab guides for packaging
+# Unofficial guides for GitLab packaging
 
 * [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
 * [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
 
-# GitLab guides for older versions, only for reference, do not use!
+# Unofficial guides for GitLab 4.x and older versions, only for reference, do not use!
 
-* [Unofficial Mac OS X guide for v4.2](http://createdbypete.com/articles/installing-gitlab-on-mac-os-x-and-mac-os-x-server/)
-* [Unofficial Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
-* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
+* [Mac OS X guide for v4.2](http://createdbypete.com/articles/installing-gitlab-on-mac-os-x-and-mac-os-x-server/)
+* [Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
+* [CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
