@@ -18,7 +18,7 @@ For the official installation options please see [the readme](https://github.com
 
 # Unofficial guides for GitLab 4.x and older
 
-**only for reference, do not use!**
+**For reference only, do not use version 4.x and older since they are hard to install and hard to upgrade to 5.x**
 
 * [Mac OS X guide for v4.2](http://createdbypete.com/articles/installing-gitlab-on-mac-os-x-and-mac-os-x-server/)
 * [Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
