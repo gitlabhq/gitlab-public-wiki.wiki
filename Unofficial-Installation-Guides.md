@@ -2,7 +2,7 @@
 
 For the official installation options please see [the readme](https://github.com/gitlabhq/gitlabhq#installation).
 
-# Unofficial guides for GitLab 5.x 
+## Unofficial guides for GitLab 5.x 
 
 * [CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
 * [Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
@@ -11,12 +11,12 @@ For the official installation options please see [the readme](https://github.com
 * [FreeBSD guide for v5.1 or v5.2](https://github.com/gitlab-freebsd/gitlabhq/blob/freebsd/doc/install/installation.md)
 * [OSX guide for v5.2](http://thoughtpointers.net/2013/05/23/installing-gitlab-v52-on-os-x/) 
 
-# Unofficial guides for GitLab packaging
+## Unofficial guides for GitLab packaging
 
 * [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
 * [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
 
-# Unofficial guides for GitLab 4.x and older
+## Unofficial guides for GitLab 4.x and older
 
 **For reference only, do not use version 4.x and older since they are hard to install and hard to upgrade to 5.x**
 
