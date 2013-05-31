@@ -16,7 +16,9 @@ For the official installation options please see [the readme](https://github.com
 * [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
 * [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
 
-# Unofficial guides for GitLab 4.x and older versions, only for reference, do not use!
+# Unofficial guides for GitLab 4.x and older
+
+## only for reference, do not use!
 
 * [Mac OS X guide for v4.2](http://createdbypete.com/articles/installing-gitlab-on-mac-os-x-and-mac-os-x-server/)
 * [Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
