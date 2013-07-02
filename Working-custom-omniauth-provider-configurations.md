@@ -53,3 +53,17 @@ Authentication via kerberos isn't officially supported.
 * Add icons for the new provider into the `vendor/assets/images/authbuttons` directory, you can find some more popular ones over [here](https://github.com/intridea/authbuttons)
 * Restart GitLab
 * The link to use kerberos backend will now appear on the login page :-)
+
+## Working [CAS](https://github.com/dlindahl/omniauth-cas) Configuration
+Authentication via CAS isn't officially supported.
+
+### Install Process
+* Add `gem 'omniauth-cas'` to Gemfile and do a bundle update (`bundle install --without development test mysql --no-deployment`)
+* Add CAS to the gitlab.yml with `- { name: 'cas' }` under `providers:`
+* Add to the `config/initializers/devise.rb` file
+
+      ```ruby
+      config.omniauth :cas, url: 'https://sso.example.com/', disable_ssl_verification: false
+      ```
+
+* Restart GitLab
