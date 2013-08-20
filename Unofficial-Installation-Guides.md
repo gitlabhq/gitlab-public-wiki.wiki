@@ -12,6 +12,7 @@ For the official installation options please see [the readme](https://github.com
 * [FreeBSD guide for v5.1 or v5.2](https://github.com/gitlab-freebsd/gitlabhq/blob/freebsd/doc/install/installation.md)
 * [OSX guide for v5.2](http://thoughtpointers.net/2013/05/23/installing-gitlab-v52-on-os-x/) 
 * [Gentoo guide for v5.3](https://wiki.gentoo.org/wiki/Gitlab)
+* [Installing Gitlab with RVM (Tested on Ubuntu)](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Installing-Gitlab-with-RVM)
 
 ## Unofficial guides for GitLab packaging
 
