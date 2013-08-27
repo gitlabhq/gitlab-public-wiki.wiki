@@ -6,8 +6,9 @@ If you don't know where to start you should begin with the *General* section bel
 Any help is welcome.
 
 1. You have encountered a problem that is not mentioned here?
-1. Visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq)
-1. Add the problem description and the solution to this Wiki.
+2. Visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq)
+3. Add the problem description and the solution to this Wiki.
+4. Remember to add three dashes `---` between errors for better distinction. 
 
 
 # Sections
@@ -49,6 +50,8 @@ command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-po
 ```
 
 **Solution:** Remove the key not start with gitlab-shell in the server ~/.ssh/authorized_keys
+
+---
 
 **Error:** clone from http doesn't work <br/>
 **Problem:**
@@ -95,11 +98,6 @@ Then restart Nginx, the issue should be fixed. See [issue 4893](https://github.c
 
 ## SSH
 
-**Error:** `git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin` failing <br/>
-**Problem:** running SSH on an non-standard port (i.e. not 22) <br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1063#issuecomment-6854410
-**Solution #2:** If you have run the gitolite setup command several times, or made some manual edits while creating the SSH keys, the "authorized_keys" files under /home/git/.ssh/ may need to be modified. Ensure that only one entry exists for the gitlab key, and that the entry is restricted to running the gitolite-shell command (e.g. command="/home/git/gitolite/src/gitolite-shell gitlab",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty)
-
 **Error:** 
 ```
 $ git push origin master
@@ -110,8 +108,8 @@ In your server logs (/var/log/auth.log):
 ```
 User git not allowed because account is locked
 ```
-**Problem:** On some linux distros the adduser script creates an entry in etc/shadow starting with git:!:... <br/>
-**Solution:** change git:!: to git:*:
+**Problem:** On some linux distros the adduser script creates an entry in `/etc/shadow` starting with `git:!:...` <br/>
+**Solution:** change `git:!:` to `git:*:`.
 
 ## Git
 
@@ -154,21 +152,6 @@ sudo -u git -H cp /var/tmp/tempenv /home/git/.ssh/environment
 echo "PermitUserEnvironment yes" >> /etc/ssh/sshd_config
 ```
 
-## Gitolite
-
-**Note:** *Gitolite has been replaced by GitLab Shell in 5.0 .*
-
-**Error:** `/home/git/.gitolite/hooks/common/post-receive exists? ............NO` <br />
-**Problem:** `/home/git/.gitolite` has wrong permissions <br />
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1766#issuecomment-9760429
-
----
-
-**Error:** `remote: FATAL: git config 'core.sharedRepository' not allowed` when pushing <br/>
-**Error:** `error: insufficient permission for adding an object to repository database ./objects` after pushing over HTTP <br/>
-**Error:** adding/removing projects and SSH keys fail <br/>
-**Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
 
 ## MySQL
 
@@ -206,28 +189,6 @@ If the "add-apt-repository" command is not found install it using:<br/>
     `sudo apt-get install python-software-properties`
 
 Be sure to `stop` / `kill` all existing redis-server processes after installing the new redis-server (check via `ps -C redis-server`), restart afterwards.<br/>
-
----
-
-**Error:** The following error is reported by Resque/Sidekiq when from a post receive push, if you have symlinked your `/home/git/repositories` directory.
-
-    undefined method `id' for nil:NilClass
-
-    /home/gitlab/gitlab/app/models/project.rb:104:in `find_with_namespace'
-    /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
-
-**Problem:** A symlink as the `repositories` directory is currently not supported  
-**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both GitLab and Resque/Sidekiq for the new path to be picked up.
-
-## Resque
-
-**Note:** *Resque has been replaced by Sidekiq in 4.1 .*
-
-**Error:** Notification emails are not sent <br/>
-**Error:** Project Activity page is always blank (as seen in [#918](https://github.com/gitlabhq/gitlabhq/issues/918)) <br/>
-**Error:** System Hooks not firing (as seen in [#1205](https://github.com/gitlabhq/gitlabhq/issues/1205)) <br/>
-**Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
-**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
 
 ## GitLab
 
@@ -369,3 +330,52 @@ User.where(:username => nil).each { |u| u.username = u.email.sub(/@.+/, ''); u.s
 **Error:** "Loading commit data..." never end (looping forever).  <br />
 **Problem:** Gitlab needs the option `follow` of the `git-lab` command which is not available in older versions of git. <br />
 **Solution:** Update git for at least 1.7.10.4. <br />
+
+# Deprecated
+
+
+## Gitolite
+
+**Note:** *Gitolite has been replaced by GitLab Shell in 5.0 .*
+
+**Error:** `git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin` failing <br/>
+**Problem:** running SSH on an non-standard port (i.e. not 22) <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1063#issuecomment-6854410
+**Solution #2:** If you have run the gitolite setup command several times, or made some manual edits while creating the SSH keys, the "authorized_keys" files under /home/git/.ssh/ may need to be modified. Ensure that only one entry exists for the gitlab key, and that the entry is restricted to running the gitolite-shell command (e.g. command="/home/git/gitolite/src/gitolite-shell gitlab",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty)
+
+---
+
+**Error:** `/home/git/.gitolite/hooks/common/post-receive exists? ............NO` <br />
+**Problem:** `/home/git/.gitolite` has wrong permissions <br />
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1766#issuecomment-9760429
+
+---
+
+**Error:** `remote: FATAL: git config 'core.sharedRepository' not allowed` when pushing <br/>
+**Error:** `error: insufficient permission for adding an object to repository database ./objects` after pushing over HTTP <br/>
+**Error:** adding/removing projects and SSH keys fail <br/>
+**Problem:** Gitolite is not configured properly, so file permissions are not set correctly.<br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/pull/1719
+
+## Resque
+
+**Note:** *Resque has been replaced by Sidekiq in 4.1 .*
+
+**Error:** Notification emails are not sent <br/>
+**Error:** Project Activity page is always blank (as seen in [#918](https://github.com/gitlabhq/gitlabhq/issues/918)) <br/>
+**Error:** System Hooks not firing (as seen in [#1205](https://github.com/gitlabhq/gitlabhq/issues/1205)) <br/>
+**Problem:** Resque is not running or the PID file has wrong file permissions/ownership <br/>
+**Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1068#issuecomment-6904135
+
+---
+
+**Error:** The following error is reported by Resque/Sidekiq when from a post receive push, if you have symlinked your `/home/git/repositories` directory.
+
+    undefined method `id' for nil:NilClass
+
+    /home/gitlab/gitlab/app/models/project.rb:104:in `find_with_namespace'
+    /home/gitlab/gitlab/app/workers/post_receive.rb:9:in `perform'
+
+**Problem:** A symlink as the `repositories` directory is currently not supported  
+**Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both GitLab and Resque/Sidekiq for the new path to be picked up.
+
