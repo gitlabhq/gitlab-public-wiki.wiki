@@ -100,6 +100,19 @@ Then restart Nginx, the issue should be fixed. See [issue 4893](https://github.c
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1063#issuecomment-6854410
 **Solution #2:** If you have run the gitolite setup command several times, or made some manual edits while creating the SSH keys, the "authorized_keys" files under /home/git/.ssh/ may need to be modified. Ensure that only one entry exists for the gitlab key, and that the entry is restricted to running the gitolite-shell command (e.g. command="/home/git/gitolite/src/gitolite-shell gitlab",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty)
 
+**Error:** 
+```
+$ git push origin master
+Permission denied (publickey).
+fatal: The remote end hung up unexpectedly
+```
+In your server logs (/var/log/auth.log): 
+```
+User git not allowed because account is locked
+```
+**Problem:** On some linux distros the adduser script creates an entry in etc/shadow starting with git:!:... <br/>
+**Solution:** change git:!: to git:*:
+
 ## Git
 
 **Error:** Various strange errors loading commit data. (See: [#3614](https://github.com/gitlabhq/gitlabhq/issues/3614), [#3666](https://github.com/gitlabhq/gitlabhq/issues/3666) and [#3979](https://github.com/gitlabhq/gitlabhq/issues/3979) )<br/>
