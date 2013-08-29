@@ -2,6 +2,10 @@
 
 For the official installation options please see [the readme](https://github.com/gitlabhq/gitlabhq#installation).
 
+## Unofficial guides for GitLab 6.x 
+
+* [OSX guide for v6.0](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X) 
+
 ## Unofficial guides for GitLab 5.x 
 
 * [CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
