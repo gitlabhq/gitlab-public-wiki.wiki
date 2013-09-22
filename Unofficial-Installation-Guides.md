@@ -4,7 +4,8 @@ For the official installation options please see [the readme](https://github.com
 
 ## Unofficial guides for GitLab 6.x 
 
-* [OSX guide for v6.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X) 
+* [OSX guide for v6.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X)
+* [Gentoo guide for v6.x](https://github.com/cvut/gentoo-overlay/wiki/Installation-guide-for-GitLab-6.x)
 
 ## Unofficial guides for GitLab 5.x 
 
