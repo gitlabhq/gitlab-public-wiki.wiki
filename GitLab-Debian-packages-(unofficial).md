@@ -30,7 +30,7 @@
 1. Temporary files in /var/cache/gitlab
 1. Use some ruby libraries from system packages, not from gems in bundle.
  * currently only sqlite3, mysql and charlock_holmes, but there are plans to add other libraries.
-1. no mysql2 support. use mysql library intead.
+1. no mysql2 support. use mysql library instead.
 1. Use system gitolite
 
 
