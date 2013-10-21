@@ -6,12 +6,12 @@ For the official installation options please see [the readme](https://github.com
 
 * [OSX guide for v6.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X)
 * [Gentoo guide for v6.x](https://github.com/cvut/gentoo-overlay/wiki/Installation-guide-for-GitLab-6.x)
+* [Puppet installation for v6.x](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
 
 ## Unofficial guides for GitLab 5.x 
 
 * [CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
 * [Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
-* [Puppet installation for v5.3](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
 * [Chef installation for v5.3](https://github.com/klamontagne/cookbook-gitlab5)
 * [OpenSUSE 12.3 guide for v5.0](http://www.linuxpro.com.br/blog/2013/04/install-gitlab-opensuse-12-3/)
 * [FreeBSD guide for v5.1 or v5.2](https://github.com/gitlab-freebsd/gitlabhq/blob/freebsd/doc/install/installation.md)
