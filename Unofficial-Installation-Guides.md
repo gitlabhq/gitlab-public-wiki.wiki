@@ -7,6 +7,7 @@ For the official installation options please see [the readme](https://github.com
 * [OSX guide for v6.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X)
 * [Gentoo guide for v6.x](https://github.com/cvut/gentoo-overlay/wiki/Installation-guide-for-GitLab-6.x)
 * [Puppet installation for v6.x](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
+* [SLES11 installation for v6.x] (https://github.com/n3rdbeere/Installation-guide-for-GitLab6-on-SLES11/blob/master/README.md)
 
 ## Unofficial guides for GitLab 5.x 
 
