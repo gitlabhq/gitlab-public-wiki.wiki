@@ -30,7 +30,7 @@ sudo -u git -H bundle exec rake gitlab:check RAILS_ENV=production
 If you are **all green** you should have eliminated most of the obvious error sources.
 You should also check the sections below for your issue and follow the steps to fix it.
 
-If you still need help visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) or consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/install/installation.md).
+If you still need help visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) or consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md).
 
 ### Could not read from remote repository
 
@@ -378,4 +378,3 @@ User.where(:username => nil).each { |u| u.username = u.email.sub(/@.+/, ''); u.s
 
 **Problem:** A symlink as the `repositories` directory is currently not supported  
 **Solution:** Update config `gitolite.repos_path` to point to the actual directory (as opposed to symlink). See [#2456](https://github.com/gitlabhq/gitlabhq/issues/2456). You will need to restart both GitLab and Resque/Sidekiq for the new path to be picked up.
-
