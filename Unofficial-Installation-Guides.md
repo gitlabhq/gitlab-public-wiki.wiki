@@ -4,10 +4,11 @@ For the official installation options please see [the readme](https://github.com
 
 ## Unofficial guides for GitLab 6.x 
 
-* [OSX guide for v6.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X)
-* [Gentoo guide for v6.x](https://github.com/cvut/gentoo-overlay/wiki/Installation-guide-for-GitLab-6.x)
-* [Puppet installation for v6.x](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
-* [SLES11 installation for v6.x] (https://github.com/n3rdbeere/Installation-guide-for-GitLab6-on-SLES11/blob/master/README.md)
+* [OSX installation guide for v6.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X)
+* [Gentoo installation guide for v6.x](https://github.com/cvut/gentoo-overlay/wiki/Installation-guide-for-GitLab-6.x)
+* [Puppet installation guide for v6.x](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
+* [SLES11 installation guide for v6.x](https://github.com/n3rdbeere/Installation-guide-for-GitLab6-on-SLES11/blob/master/README.md)
+* [RedHat Enterprise 5 guide for v6.x](http://www.digitalsanctuary.com/tech-blog/general/installing-gitlab-on-redhat-enterprise-5-rhel-5.html)
 
 ## Unofficial guides for GitLab 5.x 
 
