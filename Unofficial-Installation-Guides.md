@@ -1,6 +1,6 @@
 **Use with caution!** These guides have been reported to work, but we can't guarantee they work or are updated.
 
-For the official installation options please see [the readme](https://github.com/gitlabhq/gitlabhq#installation).
+For the official installation options and the gitlab-recipies repo please see [the readme](https://github.com/gitlabhq/gitlabhq#installation)
 
 ## Unofficial guides for GitLab 6.x 
 
