@@ -43,3 +43,20 @@ There should be also an option to enter the time into comment on an issue or wal
 
 * Hook into ActiveRecord callbacks **or** (better) API for comments **or** (the best) API for events, like [GitHub's events API](http://developer.github.com/v3/events/) – bonus points for PubSub mechanism to eliminate polling
 * View hooks to inject additional JavaScript (e.g. to highlight special tags or provide help for users)
+
+## Metrics Plugin (API)
+
+### Description
+
+This is more a API proposal. As a repository owner, I would like to enable a metrics gathering plugin to my repository, the same way I can enable integration with external services like Gitlab CI, Travis, etc. As part of the API, it should be created some sort of meta-class that all plugins inherit and delegate metrics storage to the API.
+
+Rendering metrics should be part of "core API", like "graphs, lists, data-tables, etc".
+
+Metrics plugin will work locally instead of with external services, and will run per-commit. You can find many examples of metric plugins on metric_fu.
+
+Ideally this could be part of CI... but as CI is going to be merged to gitlab in the future, I believe that I should make it here.
+
+### Requirements
+
+ * Core Metrics API subsystem (one or more meta-classes with basic structure for scheduling and executing external task to gather metrics and basic normalized structure to store diffferent types of metrics).
+ * I do believe it will happen more or less like to Gitlab CI integration (per commit hook)
