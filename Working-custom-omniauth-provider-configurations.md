@@ -73,26 +73,9 @@ Authentication via Tequila isn't officially supported.
 
 ### Install Process
 * Add `gem 'omniauth-tequila'` to Gemfile and do a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
-* Add Tequila to gitlab.yml under `providers:`
+* Add Tequila to the gitlab.yml with `- { name: 'tequila' }` under `providers:`
+* Add to the `config/initializers/devise.rb` file
       ```ruby
-      - { name: 'tequila', request_info: {
-            name: 'displayname',
-            email: 'email' } }
-      ```
-* All OmniAuth providers are currently (as of 6-2-stable) expected to take app_secret and app_id as required arguments. Thus we have to replace the contents of the `Gitlab.config.omniauth.providers.each do |provider|` block in `config/initializers/devise.rb` with
-      ```ruby
-    reqargs = []
-    reqargs << provider['app_id'] << provider['app_secret'] if provider['app_id'] and provider['app_secret']
-
-    case provider['args']
-    when Array
-      # An Array from the configuration will be expanded.
-      config.omniauth provider['name'].to_sym, *reqargs, *provider['args']
-    when Hash
-      # A Hash from the configuration will be passed as is.
-      config.omniauth provider['name'].to_sym, *reqargs, provider['args']
-    else
-      config.omniauth provider['name'].to_sym, *reqargs, provider['app_secret']
-    end
+      config.omniauth :tequila, { request_info: { name: 'displayname', email: 'email' } }
       ```
 * Restart GitLab
