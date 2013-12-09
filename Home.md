@@ -13,4 +13,3 @@ Welcome to the gitlab-public-wiki wiki!
 
 * [[Module Proposals and Requirements]]
 * [[Feature design: 1 project = n repositories]]
-* [[GitLab Debian packages (unofficial)]]
