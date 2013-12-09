@@ -1,5 +1,6 @@
 Welcome to the gitlab-public-wiki wiki!
 
+### Unofficial guides
 * [[Unofficial Installation Guides]]
 * [[Trouble Shooting Guide]]
 * [[Custom Omniauth Provider Configurations]]
