@@ -4,7 +4,7 @@ Welcome to the gitlab-public-wiki wiki!
 * [[Trouble Shooting Guide]]
 * [[Custom Omniauth Provider Configurations]]
 
-## External articles about GitLab authorization configuration
+### External articles about GitLab authorization configuration
 
 * [LDAP/Active Directory Authentication](https://raymii.org/s/tutorials/Gitlab_and_Active_Directory_LDAP_Authentication.html)
 * [OpenID customization](http://eric.van-der-vlist.com/blog/2013/11/23/how-to-customize-gitlab-to-support-openid-authentication/)
