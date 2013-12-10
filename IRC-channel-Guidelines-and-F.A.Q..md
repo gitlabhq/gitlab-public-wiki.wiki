@@ -1,5 +1,3 @@
-# About Guidelines and F.A.Q.
-
 First and foremost is the `#gitlab` channel motto.
 
 > Have a question? Don't ask to ask! Just ask, and wait to see if anyone answers.
