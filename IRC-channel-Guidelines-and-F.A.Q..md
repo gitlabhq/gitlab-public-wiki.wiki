@@ -11,6 +11,19 @@ That being said please review [How To Ask Questions The Smart Way](http://www.ca
 
 # Frequently Asked Questions
 
+## My fresh installation isn't working!
+
+gitlabhq provides rake tasks with which you can provide users in the IRC channel with version information and run a quick check on your configuration to ensure it is configured properly within the application.  See [maintenance rake tasks](https://github.com/gitlabhq/gitlabhq/blob/master/doc/raketasks/maintenance.md).  In a nutshell we ask that you do the following.
+
+```
+sudo -i -u git
+cd gitlab
+bundle exec rake gitlab:env:info RAILS_ENV=production
+bundle exec rake gitlab:check RAILS_ENV=production
+```
+
+Paste the output of `gitlab:env:info` and `gitlab:check` to a paste site and link us in the channel so we may look it over.  It is recommended to remove any sensitive information from these tasks or logs that you post should you feel the need.
+
 ## clone over ssh asks for git password
 
 There's likely an issue with the permissions on `~git/.ssh/authorized_keys`.  See [OpenSSH F.A.Q. 3.14](http://www.openssh.org/faq.html#3.14).  In a nutshell assuming you set up gitlab with default settings you should set/have the following permissions.
