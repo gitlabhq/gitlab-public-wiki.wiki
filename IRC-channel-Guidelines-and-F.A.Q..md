@@ -11,7 +11,7 @@ That being said please review [How To Ask Questions The Smart Way](http://www.ca
 
 # Frequently Asked Questions
 
-## My fresh installation isn't working!
+## My fresh gitlab installation isn't working!
 
 gitlabhq provides rake tasks with which you can provide users in the IRC channel with version information and run a quick check on your configuration to ensure it is configured properly within the application.  See [maintenance rake tasks](https://github.com/gitlabhq/gitlabhq/blob/master/doc/raketasks/maintenance.md).  In a nutshell we ask that you do the following.
 
@@ -24,6 +24,32 @@ bundle exec rake gitlab:check RAILS_ENV=production
 
 Paste the output of `gitlab:env:info` and `gitlab:check` to a paste site and link us in the channel so we may look it over.  It is recommended to remove any sensitive information from these tasks or logs that you post should you feel the need.
 
+## What are common locations for gitlab logs?
+
+Note: `~git/` is shorthand for `/home/git`.
+
+gitlabhq (includes unicorn and sidekiq logs)
+
+* `~git/gitlab/log/` contains `application.log`, `production.log`, `sidekiq.log`, `unicorn.stdout.log`, `githost.log`, `satellites.log`, and `unicorn.stderr.log` normally.
+
+gitlab-shell
+
+* `~git/gitlab-shell/gitlab-shell.log`
+
+ssh
+
+* `/var/log/auth.log` auth log (on Ubuntu).
+* `/var/log/secure` auth log (on RHEL/CentOS).
+
+nginx
+
+* ???
+
+Apache httpd
+
+* [Explanation of apache logs](http://httpd.apache.org/docs/2.2/logs.html).
+* `/var/log/apache2` contains error and output logs (on Ubuntu).
+* `/var/log/httpd/` contains error and output logs (on RHEL/CentOS).
 ## clone over ssh asks for git password
 
 There's likely an issue with the permissions on `~git/.ssh/authorized_keys`.  See [OpenSSH F.A.Q. 3.14](http://www.openssh.org/faq.html#3.14).  In a nutshell assuming you set up gitlab with default settings you should set/have the following permissions.
