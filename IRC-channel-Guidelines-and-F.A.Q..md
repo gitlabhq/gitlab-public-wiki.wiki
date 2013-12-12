@@ -70,4 +70,4 @@ Welcome to GitLab, Sample User!
 Connection to gitlab.example.com closed.
 ```
 
-If you get a `Welcome to GitLab, Anonymous!` message then it is likely because you manually modified `authorized_keys`.  You should only add SSH keys through the GitLab web interface.
+If you get a `Welcome to GitLab, Anonymous!` message then it is likely because you manually modified `authorized_keys` for the `git` user.  You should only add SSH keys through the GitLab web interface.
