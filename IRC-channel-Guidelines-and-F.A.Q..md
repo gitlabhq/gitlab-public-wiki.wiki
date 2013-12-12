@@ -15,7 +15,7 @@ That being said please review [How To Ask Questions The Smart Way](http://www.ca
 
 gitlabhq provides rake tasks with which you can provide users in the IRC channel with version information and run a quick check on your configuration to ensure it is configured properly within the application.  See [maintenance rake tasks](https://github.com/gitlabhq/gitlabhq/blob/master/doc/raketasks/maintenance.md).  In a nutshell we ask that you do the following.
 
-```
+```text
 sudo -i -u git
 cd gitlab
 bundle exec rake gitlab:env:info RAILS_ENV=production
@@ -55,7 +55,7 @@ Apache httpd
 
 There's likely an issue with the permissions on `~git/.ssh/authorized_keys`.  See [OpenSSH F.A.Q. 3.14](http://www.openssh.org/faq.html#3.14).  In a nutshell assuming you set up GitLab with default settings you should set/have the following permissions.
 
-```
+```text
 chmod go-w /home/git /home/git/.ssh
 chmod 600 /home/git/.ssh/authorized_keys
 chown git\: $HOME/.ssh/authorized_keys
@@ -63,7 +63,7 @@ chown git\: $HOME/.ssh/authorized_keys
 
 You can test your GitLab ssh connection with the following commands and output.
 
-```
+```text
 $ ssh git@gitlab.example.com
 PTY allocation request failed on channel 0
 Welcome to GitLab, Sample User!
