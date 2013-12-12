@@ -8,3 +8,15 @@ That being said please review [How To Ask Questions The Smart Way](http://www.ca
 * Some members hang out in this channel 24x7 which means there can be significant delays (usually no more than 24 hours) before you see an answer to your question.  If that is the case please be patient and come back to your chat client later.
 * When sharing logs or version information about your installation be sure to use an online paste service and providing a link so other channel users can review your information.  It is recommended that you edit your pastes to remove personal information.
 * If you have a registered nickname then we can use [`MemoServ`](http://freenode.net/faq.shtml#memoserv) to contact you if you log out before your issue can be addressed.  Be aware that this will not always be the case.  Hanging out in the channel will be your most reliable form of getting help.
+
+# Frequently Asked Questions
+
+## clone over ssh asks for git password
+
+There's likely an issue with the permissions on `~git/.ssh/authorized_keys`.  See [OpenSSH F.A.Q. 3.14](http://www.openssh.org/faq.html#3.14).  In a nutshell assuming you set up gitlab with default settings you should set/have the following permissions.
+
+```
+chmod go-w /home/git /home/git/.ssh
+chmod 600 /home/git/.ssh/authorized_keys
+chown git\: $HOME/.ssh/authorized_keys
+```
