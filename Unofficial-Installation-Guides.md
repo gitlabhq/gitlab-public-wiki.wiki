@@ -13,7 +13,14 @@ For the official installation options and the gitlab-recipies repo please see [t
 * [RedHat Enterprise 6.4 guide using SCL for v6.x](http://blog.domb.net/?p=616)
 * [FreeBSD guide for v6.x](https://github.com/chadliu23/Installation-guide-for-GitLab6-on-Freebsd)
 
-## Unofficial guides for GitLab 5.x 
+## Unofficial guides for GitLab packaging
+
+* [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
+* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
+
+## Unofficial guides for GitLab 5.x and older
+
+**For reference only, do not use version 5.x and older**
 
 * [CentOS 6 guide for v5.0] (http://www.pickysysadmin.ca/2013/03/25/how-to-install-gitlab-5-0-on-centos-6/)
 * [Debian Squeeze complete Installation 'script' with RVM](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Debian-Squeeze-complete-Installation-'script'-with-RVM)
@@ -23,16 +30,6 @@ For the official installation options and the gitlab-recipies repo please see [t
 * [OSX guide for v5.2](http://thoughtpointers.net/2013/05/23/installing-gitlab-v52-on-os-x/) 
 * [Gentoo guide for v5.3](https://wiki.gentoo.org/wiki/Gitlab)
 * [Installing Gitlab with RVM (Tested on Ubuntu)](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Installing-Gitlab-with-RVM)
-
-## Unofficial guides for GitLab packaging
-
-* [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
-* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
-
-## Unofficial guides for GitLab 4.x and older
-
-**For reference only, do not use version 4.x and older since they are hard to install and hard to upgrade to 5.x**
-
 * [Mac OS X guide for v4.2](http://createdbypete.com/articles/installing-gitlab-on-mac-os-x-and-mac-os-x-server/)
 * [Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
 * [CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
