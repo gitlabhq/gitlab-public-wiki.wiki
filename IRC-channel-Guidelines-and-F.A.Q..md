@@ -1,4 +1,4 @@
-First and foremost is the `#gitlab` channel motto.
+First and foremost is the `#gitlab` channel on freenode motto.
 
 > Have a question? Don't ask to ask! Just ask, and wait to see if anyone answers.
 
