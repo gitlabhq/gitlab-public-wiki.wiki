@@ -50,6 +50,7 @@ Apache httpd
 * [Explanation of apache logs](http://httpd.apache.org/docs/2.2/logs.html).
 * `/var/log/apache2` contains error and output logs (on Ubuntu).
 * `/var/log/httpd/` contains error and output logs (on RHEL/CentOS).
+
 ## clone over ssh asks for git password
 
 There's likely an issue with the permissions on `~git/.ssh/authorized_keys`.  See [OpenSSH F.A.Q. 3.14](http://www.openssh.org/faq.html#3.14).  In a nutshell assuming you set up gitlab with default settings you should set/have the following permissions.
