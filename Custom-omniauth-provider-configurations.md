@@ -79,3 +79,20 @@ Authentication via Tequila isn't officially supported.
       config.omniauth :tequila, { request_info: { name: 'displayname', email: 'email' } }
       ```
 * Restart GitLab
+
+## Working [Crowd](https://github.com/robdimarco/omniauth_crowd) Configuration
+Authentication via Atlassian Crowd isn't officially supported. Before doing this, ensure you have the application configured from Crowd. The application name and password will be used.
+
+### Install Process
+* Add `gem 'omniauth-crowd'` to Gemfile and do a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
+* Add to the `config/initializers/devise.rb` file
+      ```ruby
+      config.omniauth :crowd, :name => 'crowd', :crowd_server_url => 'http://<CROWD_SERVER_IP:PORT>/crowd', :application_name => "<APP_NAME>", :application_password => "<APP_PASSWORD>"
+      ```
+* Add to the `app/controllers/omniauth_callbacks_controller.rb` file
+      ```ruby
+      def crowd
+        handle_omniauth
+      end
+      ```
+* Restart GitLab
