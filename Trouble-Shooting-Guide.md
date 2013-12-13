@@ -52,6 +52,25 @@ command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-po
 **Solution:** Remove the key not start with gitlab-shell in the server ~/.ssh/authorized_keys
 
 ---
+### authorized_keys file is out of sync 
+
+**Problem** Sometimes the authorized_keys file can get out of sync. Maybe some user added an SSH key and at the time there was a file permission issue that prevented that key from being added to the authorized_keys file. 
+
+**Solution** The following rake task can "resync" all of the keys.
+
+```
+sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
+```
+
+```
+This will rebuild an authorized_keys file.
+You will lose any data stored in authorized_keys file.
+Do you want to continue (yes/no)? yes
+
+............................
+```
+
+---
 
 **Error:** clone from http doesn't work <br/>
 **Problem:**
