@@ -30,6 +30,38 @@ Authentication via PAM isn't officially supported (https://github.com/gitlabhq/g
 * Add config.omniauth :PAM to the config/initalizers/devise.rb file
 * The link to use PAM will now appear on the login page
 
+For some reason all providers are expected to accept app_id, and app_secret. A temporary fix for this
+to get PAM working. Use this in config/initalizers/devise.rb. 
+```
+  Gitlab.config.omniauth.providers.each do |provider|
+    if provider.has_key? 'app_id'
+      case provider['args']
+      when Array
+        # An Array from the configuration will be expanded.
+        config.omniauth provider['name'].to_sym, provider['app_id'], provider['app_secret'], *provider['args']
+      when Hash
+        # A Hash from the configuration will be passed as is.
+        config.omniauth provider['name'].to_sym, provider['app_id'], provider['app_secret'], provider['args']
+      else
+        config.omniauth provider['name'].to_sym, provider['app_id'], provider['app_secret']
+      end
+    else
+      case provider['args']
+      when Array
+        # An Array from the configuration will be expanded.
+        config.omniauth provider['name'].to_sym, *provider['args']
+      when Hash
+        # A Hash from the configuration will be passed as is.
+        config.omniauth provider['name'].to_sym, provider['args']
+      else
+        config.omniauth provider['name'].to_sym
+      end
+    end
+  end
+```
+
+After this you will get much further. This helps alot if you are planning to use FreeRadius or TACACS+ or something else. It won't work well with local accounts. 
+
 But this is as far as I was able to get - https://github.com/canweriotnow/rpam-ruby19/issues/5 is a blocker.
 
 The readme for rpam-ruby19 notes that "Users whould be aware that on systems using shadow passwords, authentication of users other than the current user will fail unless either a) the authenticating Ruby code is executed as root or, b) /sbin/unix_chkpwd is suid root (or sgid shadow)."
