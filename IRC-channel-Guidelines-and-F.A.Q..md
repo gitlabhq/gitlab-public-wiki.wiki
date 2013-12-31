@@ -43,12 +43,12 @@ ssh
 
 nginx
 
-* ???
+* `/var/log/nginx/` contains error and access logs.
 
 Apache httpd
 
 * [Explanation of apache logs](http://httpd.apache.org/docs/2.2/logs.html).
-* `/var/log/apache2` contains error and output logs (on Ubuntu).
+* `/var/log/apache2/` contains error and output logs (on Ubuntu).
 * `/var/log/httpd/` contains error and output logs (on RHEL/CentOS).
 
 ## clone over ssh asks for git password
