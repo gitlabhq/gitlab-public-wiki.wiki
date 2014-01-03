@@ -115,6 +115,15 @@ user              git root;
 
 Then restart Nginx, the issue should be fixed. See [issue 4893](https://github.com/gitlabhq/gitlabhq/issues/4893) for more information.
 
+---
+**Error** on first run the homepage return 502 bad gateway (nginx) after 30/60 seconds
+
+**Fix** First start seems slow so increase the unicorn timeout to something larger, say 200. (Or buy faster hardware)
+
+    vim config/unicorn.rb
+    sudo /etc/init.d/gitlab restart
+
+---
 ## SSH
 
 **Error:** 
