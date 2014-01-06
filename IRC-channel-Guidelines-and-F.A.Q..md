@@ -11,6 +11,10 @@ That being said please review [How To Ask Questions The Smart Way](http://www.ca
 
 # Frequently Asked Questions
 
+## Have issues with the GitLab channel?
+
+Contact one of the community managers who hang out in the channel: newton, dblessing, sag47.
+
 ## My GitLab installation isn't working!
 
 gitlabhq provides rake tasks with which you can provide users in the IRC channel with version information and run a quick check on your configuration to ensure it is configured properly within the application.  See [maintenance rake tasks](https://github.com/gitlabhq/gitlabhq/blob/master/doc/raketasks/maintenance.md).  In a nutshell we ask that you do the following.
