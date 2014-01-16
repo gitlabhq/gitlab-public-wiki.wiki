@@ -87,7 +87,10 @@ Authentication via kerberos isn't officially supported.
 * The link to use kerberos backend will now appear on the login page :-)
 
 ## Working [CAS](https://github.com/dlindahl/omniauth-cas) Configuration
-Authentication via CAS isn't officially supported.
+Authentication via CAS isn't officially supported.  You must satisfy the following requirements before this will work.
+
+* Your CAS setup must be using [CAS 2.0 protocol](http://www.jasig.org/cas/protocol).  `omniauth-cas` does not support SAML validation.
+* Your CAS protocol must expose at a minimum: First name, Last name, UID, and email.
 
 ### Install Process
 * Add `gem 'omniauth-cas'` to Gemfile and do a bundle update (`bundle install --without development test mysql --no-deployment`)
