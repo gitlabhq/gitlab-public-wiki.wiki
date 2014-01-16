@@ -78,4 +78,8 @@ Welcome to GitLab, Sample User!
 Connection to gitlab.example.com closed.
 ```
 
-If you get a `Welcome to GitLab, Anonymous!` message then it is likely because you manually modified `authorized_keys` for the `git` user.  You should only add SSH keys through the GitLab web interface.
+If you get a `Welcome to GitLab, Anonymous!` message then it is likely because you manually modified `authorized_keys` for the `git` user.  You should only add SSH keys through the GitLab web interface.  In Ubuntu users have experienced the `Welcome to GitLab, Anonymous!` by having multiple versions of ruby installed.  To check for multiple versions of ruby run the following one liner.
+
+    echo "$PATH" | tr ':' '\n' | sort -u | while read x;do [ -f "$x/ruby" ] && ( echo -n "$x/ruby - ";$x/ruby --version );done
+
+It is recommended to attempt to remove versions other than what is intended.
