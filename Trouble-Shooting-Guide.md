@@ -145,6 +145,8 @@ User git not allowed because account is locked
 **Problem:** You are running a git version that is too old (i.e. it does not have all the features gitlab uses). Most likely you are not running on Ubuntu but on something else (like CentOS)<br/>
 **Solution:** Update git to version 1.8 or newer.
 
+
+
 ## Gitlab Shell
 
 **Error:** 
@@ -358,6 +360,23 @@ User.where(:username => nil).each { |u| u.username = u.email.sub(/@.+/, ''); u.s
 **Error:** "Loading commit data..." never end (looping forever).  <br />
 **Problem:** Gitlab needs the option `follow` of the `git-lab` command which is not available in older versions of git. <br />
 **Solution:** Update git for at least 1.7.10.4. <br />
+
+---
+
+### Backup (Huge Commits -> abort)
+When doing a backup with repos having huge commits, it can abort due to a timeout from git.
+
+**Error:**
+```sh
+Grit::Git::GitTimeout
+/home/git/gitlab/vendor/bundle/ruby/1.9.1/gems/gitlab-grit-2.6.2/lib/grit/git.rb:362:in `rescue in native' 
+...
+```
+**Solution:** Increase Git Timeout in gitlab.yml.
+```sh
+git:
+  timeout: 60
+```
 
 # Deprecated
 
