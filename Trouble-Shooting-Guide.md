@@ -124,6 +124,26 @@ Then restart Nginx, the issue should be fixed. See [issue 4893](https://github.c
     sudo /etc/init.d/gitlab restart
 
 ---
+### Can't verify CSRF token authenticity/can't get past login page/redirected to login page
+
+**Problem:** Using apache and SSL, you authenticate but get resent to the login page. Your production.log file has something similar to the following:
+
+```
+Can't verify CSRF token authenticity
+Redirected to http://gitlab.yourserver.org/
+Completed 302 Found in 109ms (ActiveRecord: 1.8ms)
+Started GET "/" for 10.0.1.2 at 2014-01-23 07:47:34 -0500
+Processing by DashboardController#show as HTML
+Completed 401 Unauthorized in 2ms
+Started GET "/users/sign_in" for 10.0.1.2 at 2014-01-23 07:47:34 -0500
+```
+**Test:** in your ```gitlab.yml```, change https to false, restart gitlab. If it now works, then check the solution below.
+
+**Solution:** likely you don't have ```RequestHeader set X_FORWARDED_PROTO 'https'``` in your apache conf for gitlab. Update your gitlab to the apache recipe https://gitlab.com/gitlab-org/gitlab-recipes/blob/master/web-server/apache/gitlab-ssl.conf. Change back the https in gitlab.yml to true.
+
+**Info:** with 6.5 cookies are now secured when using https. This requires changes to the ProxyPass directives in apache. This is a sign that you have been using and upgrading Gitlab for a while and just found out you needed an upgrade to the apache gitlab-recipes. 
+
+---
 ## SSH
 
 **Error:** 
