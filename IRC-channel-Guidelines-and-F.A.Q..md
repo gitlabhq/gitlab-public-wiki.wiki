@@ -83,3 +83,5 @@ If you get a `Welcome to GitLab, Anonymous!` message then it is likely because y
     echo "$PATH" | tr ':' '\n' | sort -u | while read x;do [ -f "$x/ruby" ] && ( echo -n "$x/ruby - ";$x/ruby --version );done
 
 It is recommended to attempt to remove versions other than what is intended.
+
+Since you're on the topic of hacking SSH it is recommended to implement sag47's solution for [denying passwords over SSH](https://gist.github.com/sag47/7255904) and giving users a friendly message as to what they did wrong.
