@@ -17,6 +17,8 @@ Contact one of the community managers who hang out in the channel: newton, dbles
 
 ## My GitLab installation isn't working!
 
+If you're having trouble visualizing the overall architecture of GitLab then see the [GitLab Architectural Overview doc](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development/architecture.md).
+
 gitlabhq provides rake tasks with which you can provide users in the IRC channel with version information and run a quick check on your configuration to ensure it is configured properly within the application.  See [maintenance rake tasks](https://github.com/gitlabhq/gitlabhq/blob/master/doc/raketasks/maintenance.md).  In a nutshell we ask that you do the following.
 
 ```text
