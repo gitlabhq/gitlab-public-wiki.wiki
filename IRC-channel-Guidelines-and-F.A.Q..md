@@ -86,4 +86,6 @@ If you get a `Welcome to GitLab, Anonymous!` message then it is likely because y
 
 It is recommended to attempt to remove versions other than what is intended.
 
+There are times when `Welcome to GitLab, Anonymous!` is not an error.  When deploy keys are used ssh to gitlab will respond with `Welcome to GitLab, Anonymous!`.  This is actually intended because it's a readonly anonymous deploy key.
+
 Since you're on the topic of hacking SSH it is recommended to implement sag47's solution for [denying passwords over SSH](https://gist.github.com/sag47/7255904) and giving users a friendly message as to what they did wrong.
