@@ -89,3 +89,11 @@ It is recommended to attempt to remove versions other than what is intended.
 There are times when `Welcome to GitLab, Anonymous!` is not an error.  When deploy keys are used ssh to gitlab will respond with `Welcome to GitLab, Anonymous!`.  This is actually intended because it's a readonly anonymous deploy key.
 
 Since you're on the topic of hacking SSH it is recommended to implement sag47's solution for [denying passwords over SSH](https://gist.github.com/sag47/7255904) and giving users a friendly message as to what they did wrong.
+
+There is also an issue with [keys being out of sync](https://github.com/gitlabhq/gitlabhq/issues/3120) for unknown reasons.  One can check `authorized_keys` against MySQL.
+
+    select id,user_id,title from gitlab.keys;
+
+There is a rake task to fix that.
+
+    bundle exec rake gitlab:env:info RAILS_ENV=production
