@@ -97,3 +97,7 @@ There is also an issue with [keys being out of sync](https://github.com/gitlabhq
 There is a rake task to fix that.
 
     bundle exec rake gitlab:env:info RAILS_ENV=production
+
+If you have a shell set other than bash then gitlab-shell will not work either.  Check `/etc/passwd` and see what shell the git user is using.  If not bash then run the following command.
+
+    usermod -s /bin/bash git
