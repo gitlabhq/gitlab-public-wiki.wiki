@@ -98,6 +98,8 @@ There is a rake task to fix that.
 
     bundle exec rake gitlab:env:info RAILS_ENV=production
 
+## SSH connection closes immediately with no message
+
 If you have a shell set other than bash then gitlab-shell will not work either.  Check `/etc/passwd` and see what shell the git user is using.  If not bash then run the following command.
 
     usermod -s /bin/bash git
