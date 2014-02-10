@@ -399,6 +399,16 @@ Grit::Git::GitTimeout
 git:
   timeout: 60
 ```
+---
+
+### Gravar ssl not working
+When https is set to true in the [configuration file](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/config/gitlab.yml.example#L20), you must clear redis cache for the ssl to work. To do so, enter the following commands:
+
+```
+cd /home/git/gitlab/
+sudo -u git -H bundle exec rake cache:clear RAILS_ENV=production
+```
+and restart your GitLab application.
 
 # Deprecated
 
