@@ -408,7 +408,7 @@ When https is set to true in the [configuration file](https://gitlab.com/gitlab-
 cd /home/git/gitlab/
 sudo -u git -H bundle exec rake cache:clear RAILS_ENV=production
 ```
-and restart your GitLab application.
+and restart your GitLab application. See [this issue](https://github.com/gitlabhq/gitlabhq/pull/3625) for more info.
 
 # Deprecated
 
