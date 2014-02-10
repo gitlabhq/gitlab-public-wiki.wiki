@@ -401,7 +401,7 @@ git:
 ```
 ---
 
-### Gravar ssl not working
+### Gravatar ssl not working
 When https is set to true in the [configuration file](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/config/gitlab.yml.example#L20), you must clear redis cache for the ssl to work. To do so, enter the following commands:
 
 ```
