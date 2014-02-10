@@ -28,7 +28,7 @@ bundle exec rake gitlab:env:info RAILS_ENV=production
 bundle exec rake gitlab:check RAILS_ENV=production
 ```
 
-Make sure that all tasks in the check pass.  If you have trouble then paste the output of `gitlab:env:info` and `gitlab:check` to a paste site and link us in the channel so we may look it over.  It is recommended to remove any sensitive information from these tasks or logs that you post should you feel the need.  While security through obscurity is not a method to rely on you don't want to give out LDAP credentials or the name of your server.  Such things should be edited before posting unless you otherwise are not concerned.
+Make sure that all tasks in the check pass.  If you have trouble then paste the output of `gitlab:env:info` and `gitlab:check` to a paste site and link us in the channel so we may look it over.  It is recommended to remove any sensitive information from these tasks or logs that you post should you feel the need.  While security through obscurity is not a method to rely on you don't want to give out LDAP users or the name of your server.  Such things should be edited before posting unless you otherwise are not concerned.
 
 ## What are common locations for GitLab logs?
 
