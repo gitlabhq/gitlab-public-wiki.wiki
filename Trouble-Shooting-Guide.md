@@ -82,6 +82,17 @@ git clone http://git.myserver.com:mygroup/proj1.git doesn't work
 
 ### Fail To Load Assets Due To Permission Issues
 
+**Error**: When accessing GitLab, the page starts to load, and then times out.
+
+In log/unicorn.stderr.log
+
+E, [2014-02-14T22:16:23.902375 #9798] ERROR -- : worker=1 PID:10223 timeout (31s > 30s), killing
+E, [2014-02-14T22:16:23.959955 #9798] ERROR -- : reaped #<Process::Status: pid 10223 SIGKILL (signal 9)> worker=1
+
+Solution: Make sure your assets are precompiled.
+
+---
+
 **Error**: When access GitLab, the login page is broken, images and CSS files are not correctly loaded.
 
 In Nginx error log
