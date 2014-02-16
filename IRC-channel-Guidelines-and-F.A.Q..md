@@ -103,3 +103,13 @@ There is a rake task to fix that.
 If you have a shell set other than bash then gitlab-shell will not work either.  Check `/etc/passwd` and see what shell the git user is using.  If not bash then run the following command.
 
     usermod -s /bin/bash git
+
+# Can I run multiple instances of GitLab on the same server?
+
+Yes, some steps are required to do so.
+
+* Each instance must be in a different user.  This way each instance can manage `authorized_keys`.
+* Must have separate databases.  MySQL/Postgres database must be different for each server.
+* Must have separate queues.  Connect to redis on each server in different keyspaces using connection strings like, `redis://localhost:6379/0` and `redis://localhost:6379/1`.  In this is lightly documented in redis [SELECT](http://redis.io/commands/SELECT) and [redis.conf](https://raw.github.com/antirez/redis/2.6/redis.conf) (search for databases).
+* The `repositories` locations `gitlab-satellites` must be different between the two instances.
+* Other than that Apache and nginx both support multiple virtual hosts and server name indication for SSL.
