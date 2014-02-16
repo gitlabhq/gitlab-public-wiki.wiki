@@ -113,3 +113,5 @@ Yes, some steps are required to do so.
 * Must have separate queues.  Connect to redis on each server in different keyspaces using connection strings like, `redis://localhost:6379/0` and `redis://localhost:6379/1`.  In this is lightly documented in redis [SELECT](http://redis.io/commands/SELECT) and [redis.conf](https://raw.github.com/antirez/redis/2.6/redis.conf) (search for databases).
 * The `repositories` locations `gitlab-satellites` must be different between the two instances.
 * Other than that Apache and nginx both support multiple virtual hosts and server name indication for SSL.
+
+See [GitLab Architecture Overview](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development/architecture.md) for a more thorough description of GitLab and the processes it uses.
