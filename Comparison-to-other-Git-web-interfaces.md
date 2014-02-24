@@ -5,7 +5,7 @@ This is a comparison of features between GitLab and other similar software.
 - Only features present in at least one of the listed softwares can be added here.
 - Keep the table ordered by Feature Title.
 - Keep Feature Titles under 50 chars.
-- If it is not obvious what the feature is from the title, add an new explanation as (X) where X is the last explanation number.
+- If it is not obvious what the feature is from the title, link to a new explanation as (X), where X is unused.
 
 Feature Title | GitLab | GitHub | Bitbucket
 ---|---|---|---
