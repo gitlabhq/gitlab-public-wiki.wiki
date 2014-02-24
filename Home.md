@@ -11,3 +11,7 @@ Welcome to the gitlab-public-wiki wiki!
 * [OpenID customization](http://eric.van-der-vlist.com/blog/2013/11/23/how-to-customize-gitlab-to-support-openid-authentication/)
 * [OpenID setup](http://rahul-ghose.blogspot.nl/2013/12/setup-gitlab-openid-authentication-with.html?spref=tw)
 * [GitLab architectural analysis](https://github.com/swa-gitlab/documentation)
+
+### Other Info
+
+[[Comparison to other Git web interfaces]]
