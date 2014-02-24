@@ -35,6 +35,8 @@ The list:
 
 - 2014-01: http://stackoverflow.com/questions/17167414/which-is-the-best-git-hosting-sw-gitolite-vs-gitlab-vs-gitorius. GitLab is better than Gitorious.
 
+- 2013-08: http://brandonwamboldt.ca/gitlab-github-1194/. Equal to GitHub enterprise quality / price  ratio.
+
 - 2012-10: http://www.boxuk.com/blog/a-tale-of-three-git-systems. GitHub is better.
 
 - 2011-10: http://thenextweb.com/apps/2011/10/13/ship-it-faster-and-cheaper-gitlab-is-github-for-your-own-servers
