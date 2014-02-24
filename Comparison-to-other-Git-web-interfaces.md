@@ -3,14 +3,15 @@
 This is a comparison of features between GitLab and other similar software.
 
 - Only features present in at least one of the listed softwares can be added here.
+- Use `X` for present, `?` for unknown, and an empty box for absent.
 - Keep the table ordered by Feature Title.
 - Keep Feature Titles under 50 chars.
 - If it is not obvious what the feature is from the title, link to a new explanation as (X), where X is unused.
 
 Feature Title | GitLab | GitHub | Bitbucket
 ---|---|---|---
-Recent Branches Merge Request (1) | | X |
-Upvote Downvote Issues | X | |
+Recent Branches Merge Request (1) | | X | ?
+Upvote Downvote Issues | X | | ?
 
 (1) When you push a recent branch, GitHub shows a messages suggesting a Pull Request from the recently pushed branch.
 
