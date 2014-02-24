@@ -17,9 +17,24 @@ Upvote Downvote Issues | X | | ?
 
 # Other comparisons
 
-This is a list of other lists that compare GitHub and GitLab.
+This is a list of other sources that comment on GitLab's features, not necessarily in comparison to other softwares.
 
-Please keep it sorted from most recent last edited, to oldest last edit. Forum questions that never close due to age like StackOverflow of Quora can be kept at the top since they will always be updated.
+It is placed here since almost all articles do that talk about GitLab do compare it to GitHub.
 
-- (forum): http://www.quora.com/GitHub/How-much-of-threat-is-Gitlab-to-GitHub-Enterprise
-- 2012-10: http://www.boxuk.com/blog/a-tale-of-three-git-systems
+- keep it sorted from most recent last edited, to oldest last edit.
+
+- provide a *very* short summary if possible.
+
+- forum questions that never close due to age like StackOverflow of Quora can be kept at the top since they will always be updated
+
+- forum questions that have been closed and are unlikely to be reopened get the date at which they were closed
+
+The list:
+
+- (forum): http://www.quora.com/GitHub/How-much-of-threat-is-Gitlab-to-GitHub-Enterprise. Not a threat.
+
+- 2014-01: http://stackoverflow.com/questions/17167414/which-is-the-best-git-hosting-sw-gitolite-vs-gitlab-vs-gitorius. GitLab is better than Gitorious.
+
+- 2012-10: http://www.boxuk.com/blog/a-tale-of-three-git-systems. GitHub is better.
+
+- 2011-10: http://thenextweb.com/apps/2011/10/13/ship-it-faster-and-cheaper-gitlab-is-github-for-your-own-servers
