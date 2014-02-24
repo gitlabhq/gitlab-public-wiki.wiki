@@ -18,7 +18,7 @@ Upvote Downvote Issues | X | |
 
 This is a list of other lists that compare GitHub and GitLab.
 
-Please keep it sorted from most recent last edited, to oldest last edit.
+Please keep it sorted from most recent last edited, to oldest last edit. Forum questions that never close due to age like StackOverflow of Quora can be kept at the top since they will always be updated.
 
 - (forum): http://www.quora.com/GitHub/How-much-of-threat-is-Gitlab-to-GitHub-Enterprise
 - 2012-10: http://www.boxuk.com/blog/a-tale-of-three-git-systems
