@@ -3,19 +3,19 @@
 This is a comparison of features between GitLab and other similar software.
 
 - Only features present in at least one of the listed softwares can be added here.
-- Use `X` for present, `?` for unknown, and an empty box for absent.
+- Use **X** for present, **?** for unknown, **empty box** for absent
 - Keep the table ordered by Feature Title.
 - Keep Feature Titles under 50 chars.
-- If it is not obvious what the feature is from the title, link to a new explanation as (X), where X is unused.
+- If it is not obvious what the feature is from the title, link to a new explanation as (Y), where Y is unused.
 
-Feature Title | GitLab | GitHub | Bitbucket
----|---|---|---
-Recent Branches Merge Request (1) | | X | ?
-Upvote Downvote Issues | X | | ?
+Feature Title | GitLab | GitHub | Bitbucket | Google Code | SourceForge
+---|---|---|---|---|---
+Recent Branches Merge Request (1) | | X | ? | ? | ?
+Upvote Downvote Issues | X | | ? | ? | ?
 
 (1) When you push a recent branch, GitHub shows a messages suggesting a Pull Request from the recently pushed branch.
 
-# Other comparisons
+# GitLab Reviews
 
 This is a list of other sources that comment on GitLab's features, not necessarily in comparison to other softwares.
 
@@ -40,3 +40,11 @@ The list:
 - 2012-10: http://www.boxuk.com/blog/a-tale-of-three-git-systems. GitHub is better.
 
 - 2011-10: http://thenextweb.com/apps/2011/10/13/ship-it-faster-and-cheaper-gitlab-is-github-for-your-own-servers
+
+# Feature request lists in other systems
+
+In order to beat the concurrence, we must learn where they fail.
+
+Those are also good places to make some GitLab publicity when we have a feature that they don't.
+
+- https://github.com/isaacs/github. Unofficial GitHub feature requests.
