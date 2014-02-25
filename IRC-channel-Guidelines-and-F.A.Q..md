@@ -32,7 +32,7 @@ Make sure that all tasks in the check pass.  If you have trouble then paste the 
 
 ### Check your permissions in addition to the gitlab check
 
-The following command will find any files or directories not owned by the `git` user.  If the result of the following command is no output then it ran successfully.
+If you're still getting 'repository is empty' for lots of repositories in gitlab:check when you know they exist (and imported) then it is likely a permissions issue.  The following command will find any files or directories not owned by the `git` user.  If the result of the following command is no output then it ran successfully.
 
     find /home/git \( ! -uid $(id -u git) -a ! -gid $(id -g git) \)
 
