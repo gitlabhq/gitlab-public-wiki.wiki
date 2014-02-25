@@ -30,6 +30,16 @@ bundle exec rake gitlab:check RAILS_ENV=production
 
 Make sure that all tasks in the check pass.  If you have trouble then paste the output of `gitlab:env:info` and `gitlab:check` to a paste site and link us in the channel so we may look it over.  It is recommended to remove any sensitive information from these tasks or logs that you post should you feel the need.  While security through obscurity is not a method to rely on you don't want to give out LDAP users or the name of your server.  Such things should be edited before posting unless you otherwise are not concerned.
 
+### Check your permissions in addition to the gitlab check
+
+The following command will find any files or directories not owned by the `git` user.  If the result of the following command is no output then it ran successfully.
+
+    find /home/git \( ! -uid $(id -u git) -a ! -gid $(id -g git) \)
+
+If files are found by the above command then some of your files have incorrect permissions.  To correct the issue run the following command.
+
+    find /home/git \( ! -uid $(id -u git) -a ! -gid $(id -g git) \) -exec chown git\: {} \;
+
 ## What are common locations for GitLab logs?
 
 Note: `~git/` is shorthand for `/home/git`.
