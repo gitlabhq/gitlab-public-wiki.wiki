@@ -10,7 +10,7 @@ This is a comparison of features between GitLab and other similar software.
 
 Feature Title | GitLab | GitHub | Bitbucket | Google Code | SourceForge
 ---|---|---|---|---|---
-a wiki which is stored in git | X | ? | ? | ? | ?
+a wiki which is stored in git | X | X | ? | ? | ?
 access to the source code| X | ? | ? | ? | ?
 activity feed per project| X | ? | ? | ? | ?
 administrative interface| X | ? | ? | ? | ?
@@ -20,11 +20,11 @@ code search| X | ? | ? | ? | ?
 code snippets| X | ? | ? | ? | ?
 comprehensive activity feed| X | ? | ? | ? | ?
 convenient backups| X | ? | ? | ? | ?
-forking of repo's| X | ? | ? | ? | ?
+forking of repo's| X | X | X |   |  
 global and per project notification settings| X | ? | ? | ? | ?
 groups that contain projects| X | ? | ? | ? | ?
 high availability / clustering / scale out| X | ? | ? | ? | ?
-http(s) and ssh git access| X | ? | ? | ? | ?
+http(s) and ssh git access| X | X | ? | ? | ?
 issue labels and assignments| X | ? | ? | ? | ?
 issue milestones / sprints| X | ? | ? | ? | ?
 issues with attachments| X | ? | ? | ? | ?
@@ -46,7 +46,7 @@ unique permission levels per user and project| X | ? | ? | ? | ?
 upvote downvote issues | X | | ? | ? | ?
 user dashboard with filters| X | ? | ? | ? | ?
 web based editor| X | ? | ? | ? | ?
-web hooks| X | ? | ? | ? | ?
+web hooks| X | X | ? | ? | ?
 
 (1) When you push a recent branch, GitHub shows a messages suggesting a Pull Request from the recently pushed branch.
 
