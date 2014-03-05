@@ -11,41 +11,41 @@ This is a comparison of features between GitLab and other similar software.
 Feature Title | GitLab | GitHub | Bitbucket | Google Code | SourceForge
 ---|---|---|---|---|---
 a wiki which is stored in git | X | X | ? | ? | ?
-access to the source code| X | ? | ? | ? | ?
+access to the source code| X | X | ? | ? | ?
 activity feed per project| X | ? | ? | ? | ?
-administrative interface| X | ? | ? | ? | ?
+administrative interface| X | X | ? | ? | ?
 branches and a network graph| X | ? | ? | ? | ?
 broadcast messages| X | ? | ? | ? | ?
-code search| X | ? | ? | ? | ?
+code search| X | X | ? | ? | ?
 code snippets| X | ? | ? | ? | ?
-comprehensive activity feed| X | ? | ? | ? | ?
+comprehensive activity feed| X | X | ? | ? | ?
 convenient backups| X | ? | ? | ? | ?
 forking of repo's| X | X | X |   |  
-global and per project notification settings| X | ? | ? | ? | ?
-groups that contain projects| X | ? | ? | ? | ?
-high availability / clustering / scale out| X | ? | ? | ? | ?
+global and per project notification settings| X | X | ? | ? | ?
+groups that contain projects| X | X | ? | ? | ?
+high availability / clustering / scale out| X | X | ? | ? | ?
 http(s) and ssh git access| X | X | ? | ? | ?
-issue labels and assignments| X | ? | ? | ? | ?
-issue milestones / sprints| X | ? | ? | ? | ?
+issue labels and assignments| X | X | ? | ? | ?
+issue milestones / sprints| X | X | ? | ? | ?
 issues with attachments| X | ? | ? | ? | ?
 LDAP user authentication| X | ? | ? | ? | ?
-line specific comments| X | ? | ? | ? | ?
+line specific comments| X | X | ? | ? | ?
 link to an external issue tracker| X | ? | ? | ? | ?
-merge requests between forks| X | ? | ? | ? | ?
-merge requests for code review| X | ? | ? | ? | ?
-multiple deploy keys possible for the same project| X | ? | ? | ? | ?
-multiple projects possible for the same deploy key| X | ? | ? | ? | ?
-open source (MIT license)| X | ? | ? | ? | ?
+merge requests between forks| X | X | ? | ? | ?
+merge requests for code review| X | X | ? | ? | ?
+multiple deploy keys possible for the same project| X | X | ? | ? | ?
+multiple projects possible for the same deploy key| X | X | ? | ? | ?
+open source (MIT license)| X | | ? | ? | ?
 project wall| X | ? | ? | ? | ?
-protected branches (only masters can push to)| X | ? | ? | ? | ?
+protected branches (only masters can push to)| X | | ? | ? | ?
 recent branches merge request (1) | | X | ? | ? | ?
-runs on physical and virtual machines| X | ? | ? | ? | ?
-Single Sign On SSO support via Omniauth strategies| X | ? | ? | ? | ?
+runs on physical and virtual machines| X | | ? | ? | ?
+Single Sign On SSO support via Omniauth strategies| X | | ? | ? | ?
 unified and side-by-side diffs| X | ? | ? | ? | ?
 unique permission levels per user and project| X | ? | ? | ? | ?
 upvote downvote issues | X | | ? | ? | ?
 user dashboard with filters| X | ? | ? | ? | ?
-web based editor| X | ? | ? | ? | ?
+web based editor| X | X | ? | ? | ?
 web hooks| X | X | ? | ? | ?
 
 (1) When you push a recent branch, GitHub shows a messages suggesting a Pull Request from the recently pushed branch.
