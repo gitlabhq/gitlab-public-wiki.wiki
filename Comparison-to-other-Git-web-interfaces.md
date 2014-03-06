@@ -38,7 +38,7 @@ multiple projects possible for the same deploy key| X | X | ? | ? | ?
 open source (MIT license)| X | | ? | ? | ?
 project wall| X | ? | ? | ? | ?
 protected branches (only masters can push to)| X | | ? | ? | ?
-recent branches merge request (1) | | X | ? | ? | ?
+recent branches merge request (1) | X | X | ? | ? | ?
 runs on physical and virtual machines| X | | ? | ? | ?
 Single Sign On SSO support via Omniauth strategies| X | | ? | ? | ?
 unified and side-by-side diffs| X | ? | ? | ? | ?
