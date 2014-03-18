@@ -42,7 +42,7 @@ If files are found by the above command then some of your files have incorrect p
 
 ## What are common locations for GitLab logs?
 
-Note: `~git/` is shorthand for `/home/git`.
+Note: `~git/` is shorthand for `/home/git`.  If you have used a binary package, your logs will be in `/var/log/gitlab` for gitlabhq and gitlab-shell logs.
 
 gitlabhq (includes unicorn and sidekiq logs)
 
@@ -70,9 +70,6 @@ Apache httpd
 redis
 
 * `/var/log/redis/redis.log` there are also logrotated logs there.
-
-If you have used a binary package, your logs will be in /var/log/gitlab
-
 
 ## clone over ssh asks for git password
 
