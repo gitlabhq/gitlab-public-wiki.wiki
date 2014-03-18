@@ -128,3 +128,36 @@ Yes, some steps are required to do so.
 * Other than that Apache and nginx both support multiple virtual hosts and server name indication for SSL.
 
 See [GitLab Architecture Overview](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development/architecture.md) for a more thorough description of GitLab and the processes it uses.
+
+## Running GitLab with SELinux enabled
+
+The original SELinux web stuff can be viewed in [gitlab-recipes apache help doc](https://github.com/gitlabhq/gitlab-recipes/tree/master/web-server/apache#selinux-modifications).  Please note some of these SELinux commands are redundant in that there's already a context for them if you are using the default `/home/git` scheme.  However, these commands will not hurt it and if you have your git `$HOME` set to be some place other than the default then you must run all of these commands.
+
+```
+setsebool -P httpd_can_network_connect on
+setsebool -P httpd_can_network_relay on
+setsebool -P httpd_enable_homedirs on
+setsebool -P httpd_read_user_content on
+semanage fcontext -a -t user_home_dir_t '/home/git(/.*)?'
+semanage fcontext -a -t ssh_home_t '/home/git/.ssh(/.*)?'
+semanage fcontext -a -t httpd_sys_content_t '/home/git/gitlab/public(/.*)?'
+semanage fcontext -a -t httpd_sys_content_t '/home/git/repositories(/.*)?'
+restorecon -R /home/git
+```
+
+**Note:** semanage is part of the `policycoreutils-python` package.
+
+Additionally, every time a user adds or removes an SSH key the `gitlab-shell` program will modify `~git/.ssh/authorized_keys`.  Since a program is modifying it the context will change.  You must add `~git/.ssh/authorized_keys` to the `restorecond` daeomon so that the context is restored any time it is modified.  Modify `/etc/selinux/restorecond.conf` and append the following line to it.
+
+    /home/git/.ssh/authorized_keys
+
+`restorecond` is part of the `policycoreutils` package.  Be sure that the service is enabled and started.
+
+```
+#if it is not running
+/etc/init.d/restorecond status
+/etc/init.d/restorecond start
+#be sure it autostarts with system startup
+chkconfig | grep restorecond
+chkconfig restorecond on
+```
