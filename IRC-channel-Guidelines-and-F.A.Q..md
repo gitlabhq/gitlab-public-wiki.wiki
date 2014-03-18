@@ -131,7 +131,7 @@ See [GitLab Architecture Overview](https://github.com/gitlabhq/gitlabhq/blob/mas
 
 ## Running GitLab with SELinux enabled
 
-The original SELinux web stuff can be viewed in [gitlab-recipes apache help doc](https://github.com/gitlabhq/gitlab-recipes/tree/master/web-server/apache#selinux-modifications).  Please note some of these SELinux commands are redundant in that there's already a context for them if you are using the default `/home/git` scheme.  However, these commands will not hurt it and if you have your git `$HOME` set to be some place other than the default then you must run all of these commands.
+The original SELinux web stuff can be viewed in [gitlab-recipes apache help doc](https://github.com/gitlabhq/gitlab-recipes/tree/master/web-server/apache#selinux-modifications).  Please note some of these SELinux commands are redundant in that there's already a context for them if you are using the default `/home/git` scheme.  However, these commands will not hurt it and if you have your git `$HOME` set to be some place other than the default then you must run all of these commands.  These settings are required whether using Apache or nginx.
 
 ```
 setsebool -P httpd_can_network_connect on
