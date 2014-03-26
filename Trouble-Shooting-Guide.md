@@ -305,6 +305,9 @@ You may also need to remove the `tmp/repo_satellites` directory and rerun the ra
 **Problem:** automatic merges are not enabled <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1104#issuecomment-7056318
 
+You might also try to check your setup: `$ sudo -u git -H bundle exec rake gitlab:check RAILS_ENV=production`
+For GitLab 6, try updating git greater than 1.7.0
+
 ---
 
 **Error:** `--broken encoding: unknown` in views <br />
