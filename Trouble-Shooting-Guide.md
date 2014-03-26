@@ -224,6 +224,9 @@ echo "PermitUserEnvironment yes" >> /etc/ssh/sshd_config
 **Error:** `Mysql2::Error: Got a packet bigger than 'max_allowed_packet' bytes: UPDATE `merge_requests` SET `st_diffs` = ...` <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/1728
 
+**Error:** `Lost connection to MySQL server during query`<br/>
+**Solution:** upgrade to Ruby 2.0.0+ or disable `reaping_frequency` in `config/database.yml` (just leave it blank) according to [Denniss](http://stackoverflow.com/questions/19391526/trying-to-update-640k-rows-in-mysql-gets-lost-connection-to-mysql-server-during/22423893#22423893).
+
 ## PostgreSQL
 
 **Error:** `ERROR:  operator does not exist: character varying = integer at character 59` <br/>
