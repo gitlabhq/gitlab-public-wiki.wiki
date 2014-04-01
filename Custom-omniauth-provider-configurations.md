@@ -159,7 +159,7 @@ skip_before_filter :verify_authenticity_token
 * Get your metadata from https://gitlab.example.com/users/auth/saml/metadata
 
 ### Common pitfalls
-* `ruby-saml` requires an assertion where the `NameID` is persistent per user.
+* `omniauth-saml` requires an assertion where the `NameID` is persistent per user.
 * `ruby-saml` requires that every attribute has **exactly one** value.
 * `omniauth-saml` is hardcoded to expect the following attributes, the rest is ignored: `name`, `email` (or `mail`), `first_name` (or `firstname` or `firstName`), `last_name` (or `lastname`, `lastName`).
 * The username is hardcoded to be the local part of `email`, so **john.doe@example.com** will have **john.doe** as username. Any `uid` or similar attribute is ignored.
