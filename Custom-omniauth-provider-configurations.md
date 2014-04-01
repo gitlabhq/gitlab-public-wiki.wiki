@@ -131,3 +131,36 @@ Authentication via Atlassian Crowd isn't officially supported. Before doing this
       end
       ```
 * Restart GitLab
+
+## Working SAML Configuration
+Only authentication with [SimpleSamlPhp](//simplesamlphp.org/) as IdP was attempted. Some filters may be required at the IdP in order to provide an assertion that OmniAuth likes.
+
+### Install Process
+* Add `gem 'omniauth-saml'` to Gemfile and do a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
+* Add to the `config/initializers/devise.rb` file
+
+```ruby
+config.omniauth :saml,
+  assertion_consumer_service_url: "https://gitlab.example.com/users/auth/saml/callback",
+  issuer: "https://gitlab.example.com",
+  idp_sso_target_url: "https://openidp.feide.no/simplesaml/saml2/idp/SSOService.php",
+  idp_sso_target_url_runtime_params: {:original_request_param => :mapped_idp_param},
+  idp_cert_fingerprint: "XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX",
+  name_identifier_format: "urn:oasis:names:tc:SAML:2.0:nameid-format:transient"
+```
+
+* Add to the `app/controllers/omniauth_callbacks_controller.rb` file, right under the `class` definition:
+
+```ruby
+skip_before_filter :verify_authenticity_token
+```
+
+* Restart GitLab
+* Get your metadata from https://gitlab.example.com/users/auth/saml/metadata
+
+### Common pitfalls
+* `ruby-saml` requires an assertion where the `NameID` is persistent per user.
+* `ruby-saml` requires that every attribute has **exactly one** value.
+* `omniauth-saml` is hardcoded to expect the following attributes, the rest is ignored: `name`, `email` (or `mail`), `first_name` (or `firstname` or `firstName`), `last_name` (or `lastname`, `lastName`).
+* The username is hardcoded to be the local part of `email`, so **john.doe@example.com** will have **john.doe** as username. Any `uid` or similar attribute is ignored.
+* Single Sign Out does not work, as it is not supported by `omniauth-saml` (it is supported by `ruby-saml`)
