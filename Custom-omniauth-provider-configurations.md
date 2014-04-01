@@ -133,7 +133,7 @@ Authentication via Atlassian Crowd isn't officially supported. Before doing this
 * Restart GitLab
 
 ## Working SAML Configuration
-Only authentication with [SimpleSamlPhp](//simplesamlphp.org/) as IdP was attempted. Some filters may be required at the IdP in order to provide an assertion that OmniAuth likes.
+Only tested with [SimpleSamlPhp](//simplesamlphp.org/) as IdP. Some filters may be required at the IdP in order to provide an assertion that OmniAuth likes.
 
 ### Install Process
 * Add `gem 'omniauth-saml'` to Gemfile and do a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
@@ -149,7 +149,7 @@ config.omniauth :saml,
   name_identifier_format: "urn:oasis:names:tc:SAML:2.0:nameid-format:transient"
 ```
 
-* Add to the `app/controllers/omniauth_callbacks_controller.rb` file, right under the `class` definition:
+* Add to the `app/controllers/omniauth_callbacks_controller.rb` file, right under the `class` definition ([from omniauth-saml#23](https://github.com/PracticallyGreen/omniauth-saml/issues/23)):
 
 ```ruby
 skip_before_filter :verify_authenticity_token
