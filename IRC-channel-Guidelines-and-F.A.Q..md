@@ -71,7 +71,7 @@ redis
 
 * `/var/log/redis/redis.log` there are also logrotated logs there.
 
-## clone over ssh asks for git password
+## clone over ssh asks for git password or permission denied
 
 There's likely an issue with the permissions on `~git/.ssh/authorized_keys`.  See [OpenSSH F.A.Q. 3.14](http://www.openssh.org/faq.html#3.14).  In a nutshell assuming you set up GitLab with default settings you should set/have the following permissions.
 
