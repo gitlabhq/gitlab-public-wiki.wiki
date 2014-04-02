@@ -106,7 +106,7 @@ There is also an issue with [keys being out of sync](https://github.com/gitlabhq
 
 There is a rake task to fix that.
 
-    bundle exec rake gitlab:env:info RAILS_ENV=production
+    bundle exec rake gitlab:shell:setup RAILS_ENV=production
 
 ## SSH connection closes immediately with no message
 
