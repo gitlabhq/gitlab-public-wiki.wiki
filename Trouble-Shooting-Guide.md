@@ -32,6 +32,25 @@ You should also check the sections below for your issue and follow the steps to 
 
 If you still need help visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) or consult the [installation guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md).
 
+### Forgot admin password
+
+If you forget the admin password (for admin@local.host user), you can easily change it using the rails console.  
+
+On the GitLab server:
+```sh
+# Change to gitlab directory. Normally, /home/git/gitlab.
+cd /home/git/gitlab
+
+sudo -u git -H bundle exec rails console production
+```
+The console may take several minutes to start up. Be patient. Once you get an irb prompt:
+```sh
+user = User.find_by(email: 'admin@local.host')
+user.password = 'secret_pass'
+user.save
+```
+That's it! You should be able to login as the admin user with the new password.
+
 ### Could not read from remote repository
 
 **Error:** clone from ssh doesn't work 
