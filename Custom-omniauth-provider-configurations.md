@@ -147,7 +147,7 @@ config.omniauth :saml,
   idp_sso_target_url: "https://openidp.feide.no/simplesaml/saml2/idp/SSOService.php",
   idp_sso_target_url_runtime_params: {:original_request_param => :mapped_idp_param},
   idp_cert_fingerprint: "XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX",
-  name_identifier_format: "urn:oasis:names:tc:SAML:2.0:nameid-format:transient"
+  name_identifier_format: "urn:oasis:names:tc:SAML:2.0:nameid-format:email"
 ```
 
 * Add to the `app/controllers/omniauth_callbacks_controller.rb` file, right under the `class` definition ([from omniauth-saml#23](https://github.com/PracticallyGreen/omniauth-saml/issues/23)):
@@ -160,7 +160,7 @@ skip_before_filter :verify_authenticity_token
 * Get your metadata from https://gitlab.example.com/users/auth/saml/metadata
 
 ### Common pitfalls
-* `omniauth-saml` requires an assertion where the `NameID` [is persistent per user](https://github.com/PracticallyGreen/omniauth-saml/blob/master/lib/omniauth/strategies/saml.rb#L65).
+* Careful what you set for `name_identifier_format `; it defines how a user is identified..
 * `omniauth-saml` [is hardcoded to expect the following attributes](https://github.com/PracticallyGreen/omniauth-saml/blob/master/lib/omniauth/strategies/saml.rb#L67), the rest is ignored: `name`, `email` (or `mail`), `first_name` (or `firstname` or `firstName`), `last_name` (or `lastname`, `lastName`).
 * `ruby-saml` requires that every attribute has **exactly one** value. [(fixed, but not released yet, nor incorporated in `omniauth-saml`)](https://github.com/onelogin/ruby-saml/issues/117)
 * The username (namespace) is hardcoded in GitHub to be the local part of `email`, so **john.doe@example.com** will have **john.doe** as username. Any `uid` or similar attribute is ignored.
