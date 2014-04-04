@@ -160,7 +160,7 @@ skip_before_filter :verify_authenticity_token
 
 ### Common pitfalls
 * `omniauth-saml` requires an assertion where the `NameID` is persistent per user.
-* `ruby-saml` requires that every attribute has **exactly one** value.
+* `ruby-saml` requires that every attribute has **exactly one** value. [(fixed, but not released yet, nor incorporated in `omniauth-saml`)](https://github.com/onelogin/ruby-saml/issues/117)
 * `omniauth-saml` is hardcoded to expect the following attributes, the rest is ignored: `name`, `email` (or `mail`), `first_name` (or `firstname` or `firstName`), `last_name` (or `lastname`, `lastName`).
 * The username is hardcoded to be the local part of `email`, so **john.doe@example.com** will have **john.doe** as username. Any `uid` or similar attribute is ignored.
 * Single Sign Out does not work, as it is not supported by `omniauth-saml` (it is supported by `ruby-saml`)
