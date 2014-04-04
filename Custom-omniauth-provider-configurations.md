@@ -133,7 +133,7 @@ Authentication via Atlassian Crowd isn't officially supported. Before doing this
 * Restart GitLab
 
 ## Working SAML Configuration
-Only tested with [SimpleSamlPhp](//simplesamlphp.org/) as IdP. Some filters may be required at the IdP in order to provide an assertion that OmniAuth likes.
+Only tested with [SimpleSamlPhp](//simplesamlphp.org/) as IdP. Some filters may be required at the IdP in order to provide an assertion that OmniAuth likes. This guide uses `omniauth-saml` to connect to OmniAuth, it has a dependency on `ruby-saml`.
 
 ### Install Process
 * Add `gem 'omniauth-saml'` to Gemfile and do a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
