@@ -194,17 +194,20 @@ skip_before_filter :verify_authenticity_token
 * Single Sign Out does not work, as it is not supported by `omniauth-saml` (it is supported by `ruby-saml`, but not incorporated in `omniauth-saml`)
 
 ### SimpleSamlPhp configuration
-In order to support the strict requirements for attribute names, you can use the following filters in SimpleSamlPhp:
+In order to support the strict requirements for attribute names, you can add the following to your SP metadata configuration in SimpleSamlPhp:
 ```php
-95 => array(
-	'class' => 'core:AttributeMap',
-	'givenName' => 'first_name',
-	'sn' => 'last_name',
-	'cn' => 'name',
-	'mail' => 'email',
+'authproc' => array(
+	95 => array(
+		'class' => 'core:AttributeMap',
+		'givenName' => 'first_name',
+		'sn' => 'last_name',
+		'cn' => 'name',
+		'mail' => 'email',
+	),
+	96 => array(
+		'class' => 'core:AttributeLimit',
+		'name', 'email', 'first_name', 'last_name'
+	),
 ),
-96 => array(
-	'class' => 'core:AttributeLimit',
-	'name', 'email', 'first_name', 'last_name'
-),
+'simplesaml.nameidattribute' => 'email',
 ```
