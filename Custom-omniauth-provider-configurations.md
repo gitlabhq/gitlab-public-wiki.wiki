@@ -165,3 +165,19 @@ skip_before_filter :verify_authenticity_token
 * `ruby-saml` requires that every attribute has **exactly one** value. [(fixed, but not released yet, nor incorporated in `omniauth-saml`)](https://github.com/onelogin/ruby-saml/issues/117)
 * The username (namespace) is hardcoded in GitHub to be the local part of `email`, so **john.doe@example.com** will have **john.doe** as username. Any `uid` or similar attribute is ignored.
 * Single Sign Out does not work, as it is not supported by `omniauth-saml` (it is supported by `ruby-saml`, but not incorporated in `omniauth-saml`)
+
+### SimpleSamlPhp configuration
+In order to support the strict requirements for attribute names, you can use the following filters in SimpleSamlPhp:
+```php
+95 => array(
+	'class' => 'core:AttributeMap',
+	'givenName' => 'first_name',
+	'sn' => 'last_name',
+	'cn' => 'name',
+	'mail' => 'email',
+),
+96 => array(
+	'class' => 'core:AttributeLimit',
+	'name', 'email', 'first_name', 'last_name'
+),
+```
