@@ -138,7 +138,7 @@ Only tested with [SimpleSamlPhp](//simplesamlphp.org/) as IdP. Some filters may 
 ### Install Process
 * Add `gem 'omniauth-saml'` to Gemfile and do a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
 * In the `config/gitlab.yml` file, enable `omniauth`, add `- { name: 'saml' }` under `providers:` and enable `allow_single_sign_on` and disable `block_auto_created_users`.
-* Add to the `config/initializers/devise.rb` file
+* Add the following to the end of  the`config/initializers/devise.rb` file, just before the last occurrence of the word `end`.
 
 ```ruby
 config.omniauth :saml,
