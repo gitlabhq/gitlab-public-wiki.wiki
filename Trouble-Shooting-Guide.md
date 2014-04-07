@@ -342,6 +342,13 @@ For GitLab 6, try updating git greater than 1.7.0
 
 ---
 
+(Gentoo-specific)
+**Error:** `encoding_detector.c:(.text+0xa0): undefined reference to 'uenum_count'`
+**Problem:** default linker flags on gentoo produce a binary with missing symbols
+**Solution:** described in https://github.com/brianmario/charlock_holmes/issues/32
+
+---
+
 **Error:** `ActionView::Template::Error (Failed to get header.)` when navigating to a directory with a README or a showing a file <br/>
 **Error:** `ActionView::Template::Error (EPIPE)` in `app/models/tree.rb:5:in 'colorize'` <br/>
 **Problem:** GitLab can't find Python <br/>
