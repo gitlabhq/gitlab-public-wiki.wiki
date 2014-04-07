@@ -136,7 +136,34 @@ Authentication via Atlassian Crowd isn't officially supported. Before doing this
 Only tested with [SimpleSamlPhp](//simplesamlphp.org/) as IdP. Some filters may be required at the IdP in order to provide an assertion that OmniAuth likes. This guide uses `omniauth-saml` to connect to OmniAuth, it has a dependency on `ruby-saml`.
 
 ### Install Process
-* Add `gem 'omniauth-saml'` to Gemfile and do a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
+* Add `gem 'omniauth-saml'` to Gemfile
+
+*The latest version of `omniauth-saml` supported by GitLab cannot show metadata, and the newest version of `omniauth-saml` is not supported by GitLab. In order to get metadata anyway, use the commit before the required version number was raised:*
+
+```ruby
+gem 'omniauth-saml', :github => 'PracticallyGreen/omniauth-saml', :ref => 'd0e63deff9b30b8dc4fa412fdce1a23a872bc396'
+```
+
+*Or instead, you can use this template for metadata (do what's easier for you, both methods work fine):*
+
+```xml
+<?xml version='1.0'?>
+<md:EntityDescriptor xmlns:md='urn:oasis:names:tc:SAML:2.0:metadata' entityID='https://gitlab.example.com'>
+ <md:SPSSODescriptor protocolSupportEnumeration='urn:oasis:names:tc:SAML:2.0:protocol' AuthnRequestsSigned='false' WantAssertionsSigned='true'>
+  <md:NameIDFormat>
+   urn:oasis:names:tc:SAML:2.0:nameid-format:email
+  </md:NameIDFormat>
+  <md:AssertionConsumerService Binding='urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST' Location='https://gitlab.example.com/users/auth/saml/callback' isDefault='true' index='0'/>
+ </md:SPSSODescriptor>
+</md:EntityDescriptor>
+```
+
+* Do a bundle update
+
+```bash
+bundle install --without development test postgres --path vendor/bundle --no-deployment`)
+```
+
 * In the `config/gitlab.yml` file, enable `omniauth`, add `- { name: 'saml' }` under `providers:` and enable `allow_single_sign_on` and disable `block_auto_created_users`.
 * Add the following to the end of  the`config/initializers/devise.rb` file, just before the last occurrence of the word `end`.
 
