@@ -161,7 +161,7 @@ gem 'omniauth-saml', :github => 'PracticallyGreen/omniauth-saml', :ref => 'd0e63
 * Do a bundle update
 
 ```bash
-bundle install --without development test postgres --path vendor/bundle --no-deployment`)
+bundle install --without development test postgres --path vendor/bundle --no-deployment
 ```
 
 * In the `config/gitlab.yml` file, enable `omniauth`, add `- { name: 'saml' }` under `providers:` and enable `allow_single_sign_on` and disable `block_auto_created_users`.
