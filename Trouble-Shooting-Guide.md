@@ -179,6 +179,34 @@ Started GET "/users/sign_in" for 10.0.1.2 at 2014-01-23 07:47:34 -0500
 If you're using a https->http reverse proxy in front of nginx on the gitlab machine then you may need to follow the Apache approach and hardcode X-Forwarded-Proto rather than using $scheme as in the recipe.
 
 ---
+
+### Ruby (ruby-2.0.0-p353) compile error 
+**Problem:** Ruby won't compile, readline error, 'Function' undeclared
+```
+ readline.c: In function ‘Init_readline’:
+ readline.c:1977:26: error: ‘Function’ undeclared (first use in this function)
+     rl_pre_input_hook = (Function *)readline_pre_input_hook;
+                          ^
+ readline.c:1977:26: note: each undeclared identifier is reported only once for each function it appears in
+ readline.c:1977:36: error: expected expression before ‘)’ token
+     rl_pre_input_hook = (Function *)readline_pre_input_hook;
+                                    ^
+ readline.c: At top level:
+ readline.c:634:1: warning: ‘readline_pre_input_hook’ defined but not used [-Wunused-function]
+ readline_pre_input_hook(void)
+```
+
+**Solution:** Edit ext/readline/readline.c in the Ruby source and change the line
+```
+    rl_pre_input_hook = (Function *)readline_pre_input_hook;
+```
+to this:
+```
+    rl_pre_input_hook = (rl_hook_func_t *)readline_pre_input_hook;
+```
+
+
+---
 ## SSH
 
 **Error:** 
