@@ -155,6 +155,17 @@ Then restart Nginx, the issue should be fixed. See [issue 4893](https://github.c
     sudo /etc/init.d/gitlab restart
 
 ---
+
+### Nginx won't start, "duplicate default server", or starts but shows default page, not Gitlab
+
+***solution:***
+```
+# rm /etc/nginx/sites-enabled/default
+# /etc/init.d/nginx restart
+[ ok ] Restarting nginx: nginx.
+```
+
+---
 ### Can't verify CSRF token authenticity/can't get past login page/redirected to login page
 
 **Problem:** Using apache/nginx and SSL, you authenticate but get resent to the login page. Your production.log file has something similar to the following:
