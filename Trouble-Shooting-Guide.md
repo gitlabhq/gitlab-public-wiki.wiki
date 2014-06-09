@@ -371,6 +371,16 @@ For GitLab 6, try updating git greater than 1.7.0
 
 ---
 
+**Error:** Merge requests stuck at `Checking for ability to automatically merge` <br/>
+**Problem:** incorrect file system rights inside gitlab satellites folder <br/>
+**Solution:** **Solution:** Run the following command:
+
+```sh
+sudo chmod u+rwx,g=rx,o-rwx /path/to/gitlab-satellites
+```
+
+---
+
 **Error:** `--broken encoding: unknown` in views <br />
 **Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
 **Problem:** CharlockHolmes was not installed correctly <br/>
