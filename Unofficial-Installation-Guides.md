@@ -4,11 +4,11 @@ For the official installation options and the gitlab-recipies repo please see [t
 
 ## Unofficial guides for GitLab 7.x 
 
-* [OSX installation guide for v7.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X)
+* [OSX installation guide for v7.x](https://github.com/WebEntity/Installation-guide-for-GitLab-on-OS-X)
 
 ## Unofficial guides for GitLab 6.x 
 
-* [OSX installation guide for v6.x](https://github.com/CiTroNaK/Installation-guide-for-GitLab-on-OS-X/releases/tag/v6.8)
+* [OSX installation guide for v6.x](https://github.com/WebEntity/Installation-guide-for-GitLab-on-OS-X/releases/tag/v6.8)
 * [Gentoo installation guide for v6.x](https://github.com/cvut/gentoo-overlay/wiki/Installation-guide-for-GitLab-6.x)
 * [Puppet installation guide for v6.x](https://github.com/sbadia/puppet-gitlab/blob/master/README.md)
 * [Another Puppet installation guide for v6.x](https://github.com/spuder/puppet-gitlab)
