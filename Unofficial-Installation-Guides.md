@@ -5,7 +5,7 @@ For the official installation and package options please see [the installation p
 ## Unofficial guides for GitLab 7.x 
 
 * [OSX installation guide for v7.x](https://github.com/WebEntity/Installation-guide-for-GitLab-on-OS-X)
-* [SaltStack installation guide for v7.x](https://github.com/bechtoldt/gitlab-formula)
+* [SaltStack installation guide for v7.x (and other versions)](https://github.com/bechtoldt/gitlab-formula)
 
 ## Unofficial guides for GitLab 6.x 
 
