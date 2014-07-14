@@ -14,7 +14,7 @@ a wiki which is stored in git | X | X | ? | ? | ? | ?
 access to the source code| X | X | ? | ? | ? | ?
 activity feed per project| X | ? | ? | ? | ? | ?
 administrative interface| X | X | ? | ? | ? | ?
-branches and a network graph| X | ? | ? | ? | ? | ?
+branches and a network graph| X | X | ? | ? | ? | ?
 broadcast messages| X | ? | ? | ? | ? | ?
 code search| X | X | ? | ? | ? | ?
 code snippets| X | ? | ? | ? | ? | ?
