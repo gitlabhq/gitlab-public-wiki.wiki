@@ -63,12 +63,12 @@ should be
 
 git@git.myserver.com:repositories/mygroup/proj1.git
 ```
-**Problem:** Described in https://github.com/gitlabhq/gitlabhq/issues/3686. Your public key already in the server ~/.ssh/authorized_keys before you setup gitlab, the key for gitlab should be started with: 
+**Problem:** Described in https://github.com/gitlabhq/gitlabhq/issues/3686. The public key for the git user already existed in ~/.ssh/authorized_keys before you setup gitlab, the key for gitlab should begin with: 
 ```
 command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty
 ```
 
-**Solution:** Remove the key not start with gitlab-shell in the server ~/.ssh/authorized_keys
+**Solution:** Remove the keys which do not start with the above command from ~/.ssh/authorized_keys
 
 ---
 ### authorized_keys file is out of sync 
