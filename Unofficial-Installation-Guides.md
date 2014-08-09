@@ -38,3 +38,6 @@ For the official installation and package options please see [the installation p
 * [Mac OS X guide for v4.2](http://createdbypete.com/articles/installing-gitlab-on-mac-os-x-and-mac-os-x-server/)
 * [Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
 * [CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
+
+# Unofficial Guides for GitLab CI and GitLab CI Runner
+* [openSUSE 12.3](https://gist.github.com/pietsch/a74f810277a52f3a0fb9)
