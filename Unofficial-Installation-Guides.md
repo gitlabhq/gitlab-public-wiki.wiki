@@ -2,12 +2,13 @@
 
 For the official installation and package options please see [the installation page on the website](https://about.gitlab.com/installation/)
 
-## Unofficial guides for GitLab 7.x 
+# Unofficial guides for installing GitLab
+## GitLab 7.x 
 
 * [OSX installation guide for v7.x](https://github.com/WebEntity/Installation-guide-for-GitLab-on-OS-X)
 * [SaltStack installation guide for v7.x (and other versions)](https://github.com/bechtoldt/gitlab-formula)
 
-## Unofficial guides for GitLab 6.x 
+## GitLab 6.x 
 
 * [OSX installation guide for v6.x](https://github.com/WebEntity/Installation-guide-for-GitLab-on-OS-X/releases/tag/v6.8)
 * [Gentoo installation guide for v6.x](https://github.com/cvut/gentoo-overlay/wiki/Installation-guide-for-GitLab-6.x)
@@ -18,12 +19,7 @@ For the official installation and package options please see [the installation p
 * [RedHat Enterprise 6.4 guide using SCL for v6.x](http://blog.domb.net/?p=616)
 * [FreeBSD guide for v6.x](https://github.com/chadliu23/Installation-guide-for-GitLab6-on-Freebsd)
 
-## Unofficial guides for GitLab packaging
-
-* [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
-* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
-
-## Unofficial guides for GitLab 5.x and older
+## GitLab 5.x and older
 
 **For reference only, do not use version 5.x and older**
 
@@ -39,5 +35,11 @@ For the official installation and package options please see [the installation p
 * [Gentoo guide for v4.0](https://github.com/cvut/gitlabhq/wiki/Install-on-Gentoo)
 * [CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
 
-# Unofficial Guides for GitLab CI and GitLab CI Runner
-* [openSUSE 12.3](https://gist.github.com/pietsch/a74f810277a52f3a0fb9)
+## GitLab packaging
+
+* [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
+* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
+
+
+# Unofficial Guides for installing GitLab CI and GitLab CI Runner
+* [Installing GitHub CI 5.0 on openSUSE 12.3](https://gist.github.com/pietsch/a74f810277a52f3a0fb9)
