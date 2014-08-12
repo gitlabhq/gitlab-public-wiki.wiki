@@ -43,10 +43,11 @@ cd /home/git/gitlab
 
 sudo -u git -H bundle exec rails console production
 ```
-The console may take several minutes to start up. Be patient. Once you get an irb prompt:
+The console may take several minutes to start up. Be patient. Once you get an irb prompt (you must type the same password in both `password` and `password_confirmation` method or validations will not pass and the password will not be updated:
 ```sh
 user = User.find_by(email: 'admin@local.host')
 user.password = 'secret_pass'
+user.password_confirmation = 'secret_pass'
 user.save
 ```
 That's it! You should be able to login as the admin user with the new password.
