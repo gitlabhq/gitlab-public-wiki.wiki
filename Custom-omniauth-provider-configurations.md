@@ -132,6 +132,42 @@ Authentication via Atlassian Crowd isn't officially supported. Before doing this
       ```
 * Restart GitLab
 
+## Working [Crowd](https://github.com/robdimarco/omniauth_crowd) Configuration (Version Gitlab >= 7.x.x and only tested in a manual installed environment)
+* Add `'omniauth_crowd'` to Gemfile and run a bundle update (`bundle install --without development test postgres --path vendor/bundle --no-deployment`)
+      ```
+      gem 'omniauth_crowd', '~> 2.2.0'
+      ```
+
+* After the bundle update you must edit the `config/initializers/devise.rb` file
+  Search for the line 
+  ```
+     provider_arguments << provider['args']
+     ``` 
+     at the end of the file and modify it to...
+  ```
+  provider_arguments << provider['args'].symbolize_keys
+  ```
+
+* The last step is to configure the crowd omniauth provider in the configuration file `config/gitlab.yml`
+    ```
+    omniauth:
+      enabled: yes
+      allow_single_sign_on: true
+      block_auto_created_users: false
+      providers:
+        - { name: 'crowd',
+            args: {
+              crowd_server_url: 'https://YOUR CROWD SERVER:8095',
+              application_name: 'YOUR APPLICAION ID',
+              application_password: 'YOUR APPLICATION PASSWORD' } }
+    ```
+
+Important: Please check the right crowd port and the remote access permissions in Crowd.
+
+* Restart your Gitlab
+
+!!! I only tested this setup on Debian Wheezy with only one active omniauth provider and Crowd with Nginx frontend. !!!
+
 ## Working SAML Configuration
 Only tested with [SimpleSamlPhp](//simplesamlphp.org/) as IdP. Some filters may be required at the IdP in order to provide an assertion that OmniAuth likes. This guide uses `omniauth-saml` to connect to OmniAuth, it has a dependency on `ruby-saml`.
 
