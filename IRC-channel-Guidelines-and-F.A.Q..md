@@ -13,7 +13,7 @@ That being said please review [How To Ask Questions The Smart Way](http://www.ca
 
 ## Have issues with the GitLab channel?
 
-Contact one of the community managers who hang out in the channel: newton, dblessing, sag47.
+Contact one of the community managers who hang out in the channel: newton, dblessing, [sag47](https://github.com/samrocketman).
 
 ## My GitLab installation isn't working!
 
