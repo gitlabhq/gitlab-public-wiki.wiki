@@ -42,6 +42,29 @@ If files are found by the above command then some of your files have incorrect p
 
 ## What are common locations for GitLab logs?
 
+### General useful system logs
+
+ssh
+
+* `/var/log/auth.log` auth log (on Ubuntu).
+* `/var/log/secure` auth log (on RHEL/CentOS).
+
+### Log locations when GitLab installed via package
+
+If you're using omnibus-gitlab (as in you installed GitLab via package rather than from source) then your logs are as follows:
+
+* `/var/log/gitlab/gitlab-shell/gitlab-shell.log`
+* `/var/log/gitlab/gitlab-rails/satellites.log`
+* `/var/log/gitlab/gitlab-rails/application.log`
+* `/var/log/gitlab/gitlab-rails/production.log`
+* `/var/log/gitlab/unicorn/unicorn_stdout.log`
+* `/var/log/gitlab/unicorn/unicorn_stderr.log`
+* `/var/log/gitlab/nginx/error.log`
+* `/var/log/gitlab/nginx/gitlab_error.log`
+* `/var/log/gitlab/nginx/gitlab_access.log`
+
+### Log locations when GitLab installed via source
+
 Note: `~git/` is shorthand for `/home/git`.  If you have used a binary package, your logs will be in `/var/log/gitlab` for gitlabhq and gitlab-shell logs.
 
 gitlabhq (includes unicorn and sidekiq logs)
@@ -51,11 +74,6 @@ gitlabhq (includes unicorn and sidekiq logs)
 gitlab-shell
 
 * `~git/gitlab-shell/gitlab-shell.log`
-
-ssh
-
-* `/var/log/auth.log` auth log (on Ubuntu).
-* `/var/log/secure` auth log (on RHEL/CentOS).
 
 nginx
 
