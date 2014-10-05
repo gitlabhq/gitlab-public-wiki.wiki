@@ -10,7 +10,7 @@ This is a comparison of features between GitLab and other similar software.
 
 Feature Title | GitLab | GitHub | Bitbucket | Google Code | SourceForge | Launchpad
 ---|---|---|---|---|---|---
-a wiki which is stored in git | X | X | ? | ? | ? | ?
+a wiki which is stored in git | X | X | X | ? | ? | ?
 access to the source code| X | X | ? | ? | ? | ?
 activity feed per project| X | ? | ? | ? | ? | ?
 administrative interface| X | X | ? | ? | ? | ?
