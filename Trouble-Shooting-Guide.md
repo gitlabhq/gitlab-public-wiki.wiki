@@ -256,6 +256,22 @@ $ git push origin master
 
 ---
 
+**Error:** remote: GitLab: You are not allowed to access some of the refs!
+
+```
+$ git push origin master
+...
+remote: GitLab: You are not allowed to access some of the refs!
+To ssh://git@gitlab.example.com/username/project.git
+ ! [remote rejected] master -> master (pre-receive hook declined)
+error: failed to push some refs to 'ssh://git@gitlab.example.com/username/project.git'
+```
+
+**Problem:** repos_path and auth_path in `/home/git/gitlab-shell/config.yml` have a location which contains a symlinked directory. <br />
+**Solution:** Use the full path eg. /HD50GB/home/git/repositories instead of /home/git/repositories
+
+---
+
 **Error:**
 
 ```
