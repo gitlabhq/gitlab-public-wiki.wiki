@@ -43,6 +43,10 @@ cd /home/git/gitlab
 
 sudo -u git -H bundle exec rails console production
 ```
+If you are running omnibus-gitlab you should run the following
+```sh
+sudo gitlab-rails console
+```
 The console may take several minutes to start up. Be patient. Once you get an irb prompt (you must type the same password in both `password` and `password_confirmation` method or validations will not pass and the password will not be updated:
 ```sh
 user = User.find_by(email: 'admin@local.host')
