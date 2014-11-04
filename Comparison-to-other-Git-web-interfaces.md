@@ -47,6 +47,7 @@ upvote downvote issues | X | | X | ? | ? | ?
 user dashboard with filters| X | ? | ? | ? | ? | ?
 web based editor| X | X | X | ? | ? | ?
 web hooks| X | X | ? | ? | ? | ?
+Raw diff view| ? | X | ? | ? | ? | ?
 
 (1) When you push a recent branch, GitHub shows a messages suggesting a Pull Request from the recently pushed branch.
 
