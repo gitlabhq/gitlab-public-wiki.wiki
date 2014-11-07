@@ -17,7 +17,7 @@ administrative interface | X | X | ? | ? | ? | ?
 branches and a network graph| X | X | ? | ? | ? | ?
 broadcast messages| X | ? | ? | ? | ? | ?
 code search| X | X |   | ? | ? | ?
-code snippets| X | ? |   | ? | ? | ?
+code snippets| X | X |   | ? | ? | ?
 comprehensive activity feed| X | X | ? | ? | ? | ?
 convenient backups| X | ? | ? | ? | ? | ?
 forking of repo's| X | X | X |   |   | ?
