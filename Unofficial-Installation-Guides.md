@@ -8,6 +8,7 @@ For the official installation and package options please see [the installation p
 * [OSX installation guide for v7.x](https://github.com/WebEntity/Installation-guide-for-GitLab-on-OS-X)
 * [SaltStack installation guide for v7.x (and other versions)](https://github.com/bechtoldt/gitlab-formula)
 * [FreeBSD 10 installation guide for v7.x (portuguese)](http://luizgustavo.pro.br/blog/2014/08/21/instalacao-gitlab-no-freebsd/)
+* [FreeBSD 10 installation guide for v7.6+ (English)](https://blog.assemblyco.de/installing-gitlab-on-freebsd-10/)
 
 ## GitLab 6.x 
 
