@@ -76,6 +76,7 @@ command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-po
 **Solution:** Remove the keys which do not start with the above command from ~/.ssh/authorized_keys
 
 **Solution:** If on an selinux distro, try running `setenforce 0`
+
 ---
 ### authorized_keys file is out of sync 
 
