@@ -75,8 +75,6 @@ command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-po
 
 **Solution:** Remove the keys which do not start with the above command from ~/.ssh/authorized_keys
 
-**Solution:** If on an selinux distro, try running `setenforce 0`. The security context sometimes gets lost on the lock file.
-
 ---
 ### authorized_keys file is out of sync 
 
@@ -173,6 +171,15 @@ Then restart Nginx, the issue should be fixed. See [issue 4893](https://github.c
 ```
 
 ---
+
+### Nginx can't connect to Unicorn Socket
+
+**Problem:** Everything seems to be running correctly but you still get a 502 error from Ngnix and when you check the logs, you see a `Connection refused` error.
+
+***Solution:*** Delete the `gitlab.socket` file, located at `/var/opt/gitlab/gitlab-rails/sockets/gitlab.socket` and restart GitLab with `gitlab-ctl restart`. The file should be recreated after a few minutes and you should be able to access your GitLab instance again.
+
+---
+
 ### Can't verify CSRF token authenticity/can't get past login page/redirected to login page
 
 **Problem:** Using apache/nginx and SSL, you authenticate but get resent to the login page. Your production.log file has something similar to the following:
