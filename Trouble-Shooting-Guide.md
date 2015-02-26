@@ -58,7 +58,19 @@ That's it! You should be able to login as the admin user with the new password.
 
 ### Could not read from remote repository
 
-**Error:** clone from ssh doesn't work 
+**Error:** clone from/push to the SSH URL given in GitLab project page doesn't work
+
+The full message you get is as follows:
+```
+$ git push -u origin master
+fatal: 'mygroup/proj1.git' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+
+The misleading conclusion is:
 ```
 The SSH path for my project doesn't work because it is missing the repositories directory.
 
@@ -66,14 +78,17 @@ git@git.myserver.com:mygroup/proj1.git
 
 should be
 
-git@git.myserver.com:repositories/mygroup/proj1.git
+git@git.myserver.com:git-data/repositories/mygroup/proj1.git
 ```
-**Problem:** Described in https://github.com/gitlabhq/gitlabhq/issues/3686. The public key for the git user already existed in ~/.ssh/authorized_keys before you setup gitlab, the key for gitlab should begin with: 
+
+**Problem:** Described in https://github.com/gitlabhq/gitlabhq/issues/3686. The public key for the git user already existed in `~/.ssh/authorized_keys` before you setup gitlab, the key for gitlab should begin with: 
 ```
 command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty
 ```
 
-**Solution:** Remove the keys which do not start with the above command from ~/.ssh/authorized_keys
+**Guideline:** Do not manually add SSH public keys to git user's `~/.ssh/authorized_keys`, only add them through the GitLab web interface.
+
+**Solution:** Remove the keys which do not start with the above command from git user's `~/.ssh/authorized_keys`.
 
 ---
 ### authorized_keys file is out of sync 
