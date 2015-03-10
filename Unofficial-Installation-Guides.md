@@ -44,4 +44,4 @@ For the official installation and package options please see [the installation p
 
 
 # Unofficial Guides for installing GitLab CI and GitLab CI Runner
-* [Installing GitHub CI 5.0 on openSUSE 12.3](https://gist.github.com/pietsch/a74f810277a52f3a0fb9)
+* [Installing GitLab CI 5.0 on openSUSE 12.3](https://gist.github.com/pietsch/a74f810277a52f3a0fb9)
