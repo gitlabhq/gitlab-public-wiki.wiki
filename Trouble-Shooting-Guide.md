@@ -27,6 +27,12 @@ sudo -u gitlab -H bundle exec rake gitlab:check RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:check RAILS_ENV=production
 ```
 
+**NOTE** If you used installation from `.rpm` or `.deb` package syntax for the above tasks is different, for example:
+
+```
+sudo gitlab-rake gitlab:check
+``` 
+
 If you are **all green** you should have eliminated most of the obvious error sources.
 You should also check the sections below for your issue and follow the steps to fix it.
 
