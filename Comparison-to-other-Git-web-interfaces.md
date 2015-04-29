@@ -25,9 +25,9 @@ global and per project notification settings| X | X | ? | ? | ? | ?
 groups that contain projects| X | X | ? | ? | ? | ?
 high availability / clustering / scale out| X | X | ? | ? | ? | ?
 http(s) and ssh git access| X | X | X | ? | ? | ?
-issue labels and assignments| X | X | X | ? | ? | ?
+issue labels and assignments| X | X | X | ? | ? | X
 issue milestones / sprints| X | X | X | ? | ? | ?
-issues with attachments| X | ? | X | ? | ? | ?
+issues with attachments| X | ? | X | ? | X | X
 LDAP user authentication| X | ? | ? | ? | ? | ?
 line specific comments| X | X | X | ? | ? | ?
 link to an external issue tracker| X | ? | ? | ? | ? | ?
@@ -35,7 +35,7 @@ merge requests between forks| X | X | ? | ? | X | ?
 merge requests for code review| X | X | X | ? | ? | ?
 multiple deploy keys possible for the same project| X | X | ? | ? | ? | ?
 multiple projects possible for the same deploy key| X | X | ? | ? | ? | ?
-open source (MIT license)| X | | ? | ? | ? | ?
+open source | X | | ? | ? | ? | X
 project wall| X | ? | ? | ? | ? | ?
 protected branches (only masters can push to)| X | | ? | ? | ? | ?
 recent branches merge request (1) | X | X | ? | ? | ? | ?
