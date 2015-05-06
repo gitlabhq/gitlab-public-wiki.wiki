@@ -77,19 +77,22 @@ and the repository exists.
 ```
 
 The misleading conclusion is:
-```
+
 The SSH path for my project doesn't work because it is missing the repositories directory.
 
+```
 git@git.myserver.com:mygroup/proj1.git
-
+```
 should be
 
+```
 git@git.myserver.com:git-data/repositories/mygroup/proj1.git
 ```
 
 **Problem:** Described in https://github.com/gitlabhq/gitlabhq/issues/3686. The public key for the git user already existed in `~/.ssh/authorized_keys` before you setup gitlab, the key for gitlab should begin with: 
 ```
-command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty
+command="/home/git/gitlab/apps/gitlab/gitlab-shell/bin/gitlab-shell key-2",
+no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty
 ```
 
 **Guideline:** Do not manually add SSH public keys to git user's `~/.ssh/authorized_keys`, only add them through the GitLab web interface.
@@ -129,10 +132,12 @@ git clone http://git.myserver.com:mygroup/proj1.git doesn't work
 
 **Error**: When accessing GitLab, the page starts to load, and then times out.
 
-In log/unicorn.stderr.log
+In `log/unicorn.stderr.log`
 
+```
 E, [2014-02-14T22:16:23.902375 #9798] ERROR -- : worker=1 PID:10223 timeout (31s > 30s), killing
 E, [2014-02-14T22:16:23.959955 #9798] ERROR -- : reaped #<Process::Status: pid 10223 SIGKILL (signal 9)> worker=1
+```
 
 Solution: Make sure your assets are precompiled.
 
@@ -195,7 +200,7 @@ Then restart Nginx, the issue should be fixed. See [issue 4893](https://github.c
 
 ### Nginx can't connect to Unicorn Socket
 
-**Problem:** Everything seems to be running correctly but you still get a 502 error from Ngnix and when you check the logs, you see a `Connection refused` error.
+**Problem:** Everything seems to be running correctly but you still get a 502 error from Nginx and when you check the logs, you see a `Connection refused` error.
 
 ***Solution:*** Delete the `gitlab.socket` file, located at `/var/opt/gitlab/gitlab-rails/sockets/gitlab.socket` and restart GitLab with `gitlab-ctl restart`. The file should be recreated after a few minutes and you should be able to access your GitLab instance again.
 
