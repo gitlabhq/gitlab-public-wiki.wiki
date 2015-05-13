@@ -42,25 +42,7 @@ If you still need help visit our [Support Forum](https://groups.google.com/forum
 
 If you forget the admin password (for admin@local.host user), you can easily change it using the rails console.  
 
-On the GitLab server:
-```sh
-# Change to gitlab directory. Normally, /home/git/gitlab.
-cd /home/git/gitlab
-
-sudo -u git -H bundle exec rails console production
-```
-If you are running omnibus-gitlab you should run the following
-```sh
-sudo gitlab-rails console
-```
-The console may take several minutes to start up. Be patient. Once you get an irb prompt (you must type the same password in both `password` and `password_confirmation` method or validations will not pass and the password will not be updated:
-```sh
-user = User.find_by(email: 'admin@local.host')
-user.password = 'secret_pass'
-user.password_confirmation = 'secret_pass'
-user.save
-```
-That's it! You should be able to login as the admin user with the new password.
+[Reset your root password](http://doc.gitlab.com/ce/security/reset_root_password.html)
 
 ### Could not read from remote repository
 
