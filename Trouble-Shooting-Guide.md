@@ -255,6 +255,37 @@ User git not allowed because account is locked
 **Problem:** On some linux distros the adduser script creates an entry in `/etc/shadow` starting with `git:!:...` <br/>
 **Solution:** change `git:!:` to `git:*:`.
 
+**Error:** 
+```
+$ git push origin master
+Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+```
+In your server logs (/var/log/auth.log): 
+```
+Connection closed by XXX [preauth]
+```
+Your /home/git/.ssh/authorized_keys is not empty.
+
+
+**Problem:** You used some [unknown] tool from the new packaged deploy on an installation predating packaged deploy of gitlab (probably during upgrading). You installed your deploy in /home/git/ but the news packaged system expects /var/opt/gitlab as it's home directory.
+**Solution:** 
+```
+$ sudo nano /etc/passwd
+```
+
+Find
+```
+git:x:1003:1004:GitLab,,,:/var/opt/gitlab:/bin/sh
+```
+change to
+```
+git:x:1003:1004:GitLab,,,:/home/git:/bin/sh
+```
 ## Git
 
 **Error:** Various strange errors loading commit data. (See: [#3614](https://github.com/gitlabhq/gitlabhq/issues/3614), [#3666](https://github.com/gitlabhq/gitlabhq/issues/3666) and [#3979](https://github.com/gitlabhq/gitlabhq/issues/3979) )<br/>
