@@ -209,6 +209,12 @@ Started GET "/users/sign_in" for 10.0.1.2 at 2014-01-23 07:47:34 -0500
 
 **Solution for Nginx:** It's likely you don't have `proxy_set_header  X-Forwarded-Proto https;` in your nginx config for gitlab. Update your config as shown in the nginx recipe https://gitlab.com/gitlab-org/gitlab-recipes/blob/master/web-server/nginx/gitlab-ssl. Change https back to true in gitlab.yml
 
+**Solution for HAProxy:** If you use HAProxy to terminate SSL for Nginx / Apache, you need to add the following to  your backend configuration:
+```
+   http-request add-header X-Forwarded-Proto https if { ssl_fc }
+   http-request add-header X-Forwarded-Ssl on if { ssl_fc }
+```
+
 If you're using a https->http reverse proxy in front of nginx on the gitlab machine then you may need to follow the Apache approach and hardcode X-Forwarded-Proto rather than using $scheme as in the recipe.
 
 ---
