@@ -27,7 +27,7 @@ high availability / clustering / scale out| X | X | ? | ? | ? | ?
 http(s) and ssh git access| X | X | X | ? | ? | ?
 issue labels and assignments| X | X | X | ? | ? | X
 issue milestones / sprints| X | X | X | ? | ? | ?
-issues with attachments| X | ? | X | ? | X | X
+issues with attachments| X | X | X | ? | X | X
 LDAP user authentication| X | ? | ? | ? | ? | ?
 line specific comments| X | X | X | ? | ? | ?
 link to an external issue tracker| X | ? | ? | ? | ? | ?
@@ -41,7 +41,7 @@ protected branches (only masters can push to)| X | | ? | ? | ? | ?
 recent branches merge request (1) | X | X | ? | ? | ? | ?
 runs on physical and virtual machines| X | | ? | ? | ? | ?
 Single Sign On SSO support via Omniauth strategies| X | | ? | ? | ? | ?
-unified and side-by-side diffs| X | ? | ? | ? | ? | ?
+unified and side-by-side diffs| X | X | ? | ? | ? | ?
 unique permission levels per user and project| X | ? | X | ? | ? | ?
 upvote downvote issues | X | | X | ? | ? | ?
 user dashboard with filters| X | ? | ? | ? | ? | ?
