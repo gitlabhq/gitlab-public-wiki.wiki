@@ -267,10 +267,10 @@ Take care of your installed and running instance of Redmine (at *redmine_url.com
     auto_link_ldap_user: false
     providers:
        - { name: 'redmine',
-           app_id: 'nyuHGrUuMEjN6pNwiu46M0zK9vIlgTRDqaAANX1x',
-           app_secret: 'zn3zQXD4MZFzsTMMfXZH3T0PLjDAdbt4VX6OCun6',
+           app_id: 'PASTE YOUR CONSUMER KEY FROM REDMINE HERE',
+           app_secret: 'PASTE YOUR CONSUMER SECRET FROM REDMINE HERE',
            args: {
-                   redmine_base_url: 'http://work.smallideafactory.com/' } }
+                   redmine_base_url: 'http://redmine_url.com/' } }
 ```
 * Open your */gitlab_install_folder/config/initializers/devise.rb* (as git user), and make sure to add the *config.omniauth* line like this:
 ```
