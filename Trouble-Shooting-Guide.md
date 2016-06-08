@@ -456,7 +456,19 @@ sudo chmod u+rwx,g=rx,o-rwx /path/to/gitlab-satellites
 
 ---
 
-**Error:** `--broken encoding: unknown` in views <br />
+**Error:** Merge requests stuck at `This merge request contains merge conflicts` and there are `fatal: source/my_branch - not something we can merge` in githost.log <br/>
+**Problem:** something is broken within satellite <br/>
+**Solution:** Run the following command:
+
+```sh
+cd gitlab
+rm -rf ../gitlab-satellites/my_group/my_project
+RAILS_ENV=production bundle exec rake gitlab:satellites:create
+```
+
+---
+
+**Error:** `--broken encoding: unknown` in views <br/>
 **Error:** `ActionView::Template::Error (could not find any magic files!)` <br/>
 **Problem:** CharlockHolmes was not installed correctly <br/>
 **Solution:** described in https://github.com/gitlabhq/gitlabhq/issues/679#issuecomment-5282141 (please note that the required version for CharlockHolmes as of GitLab 3.1 is **0.6.9**)
