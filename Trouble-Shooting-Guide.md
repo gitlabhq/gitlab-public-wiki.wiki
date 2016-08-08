@@ -261,6 +261,8 @@ User git not allowed because account is locked
 **Problem:** On some linux distros the adduser script creates an entry in `/etc/shadow` starting with `git:!:...` <br/>
 **Solution:** change `git:!:` to `git:*:`.
 
+---
+
 **Error:** 
 ```
 $ git push origin master
@@ -292,6 +294,35 @@ change to
 ```
 git:x:1003:1004:GitLab,,,:/home/git:/bin/sh
 ```
+
+---
+
+**Error:** 
+```
+$ git push origin master
+Connection closed by {remote host}
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+In your server logs (/var/log/auth.log *or* /var/log/system.log on Mac OS X): 
+```
+fatal: Access denied for user git by PAM account configuration [preauth]
+```
+Your /home/git/.ssh/authorized_keys is not empty.
+
+
+**Problem:** General problem is that some PAM modules are refusing access to the host for the git user over SSH.
+On **Mac OS X** this can be because the user git is not admin, and thus not allowed to access the machine without entering a password/using a public key.
+
+**Solution (Mac OS X):** Go to *Preferences > Sharing > Remote Login* and add your `git` user to the list of authorized users.
+
+![](https://discussions.apple.com/servlet/JiveServlet/downloadImage/2-23511715-316357/450-380/Screen+Shot+2013-10-25+at+07.52.06+.PNG)
+
+[Thanks to Matteo Corti](https://discussions.apple.com/message/23511715#message23511715)
+
+
 ## Git
 
 **Error:** Various strange errors loading commit data. (See: [#3614](https://github.com/gitlabhq/gitlabhq/issues/3614), [#3666](https://github.com/gitlabhq/gitlabhq/issues/3666) and [#3979](https://github.com/gitlabhq/gitlabhq/issues/3979) )<br/>
