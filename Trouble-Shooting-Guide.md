@@ -310,8 +310,6 @@ In your server logs (/var/log/auth.log *or* /var/log/system.log on Mac OS X):
 ```
 fatal: Access denied for user git by PAM account configuration [preauth]
 ```
-Your /home/git/.ssh/authorized_keys is not empty.
-
 
 **Problem:** General problem is that some PAM modules are refusing access to the host for the git user over SSH.
 On **Mac OS X** this can be because the user git is not admin, and thus not allowed to access the machine without entering a password/using a public key.
