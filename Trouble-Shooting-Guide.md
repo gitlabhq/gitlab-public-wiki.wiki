@@ -205,7 +205,7 @@ Started GET "/users/sign_in" for 10.0.1.2 at 2014-01-23 07:47:34 -0500
 
 **Info:** with 6.5 cookies are now secured when using https. This requires changes to the ProxyPass directives in apache. This is a sign that you have been using and upgrading Gitlab for a while and just found out you needed an upgrade to the apache gitlab-recipes. 
 
-**Solution for Apache:** It's likely you don't have `RequestHeader set X_FORWARDED_PROTO 'https'` in your apache config for gitlab. Update your gitlab to the apache recipe https://gitlab.com/gitlab-org/gitlab-recipes/blob/master/web-server/apache/gitlab-ssl.conf. Change https back to true in gitlab.yml
+**Solution for Apache:** It's likely you don't have `RequestHeader set X_FORWARDED_PROTO 'https'` in your apache config for gitlab. Update your gitlab to the apache recipe https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/web-server/apache gitlab-ssl.conf for your version of Apache. Change https back to true in gitlab.yml
 
 **Solution for Nginx:** It's likely you don't have `proxy_set_header  X-Forwarded-Proto https;` in your nginx config for gitlab. Update your config as shown in the nginx recipe https://gitlab.com/gitlab-org/gitlab-recipes/blob/master/web-server/nginx/gitlab-ssl. Change https back to true in gitlab.yml
 
